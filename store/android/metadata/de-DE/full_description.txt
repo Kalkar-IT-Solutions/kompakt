@@ -27,6 +27,9 @@ Fehlt ein Termin oder stimmt eine Angabe nicht? Melden geht ohne Anmeldung. Ande
 PRIVAT
 Kein Konto, keine Nutzungsanalyse, keine Werbenetzwerke. Ortsteil, Straße und gemerkte Termine bleiben auf dem Gerät.
 
+FREI UND QUELLOFFEN
+Alle Funktionen sind für alle da, ohne Abo. Der Quelltext liegt offen auf GitHub. Wer mag, gibt ein freiwilliges Trinkgeld, es schaltet nichts frei.
+
 KEIN ANGEBOT DER STADT KALKAR
 Kalkar Kompakt ist ein privates Projekt von Kalkar IT Solutions. Die App steht in keiner Verbindung zur Stadt Kalkar oder einer anderen Behörde und vertritt sie nicht. Alle Angaben ohne Gewähr, maßgeblich sind die Quellen:
 • Stadt Kalkar, Amtsblatt und Rathaus: https://www.kalkar.de
