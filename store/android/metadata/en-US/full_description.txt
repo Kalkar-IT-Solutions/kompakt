@@ -27,6 +27,9 @@ Is an event missing or a detail wrong? Report it without signing up. Others conf
 PRIVATE
 No account, no usage analytics, no ad networks. District, street and saved events stay on the device.
 
+FREE AND OPEN SOURCE
+Every feature is there for everyone, without a subscription. The source code is public on GitHub. If you like, leave a voluntary tip; it unlocks nothing.
+
 NOT AN OFFER BY THE TOWN OF KALKAR
 Kalkar Kompakt is a private project by Kalkar IT Solutions. It is not affiliated with and does not represent the town of Kalkar or any other government body. All information without guarantee; the sources are authoritative:
 • Town of Kalkar, gazette and town hall: https://www.kalkar.de

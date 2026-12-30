@@ -6,4 +6,6 @@ Reminder: open "Abfall" (Waste), enter the street "Ackerstraße", choose it, the
 
 Reports by users ("Mitmachen") are checked automatically, appear only after three other people have confirmed them, and can be removed by us at any time. Phone numbers, e-mail addresses and links are refused in the form.
 
+In-app purchases: three voluntary tips under Settings > "Unterstützen" (Support). They are consumables, unlock nothing and can be bought again.
+
 The app language follows the device (German or English) and can be changed in the settings.
