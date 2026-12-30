@@ -1,20 +1,21 @@
+DAS WICHTIGSTE: Bitte testet das Trinkgeld!
+Ihr findet es unter Mehr › Einstellungen › Unterstützen. Es kostet euch nichts, TestFlight bucht nichts ab. Schreibt mir kurz, ob es geklappt hat.
+
 Neu in diesem Build:
-• Feedback geben: In den Einstellungen könnt ihr uns Fehler, Wünsche und Fragen schicken, auch mit Bildern und Videos. Dort lest ihr unsere Antwort und seht, in welcher Version die Änderung steckt.
-• Einträge anderer Nutzer melden oder ausblenden, unter „Melden oder ausblenden“ am Eintrag
-• Abfallkalender 2027 mit den verlegten Terminen rund um die Feiertage
-• Das Schadstoffmobil steht mit seinem Ort dabei: Wissel, Kalkar oder Appeldorn
-• 60-Liter-Tonnen mit vierwöchentlicher Leerung, unter „Weitere Restabfall-Termine“
-• Ruhigeres Aussehen: Karten mit weichem Schatten, jedes Blatt schließt über denselben runden Knopf
+• Neu aufgeteilt: Jede Seite zeigt zuerst das Wichtigste, Einzelheiten öffnen sich beim Antippen.
+• Die Karte zeigt immer ein Thema. Einkaufen, Essen, Bus und Ausflüge liegen direkt auf der Karte, alle weiteren im Themenblatt.
+• Neue Seite „Quellen“: Woher jede Angabe kommt, unter welcher Lizenz und wie man die Daten selbst nutzt.
+• Neue Seite „Unterstützen“ mit freiwilligem Trinkgeld. Es schaltet nichts frei, alles in der App bleibt für alle da.
+• Der Quelltext ist jetzt offen, der Link steht in den Einstellungen.
 
 Bitte ausprobieren:
-• Schickt uns eine Meldung mit Bild und schwärzt darauf eine Stelle. Kommt unsere Antwort in der App an?
-• Unter „Mitmachen“ einen Eintrag nur ausblenden und wieder einblenden
+• Ein Trinkgeld geben und einmal den Kauf abbrechen: Geht es danach normal weiter?
 • Straße unter „Abfall“ wählen: Stimmen die Termine ab Januar mit dem Kalender der Stadt überein?
-• Erinnerung einschalten: Kommt sie um 19 Uhr am Vorabend?
-• Blätter auf der Karte öffnen und schließen
+• Auf der Karte zwischen den Themen wechseln
+• Unter „Quellen“ einen Eintrag öffnen: Ist klar, woher die Angabe stammt?
 • Große Schrift und dunkle Darstellung
 
-Gut zu wissen: Alles läuft ohne Konto. Angaben ohne Gewähr, Fehler könnt ihr in der App melden.
+Gut zu wissen: Alles läuft ohne Konto. Kein Angebot der Stadt Kalkar. Angaben ohne Gewähr, Fehler könnt ihr in der App melden.
 
 Feedback bitte am liebsten in der App unter Einstellungen › Feedback geben.
 

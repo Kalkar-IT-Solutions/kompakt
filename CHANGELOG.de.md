@@ -6,7 +6,7 @@ zuerst. Die Web-App unter <https://kalkar-it.de/kompakt/app/> folgt immer
 englische Fassung ist [`CHANGELOG.md`](CHANGELOG.md); beide Punkt für Punkt
 gleich halten.
 
-## Unveröffentlicht
+## 1.0.0 – 2026-12-30
 
 ### Neu
 
