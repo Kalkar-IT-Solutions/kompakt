@@ -1,11 +1,18 @@
 // dart format width=120
 // ignore_for_file: type=lint
 // From the `feedback` repo (dart/). The same in every app, only edited there.
+import 'dart:convert';
 import 'dart:ffi';
 import 'dart:io';
 
 typedef _Sysctl = int Function(Pointer<Uint8>, Pointer<Uint8>, Pointer<Size>, Pointer<Void>, int);
 typedef _SysctlC = Int Function(Pointer<Uint8>, Pointer<Uint8>, Pointer<Size>, Pointer<Void>, Size);
+typedef _Name = Pointer<Void> Function(Pointer<Uint8>);
+typedef _Send = Pointer<Void> Function(Pointer<Void>, Pointer<Void>);
+typedef _Count = int Function(Pointer<Void>, Pointer<Void>);
+typedef _CountC = Size Function(Pointer<Void>, Pointer<Void>);
+typedef _At = Pointer<Void> Function(Pointer<Void>, Pointer<Void>, int);
+typedef _AtC = Pointer<Void> Function(Pointer<Void>, Pointer<Void>, Size);
 typedef _Property = int Function(Pointer<Uint8>, Pointer<Uint8>);
 typedef _PropertyC = Int Function(Pointer<Uint8>, Pointer<Uint8>);
 
@@ -65,6 +72,60 @@ typedef _PropertyC = Int Function(Pointer<Uint8>, Pointer<Uint8>);
     system: 'Android ${get('ro.build.version.release')} (API ${get('ro.build.version.sdk')})',
     memory: null,
   );
+}
+
+/// MetricKit starts to collect once an app has asked for its manager.
+void watchCrashes() {
+  try {
+    _metrics((_, _) {});
+  } on Object {
+    // Then there are no reports.
+  }
+}
+
+/// The last five reports of MetricKit about crashes and hangs, straight from the system, without a plugin.
+List<Object?>? readCrashes() => _metrics((manager, objc) {
+  final payloads = objc.send(manager, 'pastDiagnosticPayloads');
+  final count = objc.count(payloads, 'count');
+  return [
+    for (var i = count > 5 ? count - 5 : 0; i < count; i++)
+      if (objc.send(objc.at(payloads, 'objectAtIndex:', i), 'JSONRepresentation') case final data when data != nullptr)
+        jsonDecode(utf8.decode(objc.send(data, 'bytes').cast<Uint8>().asTypedList(objc.count(data, 'length')))),
+  ];
+});
+
+T? _metrics<T>(T Function(Pointer<Void> manager, _ObjC objc) ask) {
+  DynamicLibrary.open('/System/Library/Frameworks/MetricKit.framework/MetricKit');
+  final objc = _ObjC(DynamicLibrary.process());
+  final pool = objc.push();
+  try {
+    final manager = objc.send(objc.type('MXMetricManager'), 'sharedManager');
+    return manager == nullptr ? null : ask(manager, objc);
+  } finally {
+    objc.pop(pool);
+  }
+}
+
+/// Just enough of the Objective-C runtime to ask an object for something. A message to nil gives nil, as there.
+class _ObjC {
+  _ObjC(this._lib);
+  final DynamicLibrary _lib;
+
+  late final push = _lib.lookupFunction<Pointer<Void> Function(), Pointer<Void> Function()>('objc_autoreleasePoolPush');
+  late final pop = _lib.lookupFunction<Void Function(Pointer<Void>), void Function(Pointer<Void>)>(
+    'objc_autoreleasePoolPop',
+  );
+  late final _class = _lib.lookupFunction<_Name, _Name>('objc_getClass');
+  late final _selector = _lib.lookupFunction<_Name, _Name>('sel_registerName');
+  late final _send = _lib.lookupFunction<_Send, _Send>('objc_msgSend');
+  late final _count = _lib.lookupFunction<_CountC, _Count>('objc_msgSend');
+  late final _at = _lib.lookupFunction<_AtC, _At>('objc_msgSend');
+
+  Pointer<Void> type(String name) => _with(_lib, name, (key, _) => _class(key));
+  Pointer<Void> _sel(String name) => _with(_lib, name, (key, _) => _selector(key));
+  Pointer<Void> send(Pointer<Void> to, String what) => _send(to, _sel(what));
+  int count(Pointer<Void> to, String what) => _count(to, _sel(what));
+  Pointer<Void> at(Pointer<Void> to, String what, int index) => _at(to, _sel(what), index);
 }
 
 String _text(Pointer<Uint8> at, int length) =>

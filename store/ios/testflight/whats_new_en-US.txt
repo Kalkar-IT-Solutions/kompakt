@@ -2,6 +2,7 @@ MOST IMPORTANT: please test the tip!
 You find it under More › Settings › Support. It costs you nothing, TestFlight does not charge. Tell me briefly whether it worked.
 
 New in this build:
+• Feedback: with the diagnosis you can now also send the reports of the system about crashes and hangs.
 • New layout: every page shows the essentials first, details open with a tap.
 • The map always shows one topic. Shopping, food, buses and trips are right on the map, all others in the topic sheet.
 • New page “Sources”: where each piece of information comes from, under which licence, and how to use the data yourself.

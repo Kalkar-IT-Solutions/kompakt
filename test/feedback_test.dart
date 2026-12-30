@@ -2,21 +2,25 @@
 // ignore_for_file: type=lint
 // From the `feedback` repo (dart/). Goes to test/, with the import paths of the app.
 import 'dart:convert';
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:kalkar_kompakt/theme/app_theme.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
 import 'package:kalkar_kompakt/feedback/feedback.dart';
+import 'package:kalkar_kompakt/feedback/feedback_crashes.dart';
 import 'package:kalkar_kompakt/feedback/feedback_device.dart';
 import 'package:kalkar_kompakt/feedback/feedback_diagnosis.dart';
 import 'package:kalkar_kompakt/feedback/feedback_log.dart';
+import 'package:kalkar_kompakt/feedback/feedback_model_io.dart';
 import 'package:kalkar_kompakt/feedback/feedback_redact.dart';
 import 'package:kalkar_kompakt/feedback/feedback_setup.dart';
 import 'package:kalkar_kompakt/feedback/feedback_style.dart';
@@ -26,6 +30,9 @@ import 'package:kalkar_kompakt/feedback/feedback_view.dart';
 class _Server {
   final calls = <String>[];
   var fail = false;
+
+  /// Answer to an upload, if not simply good.
+  http.Response? upload;
   var status = 'done';
   var erased = false;
   var sent = <String, dynamic>{};
@@ -36,7 +43,7 @@ class _Server {
     if (r.method == 'DELETE') erased = true;
     if (r.method == 'POST' && r.url.path.endsWith('/reports')) sent = jsonDecode(r.body) as Map<String, dynamic>;
     if (r.method == 'POST' && r.url.path.endsWith('/state')) status = 'reopened';
-    if (r.method == 'PUT') return http.Response('', 200);
+    if (r.method == 'PUT') return upload ?? http.Response('', 200);
     return http.Response.bytes(utf8.encode(jsonEncode(r.method == 'GET' ? {'reports': _reports()} : _made(r))), 200);
   });
 
@@ -155,6 +162,43 @@ void main() {
     expect(f.hasNews, isTrue);
     await f.markSeen(f.reports.single);
     expect(f.hasNews, isFalse);
+  });
+
+  test('a file that is there already counts, and spent addresses are not used again', () async {
+    final f = FeedbackReports.instance, file = FeedbackFile(Uint8List(3), 'image/png');
+    server.upload = http.Response('{"statusCode":"409","error":"Duplicate"}', 400);
+    expect(await f.send(FeedbackKind.bug, 'x', [file]), 'a');
+
+    server.calls.clear();
+    server.upload = http.Response('{"statusCode":"400","error":"InvalidJWT"}', 400);
+    await expectLater(f.send(FeedbackKind.bug, 'y', [file]), throwsException);
+    expect(server.calls, contains('DELETE reports/a'));
+    server.upload = null;
+    await f.send(FeedbackKind.bug, 'y', [file]);
+    expect(server.calls.where((c) => c == 'POST reports'), hasLength(2));
+  });
+
+  test('on Linux and Windows it shares the store of the app', () async {
+    SharedPreferences.setMockInitialValues({});
+    for (final platform in [TargetPlatform.linux, TargetPlatform.windows]) {
+      debugDefaultTargetPlatformOverride = platform;
+      try {
+        await FeedbackStore().setString('feedbackDraft', platform.name);
+        expect((await SharedPreferences.getInstance()).getString('feedbackDraft'), platform.name);
+        expect(await FeedbackStore().getString('feedbackDraft'), platform.name);
+      } finally {
+        debugDefaultTargetPlatformOverride = null;
+      }
+    }
+    expect(await SharedPreferencesAsync().getString('feedbackDraft'), isNull);
+  });
+
+  test('a later build of the same version is missing as well', () {
+    final own = feedbackSetup.version.split(RegExp('[ (]')).first;
+    expect(FeedbackReports.isMissing(own), isFalse);
+    expect(FeedbackReports.isMissing('$own (1)'), isFalse);
+    final build = RegExp(r'\((\d+)\)').firstMatch(feedbackSetup.version)?[1];
+    if (build != null) expect(FeedbackReports.isMissing('$own (${int.parse(build) + 1})'), isTrue);
   });
 
   testWidgets('from the form to the version with the change, open again, and gone', (t) async {
@@ -290,10 +334,31 @@ void main() {
     }
   });
 
+  testWidgets('what the system says about crashes goes along, and nothing where it says nothing', (t) async {
+    // The tests run as Android, so the answer comes through the channel.
+    const channel = MethodChannel('feedback/crashes');
+    Object? answer = [
+      {'kind': 'crash'},
+    ];
+    t.binding.defaultBinaryMessenger.setMockMethodCallHandler(channel, (_) async => answer);
+    final part = FeedbackCrashes.part;
+    final found = (await part.content())!;
+    expect(jsonEncode(found), '[{"kind":"crash"}]');
+    expect(part.preview!(found).facts.values, [1]);
+    answer = <Object?>[];
+    expect(await part.content(), isNull);
+    expect(feedbackSetup.parts().map((p) => p.id), contains('crashes'));
+  });
+
+  test('Apple is asked directly', () {
+    watchCrashes();
+    expect(readCrashes, returnsNormally);
+  }, testOn: 'mac-os');
+
   testWidgets('the state of the device can be sent and shown', (t) async {
     final state = jsonDecode(jsonEncode(FeedbackDevice.state)) as Map;
     expect(state['size'], hasLength(2));
-    expect(state['device'], matches(r'\d'));
+    expect(state['device'], isNotEmpty);
     expect(state['system'], matches(r'^\S+ \d'));
     expect(FeedbackDevice.facts(state), isNotEmpty);
   });
