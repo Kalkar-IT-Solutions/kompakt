@@ -22,6 +22,7 @@ import 'package:kalkar_kompakt/features/waste/waste_providers.dart';
 import 'package:kalkar_kompakt/features/water_level/water_level_notifier.dart';
 import 'package:kalkar_kompakt/features/weather/forecast.dart';
 import 'package:kalkar_kompakt/features/weather/weather_notifier.dart';
+import 'package:kalkar_kompakt/feedback/feedback_crashes.dart';
 import 'package:kalkar_kompakt/feedback/feedback_device.dart';
 import 'package:kalkar_kompakt/feedback/feedback_log.dart';
 import 'package:kalkar_kompakt/feedback/feedback_style.dart';
@@ -64,6 +65,7 @@ final FeedbackSetup feedbackSetup = FeedbackSetup(
   supported: !kIsWeb,
   parts: () => [
     FeedbackLog.part,
+    if (FeedbackCrashes.supported) FeedbackCrashes.part,
     if (feedbackScope case final scope?) ...[_state(scope), _place(scope)],
   ],
 );

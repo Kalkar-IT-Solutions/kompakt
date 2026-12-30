@@ -200,7 +200,32 @@ Uint8List stripVideo(Uint8List data) {
   return out;
 }
 
-class FeedbackException implements Exception {}
+class FeedbackException implements Exception {
+  FeedbackException([this.status = 0]);
+  final int status;
+
+  /// Trying the very same again cannot help.
+  bool get isFinal => status >= 400 && status < 500 && status != 408 && status != 429;
+}
+
+/// What the module keeps on the device. On Linux and Windows both interfaces of shared_preferences write one file, each
+/// from its own copy, and undo what the other one saved: there it takes the one the rest of the app uses.
+class FeedbackStore {
+  static bool get _shared =>
+      !kIsWeb && (defaultTargetPlatform == TargetPlatform.linux || defaultTargetPlatform == TargetPlatform.windows);
+  late final _own = SharedPreferencesAsync();
+
+  Future<String?> getString(String key) async =>
+      _shared ? (await SharedPreferences.getInstance()).getString(key) : await _own.getString(key);
+
+  Future<void> setString(String key, String value) async {
+    if (_shared) {
+      await (await SharedPreferences.getInstance()).setString(key, value);
+    } else {
+      await _own.setString(key, value);
+    }
+  }
+}
 
 /// The reports of this installation. A random key opens them, no account and no address.
 class FeedbackReports extends ChangeNotifier {
@@ -213,7 +238,7 @@ class FeedbackReports extends ChangeNotifier {
     defaultValue: 'https://erruhlqtrnuxgguvbein.supabase.co/functions/v1/feedback',
   );
   final http.Client _http;
-  final _store = SharedPreferencesAsync();
+  final _store = FeedbackStore();
 
   /// Pictures come from the photo library: not in a browser, on a television or a watch.
   static bool get supported => !kIsWeb && feedbackSetup.supported;
@@ -221,6 +246,7 @@ class FeedbackReports extends ChangeNotifier {
   List<FeedbackReport> reports = [];
   Map<String, int> _seen = {};
   bool _read = false;
+  DateTime? _asked;
   ({String what, String path, List<(Uri, FeedbackFile)> uploads})? _unfinished;
 
   bool isNew(FeedbackReport r) => r.news > (_seen[r.id] ?? 0);
@@ -233,8 +259,15 @@ class FeedbackReports extends ChangeNotifier {
     await _store.setString('feedbackSeen', jsonEncode(_seen));
   }
 
+  /// For an app that stays open: asks again, but not all the time.
+  Future<void> look() async {
+    if (_asked case final last? when DateTime.now().difference(last).inMinutes.abs() < 5) return;
+    await refresh();
+  }
+
   /// Whoever never sent anything never asks the server.
   Future<bool> refresh() async {
+    _asked = DateTime.now();
     try {
       if (!supported || await _key(create: false) == null) return false;
       if (!_read) {
@@ -296,18 +329,31 @@ class FeedbackReports extends ChangeNotifier {
       );
     }
     final job = _unfinished!;
-    while (job.uploads.isNotEmpty) {
-      final (url, file) = job.uploads.first;
-      final r = await _http
-          .put(url, headers: {'content-type': file.type}, body: file.bytes)
-          .timeout(const Duration(minutes: 5));
-      if (r.statusCode != 200) throw FeedbackException();
-      job.uploads.removeAt(0);
+    try {
+      while (job.uploads.isNotEmpty) {
+        final (url, file) = job.uploads.first;
+        final r = await _http
+            .put(url, headers: {'content-type': file.type}, body: file.bytes)
+            .timeout(const Duration(minutes: 5));
+        if (r.statusCode != 200 && !_isThere(r)) throw FeedbackException(r.statusCode);
+        job.uploads.removeAt(0);
+      }
+      if (files.isNotEmpty) await _call('POST', '${job.path}/ready', const {});
+    } on FeedbackException catch (e) {
+      // Its addresses are no longer good: the next try starts afresh, and the half report goes.
+      if (e.isFinal) {
+        _unfinished = null;
+        if (collection == 'reports') await _call('DELETE', job.path).then((_) {}, onError: (_) {});
+      }
+      rethrow;
     }
-    if (files.isNotEmpty) await _call('POST', '${job.path}/ready', const {});
     _unfinished = null;
     return job.path;
   }
+
+  /// The file arrived before, only the answer got lost. The storage says so as 409, or as 400 with 409 inside.
+  static bool _isThere(http.Response r) =>
+      r.statusCode == 409 || (r.statusCode == 400 && RegExp(r'"statusCode":\s*"?409').hasMatch(r.body));
 
   /// What goes along; the form says the same.
   static Map<String, String> get meta => {
@@ -325,7 +371,7 @@ class FeedbackReports extends ChangeNotifier {
       r.body = jsonEncode(body);
     }
     final a = await http.Response.fromStream(await _http.send(r).timeout(const Duration(seconds: 30)));
-    if (a.statusCode < 200 || a.statusCode > 299) throw FeedbackException();
+    if (a.statusCode < 200 || a.statusCode > 299) throw FeedbackException(a.statusCode);
     return jsonDecode(utf8.decode(a.bodyBytes)) as Map<String, dynamic>;
   }
 
@@ -350,6 +396,8 @@ class FeedbackReports extends ChangeNotifier {
     for (var i = 0; i < 3; i++) {
       if (need[i] != have[i]) return need[i] > have[i];
     }
-    return false;
+    int? build(String v) => int.tryParse(RegExp(r'\((\d+)\)').firstMatch(v)?[1] ?? '');
+    final wanted = build(version), own = build(feedbackSetup.version);
+    return wanted != null && own != null && wanted > own;
   }
 }

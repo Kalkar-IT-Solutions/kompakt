@@ -67,8 +67,11 @@ void main() {
     );
   });
 
-  test('without the app there is no diagnosis but the last steps', () {
-    expect(kIsWeb, isFalse);
-    expect(feedbackSetup.parts().map((p) => p.id), ['steps']);
-  });
+  test(
+    'without the app there is no diagnosis but the last steps and crashes',
+    () {
+      expect(kIsWeb, isFalse);
+      expect(feedbackSetup.parts().map((p) => p.id), ['steps', 'crashes']);
+    },
+  );
 }

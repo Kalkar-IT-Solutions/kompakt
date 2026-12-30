@@ -1,6 +1,6 @@
 <de-DE>
-Neu aufgeteilt: Jede Seite zeigt zuerst das Wichtigste, Einzelheiten öffnen sich beim Antippen. Die Karte zeigt immer ein Thema. Die Seite „Quellen“ sagt, woher jede Angabe kommt und wie ihr die Daten selbst nutzt. Der Quelltext ist jetzt offen. Stimmen die Abfuhrtermine für eure Straße?
+Neu aufgeteilt: Jede Seite zeigt zuerst das Wichtigste, Einzelheiten öffnen sich beim Antippen. Die Karte zeigt immer ein Thema. Die Seite „Quellen“ sagt, woher jede Angabe kommt und wie ihr die Daten selbst nutzt. Der Quelltext ist jetzt offen. Neu im Feedback: Absturzberichte, wenn ihr mögt. Stimmen die Abfuhrtermine für eure Straße?
 </de-DE>
 <en-US>
-New layout: every page shows the essentials first, details open with a tap. The map always shows one topic. The “Sources” page says where each piece of information comes from and how to use the data yourself. The source code is open now. Do the waste dates match your street?
+New layout: every page shows the essentials first, details open with a tap. The map always shows one topic. The “Sources” page says where each piece of information comes from and how to use the data yourself. The source code is open now. New in the feedback: crash reports, if you like. Do the waste dates match your street?
 </en-US>

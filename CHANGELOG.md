@@ -5,6 +5,12 @@ web app at <https://kalkar-it.de/kompakt/app/> always follows `main`; a
 version marks a release (`tool/release.sh release`). The German version is
 [`CHANGELOG.de.md`](CHANGELOG.de.md); keep both in step, point for point.
 
+## 1.0.1 – 2026-12-30
+
+### New
+
+- With the diagnostics in the feedback you can also send reports of the system about crashes and hangs of the app.
+
 ## 1.0.0 – 2026-12-30
 
 ### New

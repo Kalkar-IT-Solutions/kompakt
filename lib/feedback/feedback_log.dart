@@ -6,9 +6,9 @@ import 'dart:convert';
 import 'dart:ui';
 
 import 'package:material_ui/material_ui.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'feedback.dart';
+import 'feedback_crashes.dart';
 import 'feedback_device.dart';
 import 'feedback_setup.dart';
 import 'feedback_style.dart';
@@ -24,7 +24,7 @@ abstract final class FeedbackLog {
   static const _keep = Duration(days: 1);
   static const _key = 'feedbackSteps';
   static final _steps = <({DateTime at, String what, String? detail})>[];
-  static SharedPreferencesAsync? _store;
+  static FeedbackStore? _store;
   static AppLifecycleListener? _life;
   static var _writing = false, _dirty = false;
 
@@ -55,13 +55,14 @@ abstract final class FeedbackLog {
       return platform?.call(e, s) ?? false;
     };
     try {
-      final store = SharedPreferencesAsync();
+      final store = FeedbackStore();
       _steps.insertAll(0, decode(await store.getString(_key)));
       _store = store;
     } on Object {
       // Without a store the steps last until the app ends.
     }
     FeedbackDevice.start();
+    FeedbackCrashes.start();
     note('start', FeedbackReports.meta['version']);
   }
 

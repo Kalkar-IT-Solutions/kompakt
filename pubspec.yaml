@@ -1,7 +1,7 @@
 name: kalkar_kompakt
 description: "Öffentliche Infos zu Kalkar, übersichtlich gebündelt."
 publish_to: 'none'
-version: 1.0.0
+version: 1.0.1
 
 environment:
   sdk: ^3.13.5

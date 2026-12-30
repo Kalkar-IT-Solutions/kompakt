@@ -7,7 +7,6 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'feedback.dart';
@@ -147,7 +146,7 @@ class FeedbackPage extends StatefulWidget {
 class _FeedbackPageState extends State<FeedbackPage> {
   final _text = TextEditingController();
   final _files = _Files();
-  final _store = SharedPreferencesAsync();
+  final _store = FeedbackStore();
   var _kind = FeedbackKind.bug;
   var _writing = false, _sending = false, _sent = false;
   String? _problem;
@@ -906,7 +905,10 @@ class _Files extends ChangeNotifier {
   }
 
   Future<void> pick() async {
+    if (preparing || full) return;
     problem = null;
+    preparing = true;
+    _tell();
     try {
       final left = FeedbackReports.maxFiles - files.length;
       final picker = ImagePicker();
@@ -914,8 +916,6 @@ class _Files extends ChangeNotifier {
       final picked = left > 1
           ? await picker.pickMultipleMedia(limit: left, requestFullMetadata: false)
           : [?await picker.pickMedia(requestFullMetadata: false)];
-      preparing = true;
-      _tell();
       for (final f in picked.take(left)) {
         if (await f.length() > FeedbackFile.maxBytes) {
           problem = _t(

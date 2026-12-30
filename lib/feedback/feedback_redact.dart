@@ -20,13 +20,18 @@ class _FeedbackRedactState extends State<FeedbackRedact> {
   final _boxes = <Rect>[];
   Offset? _from;
   Rect? _drawing;
-  var _busy = false;
+  var _busy = false, _failed = false;
 
   Future<void> _done() async {
-    setState(() => _busy = true);
+    setState(() {
+      _busy = true;
+      _failed = false;
+    });
     try {
       final file = await widget.file.redact(_boxes);
       if (mounted) Navigator.of(context).pop(file);
+    } on Object {
+      if (mounted) setState(() => _failed = true);
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -78,6 +83,18 @@ class _FeedbackRedactState extends State<FeedbackRedact> {
           ),
         ),
       ),
+      if (_failed)
+        Semantics(
+          liveRegion: true,
+          child: Text(
+            feedbackText(
+              'Das Schwärzen hat nicht geklappt, das Bild ist unverändert. Versuch es noch einmal oder nimm es heraus.',
+              'Blacking out did not work, the picture is unchanged. Please try again or remove it.',
+              'Das Schwärzen hat nicht geklappt, das Bild ist unverändert. Versuchen Sie es noch einmal oder nehmen Sie es heraus.',
+            ),
+            style: TextStyle(color: Theme.of(context).colorScheme.error),
+          ),
+        ),
       Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
