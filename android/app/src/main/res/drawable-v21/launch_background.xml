@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The town hall on the page ground, light or dark, as on iOS. Android 12
+     and later draw their own, see values-v31. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/ground" />
+    <item>
+        <bitmap android:gravity="center" android:src="@drawable/launch_town_hall" />
+    </item>
+</layer-list>

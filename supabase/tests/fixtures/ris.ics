@@ -1,0 +1,916 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:PUBLISH
+PRODID:-//SD.NET RIM v1.0//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SD.NET RIM
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241029T181200
+DTEND;TZID=Europe/Berlin:20241029T190400
+SUMMARY:Rechnungsprüfungsausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcPjwg8qQPE9HxmRbThCD1M
+UID:2024106241
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241107T180000
+DTEND;TZID=Europe/Berlin:20241107T213500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZd6ThBwta4zuNPN9SwbjHSM
+UID:2024116239
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241114T180000
+DTEND;TZID=Europe/Berlin:20241114T203000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYyOUd3EKL-XRD23nIF-YFQ
+UID:2024116232
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241118T170000
+DTEND;TZID=Europe/Berlin:20241118T190000
+SUMMARY:Seniorenbeirat
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZa-x73XhvcnHIRO10bjevpc
+UID:2024116273
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241126T180000
+DTEND;TZID=Europe/Berlin:20241126T192500
+SUMMARY:Schul-, Jugend- und Sportausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZT6iy2rXEEQhJejgRVBqKWg
+UID:2024116253
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241127T180000
+DTEND;TZID=Europe/Berlin:20241127T182300
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZULNA9XNKO8dqfugz1R2Gr8
+UID:2024116259
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241128T180000
+DTEND;TZID=Europe/Berlin:20241128T200500
+SUMMARY:Bau-, Planungs-, Verkehrs- und Umweltausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYcWxtXCVRGFlkymbuJcZyI
+UID:2024116246
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241204T180000
+DTEND;TZID=Europe/Berlin:20241204T200500
+SUMMARY:Ausschuss für Wirtschaftsförderung und Stadtentwicklung
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZTCjqInJvMG4RLoFP6j3QbE
+UID:2024126265
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241212T180000
+DTEND;TZID=Europe/Berlin:20241212T190500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVTwmDUjhMW28c7pYu_7wdM
+UID:2024126240
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20241219T170000
+DTEND;TZID=Europe/Berlin:20241219T184000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZb-C25Xn1EdpEF9WH1UHoo4
+UID:2024126233
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250123T180000
+DTEND;TZID=Europe/Berlin:20250123T182500
+SUMMARY:Wahlausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZZ9T5b4ld0eSXYxqHbJtFZ8
+UID:2025016342
+LOCATION:Raum 400  im Verwaltungsneubau , Grabenstraße 69, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250206T180000
+DTEND;TZID=Europe/Berlin:20250206T204000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZQKbSWz-o0aXhAC0EnOQhSg
+UID:2025026343
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250213T180000
+DTEND;TZID=Europe/Berlin:20250213T195000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfy0eTd2CKyn0ckKmjCJecQ
+UID:2025026344
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250218T180000
+DTEND;TZID=Europe/Berlin:20250218T184500
+SUMMARY:Schul-, Jugend- und Sportausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYWhwJgOdskzDIhJQYIQkxU
+UID:2025026345
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250225T180000
+DTEND;TZID=Europe/Berlin:20250225T205000
+SUMMARY:Bau-, Planungs-, Verkehrs- und Umweltausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUwzARNsHVVMGm17WBQoApM
+UID:2025026347
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250317T180000
+DTEND;TZID=Europe/Berlin:20250317T190500
+SUMMARY:Ausschuss für Wirtschaftsförderung und Stadtentwicklung
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZadcCaxHSoAa96P3lPFQw0A
+UID:2025036348
+LOCATION:Gewerbe- und Gründerzentrum  im Gewerbe- und Gründerzentrum , Industriepark 4, 
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250319T170000
+DTEND;TZID=Europe/Berlin:20250319T171700
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZV9gvvfatEtcShgKnHXLMd8
+UID:2025036346
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250320T180000
+DTEND;TZID=Europe/Berlin:20250320T182500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUAxap3GbMBBRJG-Krd-Xyo
+UID:2025036349
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250324T170000
+DTEND;TZID=Europe/Berlin:20250324T180000
+SUMMARY:Seniorenbeirat
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYkTiq2SLaTTX6UYlGD3-X8
+UID:2025036389
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250325T180000
+DTEND;TZID=Europe/Berlin:20250325T185000
+SUMMARY:Ausschuss für Kultur und Tourismus
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZdYQiyGIjB-4WNfOCRBqbAI
+UID:2025036350
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250327T180000
+DTEND;TZID=Europe/Berlin:20250327T193500
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUbJxydJWgrUxN4o1qPqt_k
+UID:2025036351
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250508T180000
+DTEND;TZID=Europe/Berlin:20250508T195200
+SUMMARY:Bau-, Planungs-, Verkehrs- und Umweltausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZW2fPyULcWxmpXsWnQA2Iy0
+UID:2025056426
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250508T180000
+DTEND;TZID=Europe/Berlin:20250508T195200
+SUMMARY:Schul-, Jugend- und Sportausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZdjWhekaYsYipbhCJLxTJYA
+UID:2025056427
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250508T195500
+DTEND;TZID=Europe/Berlin:20250508T212000
+SUMMARY:Bau-, Planungs-, Verkehrs- und Umweltausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZZw9JTnCxSYHKHGAANYJmbY\n\nBemerkung:\nTerminverschiebung aufgrund von Sondersitzung
+UID:2025056353
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250522T180000
+DTEND;TZID=Europe/Berlin:20250522T182500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZW1qZvA8sW3wOcuB06h5GvU
+UID:2025056354
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250522T183000
+DTEND;TZID=Europe/Berlin:20250522T201500
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZbrHIBlY6aSTj1YML-vXvps
+UID:2025056355
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250623T170000
+DTEND;TZID=Europe/Berlin:20250623T181500
+SUMMARY:Seniorenbeirat
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZQIbiTefPS7T_2eD_YSYL_c
+UID:2025066423
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250625T180000
+DTEND;TZID=Europe/Berlin:20250625T182700
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZQA_oPQRK6MgY62t5PmEOM4
+UID:2025066357
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250626T180000
+DTEND;TZID=Europe/Berlin:20250626T193000
+SUMMARY:Bau-, Planungs-, Verkehrs- und Umweltausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVLTJWtq68x3dDhItr84zYo
+UID:2025066358
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250701T180000
+DTEND;TZID=Europe/Berlin:20250701T191000
+SUMMARY:Schul-, Jugend- und Sportausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZemqNHCsF1b4NUurZqxjgDw
+UID:2025076359
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250703T180000
+DTEND;TZID=Europe/Berlin:20250703T195500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUh5Igu3o3kdxq41taos9BE
+UID:2025076361
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250707T180200
+DTEND;TZID=Europe/Berlin:20250707T183200
+SUMMARY:Ausschuss für Wirtschaftsförderung und Stadtentwicklung
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZTOGybcJa7zz4F7e0MxUfCU
+UID:2025076360
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250708T180000
+DTEND;TZID=Europe/Berlin:20250708T180700
+SUMMARY:Wahlausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYPD-ISi-VXj6ggcU4oVXHo
+UID:2025076362
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250710T180000
+DTEND;TZID=Europe/Berlin:20250710T200000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZR416vAfUXkxvAiyzT7REgY
+UID:2025076363
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250826T180000
+DTEND;TZID=Europe/Berlin:20250826T192500
+SUMMARY:Bau-, Planungs-, Verkehrs- und Umweltausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZV2JdRGpZVavHEodaKA92b0
+UID:2025086364
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250828T180000
+DTEND;TZID=Europe/Berlin:20250828T182500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZY5Mel6S8U0jTerKNmqWVHw
+UID:2025086365
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250901T170000
+DTEND;TZID=Europe/Berlin:20250901T190000
+SUMMARY:Seniorenbeirat
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcRPosGPcySxcUkzY2UeDaw
+UID:2025096432
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250902T180000
+DTEND;TZID=Europe/Berlin:20250902T185100
+SUMMARY:Rechnungsprüfungsausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZY_Ivh_GQpa6bTjRsOudXu0\n\nBemerkung:\nAufgrund einer Terminüberschneidung des Wirtschaftsprüfers wird die Sitzung nach Rücksprache mit dem Ausschussvorsitzenden  auf den 02.09.2025 verlegt.
+UID:2025096370
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250904T180000
+DTEND;TZID=Europe/Berlin:20250904T195500
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZW_oYRk4za0QxjOOg9OCV-M
+UID:2025096367
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250916T180000
+DTEND;TZID=Europe/Berlin:20250916T183500
+SUMMARY:Wahlausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZW44d1EA9VFtI9WNdDhe3uk
+UID:2025096368
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250930T174500
+DTEND;TZID=Europe/Berlin:20250930T180000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZZhBHW0PnAWj3KtacsrlzJc\n\nBemerkung:\nkeine Sitzung - Dringlichkeitsbeschluss
+UID:2025096444
+LOCATION:Dienstzimmer der Bürgermeisterin  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20250930T180000
+DTEND;TZID=Europe/Berlin:20250930T181000
+SUMMARY:Wahlausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZe6gkE_Q2q7m113z8ocX9ek
+UID:2025096369
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251104T180000
+DTEND;TZID=Europe/Berlin:20251104T194000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZbtfHSQdApJvT-D5zPDbEl8
+UID:2025116371
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251113T180000
+DTEND;TZID=Europe/Berlin:20251113T204500
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZax-dzWm9SRvGby6Al578uo
+UID:2025116372
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251125T180000
+DTEND;TZID=Europe/Berlin:20251125T185000
+SUMMARY:Ausschuss für Bildung, Jugend und Sport
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVfmQUUGUTvKNVWghy72grk
+UID:2025116445
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251126T170000
+DTEND;TZID=Europe/Berlin:20251126T173200
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZR_wCTO7OxF7u0hlu_RS1Ss
+UID:2025116374
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251126T174500
+DTEND;TZID=Europe/Berlin:20251126T175500
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXOjy64keUBrddgA64T6Cmk
+UID:2025116448
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251126T180000
+DTEND;TZID=Europe/Berlin:20251126T191900
+SUMMARY:Ausschuss für Wirtschaftsförderung und Liegenschaften
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZW01jtJbhJ2oI0ToPdjDgwE
+UID:2025116446
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251202T180000
+DTEND;TZID=Europe/Berlin:20251202T192000
+SUMMARY:Ausschuss für Kultur und Tourismus
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZaIXRXW2RP66OiLJo__ACmM
+UID:2025126376
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251204T180000
+DTEND;TZID=Europe/Berlin:20251204T214000
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZa76qNPPycfoLz2yVkQNQ78
+UID:2025126447
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251209T180000
+DTEND;TZID=Europe/Berlin:20251209T180500
+SUMMARY:Wahlprüfungsausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRnK9Io1cdzihysv2GeaOWE
+UID:2025126378
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251211T180000
+DTEND;TZID=Europe/Berlin:20251211T200000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVto4HWdRzdwo6JjF8pP1tI
+UID:2025126380
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20251218T170000
+DTEND;TZID=Europe/Berlin:20251218T193000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZeNqfnOTFvDtSBiyl-0In1s
+UID:2025126381
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260205T180000
+DTEND;TZID=Europe/Berlin:20260205T205500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYxkbZQaQFVg3z7pFYyMSP0
+UID:2026026455
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260210T180000
+DTEND;TZID=Europe/Berlin:20260210T203100
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVV0L5QHKay-h3vU7i510NY
+UID:2026026484
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260219T180000
+DTEND;TZID=Europe/Berlin:20260219T200500
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfy55HGNdof9RQvt0uBZ9ao
+UID:2026026462
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260303T180000
+DTEND;TZID=Europe/Berlin:20260303T200000
+SUMMARY:Ausschuss für Bildung, Jugend und Sport
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUf_ACWPPdxWYRtf4TAy5HQ
+UID:2026036469
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260317T180000
+DTEND;TZID=Europe/Berlin:20260317T191500
+SUMMARY:Ausschuss für Kultur und Tourismus
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZWufTAxmI87SIQBh-uEWyOk
+UID:2026036490
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260319T180000
+DTEND;TZID=Europe/Berlin:20260319T201000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXYucOT_mfsjv0dQNsU4RSE
+UID:2026036456
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260324T180000
+DTEND;TZID=Europe/Berlin:20260324T185500
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZexLTl4XZJgOEN5jFQHRpEA
+UID:2026036485
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260325T170000
+DTEND;TZID=Europe/Berlin:20260325T174000
+SUMMARY:Ausschuss für Feuer- und Katastrophenschutz
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZetX4l0I19ulNdBa4lkDZ1I
+UID:2026036537
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260325T180000
+DTEND;TZID=Europe/Berlin:20260325T191000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXJeZSJaiW4kgnkoGzCdgFg
+UID:2026036463
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260414T180000
+DTEND;TZID=Europe/Berlin:20260414T192600
+SUMMARY:Ausschuss für Wirtschaftsförderung und Liegenschaften
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcqi_Ud-OtK3J7sAcjuAtVQ
+UID:2026046476
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260415T180000
+DTEND;TZID=Europe/Berlin:20260415T182700
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfJHeZXmdjRFbc8JwK1zpkk
+UID:2026046534
+LOCATION:Betriebsgebäude  im Betriebsgebäude Kläranlage Hönnepel , Kirchfeld 57, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260423T180000
+DTEND;TZID=Europe/Berlin:20260423T204500
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVaPpFD1fCGjxvmIUy4saQQ
+UID:2026046486
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260430T180000
+DTEND;TZID=Europe/Berlin:20260430T200000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZQVtN73SkmptEZvdK9lpjeE
+UID:2026046457
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260507T180000
+DTEND;TZID=Europe/Berlin:20260507T202000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXN9xMzMW145qHjuw_K-fG0
+UID:2026056464
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260617T180000
+DTEND;TZID=Europe/Berlin:20260617T191500
+SUMMARY:Ausschuss für Wirtschaftsförderung und Liegenschaften
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZcYoIAHgjTOdsbvzeacrvV8
+UID:2026066477
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260624T180500
+DTEND;TZID=Europe/Berlin:20260624T184000
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUFGXvvjPmi6Hw41cf4ncUw
+UID:2026066473
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260630T180000
+DTEND;TZID=Europe/Berlin:20260630T190000
+SUMMARY:Ausschuss für Bildung, Jugend und Sport
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYwGgjY_zK-rgE-LkSs34nA
+UID:2026066470
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260702T180000
+DTEND;TZID=Europe/Berlin:20260702T210000
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZeFPFEbkb0StMcGytpHqO4Q
+UID:2026076487
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260707T180000
+DTEND;TZID=Europe/Berlin:20260707T190700
+SUMMARY:Ausschuss für Feuer- und Katastrophenschutz
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYMW6EyVQ7FTCp0rVN07Cyk
+UID:2026076492
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260709T180000
+DTEND;TZID=Europe/Berlin:20260709T203500
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZTQiWrrL-aRyqtlmNNB-3M0
+UID:2026076458
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260716T180000
+DTEND;TZID=Europe/Berlin:20260716T205000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZe-b7orJLMR2s-ycGFX6-X0
+UID:2026076465
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260908T180200
+DTEND;TZID=Europe/Berlin:20260908T191000
+SUMMARY:Rechnungsprüfungsausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZYLpX2YMQL1iZJR7f4rIsG8
+UID:2026096493
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260917T180000
+DTEND;TZID=Europe/Berlin:20260917T202500
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZVxnxl0a6EcsmQqVhI6l-uc
+UID:2026096488
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260923T180000
+DTEND;TZID=Europe/Berlin:20260923T201600
+SUMMARY:Ausschuss für Wirtschaftsförderung und Liegenschaften
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZSLtEQ3HacHTSLByLFcT_X8
+UID:2026096478
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260924T180000
+DTEND;TZID=Europe/Berlin:20260924T204000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZUs6Kqf4LjQQ0rEfax-uvHg
+UID:2026096459
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260930T170000
+DTEND;TZID=Europe/Berlin:20260930T180000
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfFOyZKuhc9DUmry71RAr7g
+UID:2026096474
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20260930T180000
+DTEND;TZID=Europe/Berlin:20260930T190000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXcG-MtesUFjbsDwHHAK0Uk
+UID:2026096466
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261008T180000
+DTEND;TZID=Europe/Berlin:20261008T193000
+SUMMARY:Ausschuss für Kultur und Tourismus
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZX7FpZvojPvdyUA2DbnLgHk
+UID:2026106491
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261105T180000
+DTEND;TZID=Europe/Berlin:20261105T190000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZRQuiPLq7_RT8Jd3PpZixp8
+UID:2026116460
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261112T180000
+DTEND;TZID=Europe/Berlin:20261112T190000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZTlXPttCJBwjawj8eut-QJA
+UID:2026116467
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261125T180000
+DTEND;TZID=Europe/Berlin:20261125T190000
+SUMMARY:Ausschuss für Wirtschaftsförderung und Liegenschaften
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZbpzE5FewSUFp7sGNOt2lD0
+UID:2026116479
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261201T180000
+DTEND;TZID=Europe/Berlin:20261201T190000
+SUMMARY:Ausschuss für Bildung, Jugend und Sport
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZbpcpwhLm3AsBUmLRaBpIFs
+UID:2026126471
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261202T180000
+DTEND;TZID=Europe/Berlin:20261202T190000
+SUMMARY:Ausschuss für das Sondervermögen Abwasser
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfPs5U6cn_rBvVp4n5IVvHc
+UID:2026126475
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261203T180000
+DTEND;TZID=Europe/Berlin:20261203T190000
+SUMMARY:Ausschuss für Bauwesen und Umwelt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZQKJ5xArsUQ1tZtZ8Ir3dpI
+UID:2026126489
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261210T180000
+DTEND;TZID=Europe/Berlin:20261210T190000
+SUMMARY:Haupt- und Finanzausschuss
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZfsrS_sP7wVyOTbN1NGeACs
+UID:2026126461
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTAMP:20261026T184002Z
+DTSTART;TZID=Europe/Berlin:20261217T170000
+DTEND;TZID=Europe/Berlin:20261217T180000
+SUMMARY:Rat der Stadt
+DESCRIPTION:Link zur Tagesordnung: https://ris.kalkar.de/tops/?__=UGhVM0hpd2NXNFdFcExjZf4AY2ql3oDjN0IlDGvKAek
+UID:2026126468
+LOCATION:Ratssaal  im Rathaus , Markt 20, 47546 Kalkar
+END:VEVENT
+
+END:VCALENDAR

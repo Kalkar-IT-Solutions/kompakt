@@ -1,0 +1,43 @@
+{
+  "id": "kalkar-kompakt",
+  "horizont": "0.16.0",
+  "name": "Kalkar Kompakt",
+  "role": "Buerger-App fuer Kalkar von Kalkar IT, iOS, Android und Web",
+  "accentName": "Backstein",
+  "light": {
+    "accent": "#A2452C",
+    "on-accent": "#FFFFFF",
+    "accent-tint": "#F6E7E1",
+    "accent-text": "#9A4129"
+  },
+  "dark": {
+    "accent": "#E8906F",
+    "on-accent": "#24120C",
+    "accent-tint": "#2E1D17",
+    "accent-text": "#EE9F81"
+  },
+  "icon": {
+    "_comment": "App-Icon von Kalkar Kompakt: die Buehne von regetskcob, davor das Rathaus Kalkar in Backstein mit Schieferdach, der Turm mit Uhr und rotem Wappen.",
+    "field": "#1B1C19",
+    "glyph": "#FAFAF7",
+    "sky": "#F1EFE6",
+    "sky2": "#D3D1C6",
+    "ground": "#3A3B35",
+    "ground2": "#26271F",
+    "horizon": "#FBFAF4",
+    "outline": "#151612",
+    "obj": {
+      "brick": "#BF5E43",
+      "brickLight": "#E08A68",
+      "brickTower": "#CC6B4E",
+      "brickDark": "#A7523C",
+      "roof": "#4E5058",
+      "roofLight": "#62646C",
+      "spireLight": "#6E707A",
+      "window": "#2E2A28",
+      "clock": "#F1EFE6",
+      "shield": "#D9473A",
+      "cobble": "#4D4E47"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+tags:
+  # Pixel comparisons, made and looked at on macOS; CI runs on Linux and
+  # excludes them (--exclude-tags golden).
+  golden: {}
+  # Screenshots for the offer to the town; only
+  # docs/pdf/kalkar-kompakt-angebot/build.sh runs them.
+  stadt:
+    skip: "Renders the screenshots for the offer; run docs/pdf/kalkar-kompakt-angebot/build.sh."

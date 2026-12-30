@@ -1,0 +1,5 @@
+# Only the settings this project needs; the rest stays at Supabase's
+# defaults. The function is deployed into the knx-monitor project; the app
+# calls it without a Supabase session.
+[functions.kalkar-kompakt]
+verify_jwt = false

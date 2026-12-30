@@ -1,0 +1,211 @@
+{
+ "roadworks": [
+  {
+   "identifier": "2026-053827--vi-bs.2026-10-26_20-00-00-000.devi-bs.2026-10-26_20-00-00-000_010.de1",
+   "icon": "warnkegel",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "51.63948687248328,6.743791968434578,51.630095926729965,6.75078925476331",
+   "point": "51.63948687248328,6.743791968434578",
+   "startLcPosition": "236",
+   "impact": {
+    "lower": "Bergschlag",
+    "upper": "Hünxe",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "CLOSED",
+     "BORDER_RIGHT",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "SHORT_TERM_ROADWORKS",
+   "subtitle": " Arnheim -> Oberhausen",
+   "title": "A3 | Hünxe - Bergschlag",
+   "coordinate": {
+    "lat": 51.63948687248328,
+    "long": 6.743791968434578
+   },
+   "description": [
+    "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+    "27.10.26 20:00 bis zum 28.10.26 05:00 Uhr.",
+    "28.10.26 20:00 bis zum 29.10.26 05:00 Uhr.",
+    "29.10.26 20:00 bis zum 30.10.26 05:00 Uhr.",
+    "02.11.26 20:00 bis zum 03.11.26 05:00 Uhr.",
+    "",
+    "A3: Arnheim -> Oberhausen, zwischen 0.3 km hinter AS Hünxe und 3.0 km vor Bergschlag",
+    "",
+    "Länge: 1.15 km | Maximale Durchfahrtsbreite: 3.25 m",
+    "",
+    "A3 Hünxe Fahrbahninstandhaltung"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2026-053320--vi-bs.2026-10-31_07-30-00-000.de0",
+   "icon": "warnkegel",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "51.84413657533995,6.333140910540637,51.84372498733829,6.335973807604839",
+   "point": "51.84413657533995,6.333140910540637",
+   "startLcPosition": "252",
+   "impact": {
+    "lower": "Hetter",
+    "upper": "Löwenberger Landwehr",
+    "symbols": [
+     "SEPARATE",
+     "ARROW_UP",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "CLOSED"
+    ]
+   },
+   "display_type": "SHORT_TERM_ROADWORKS",
+   "subtitle": " Arnheim -> Oberhausen",
+   "title": "A3 | Löwenberger Landwehr - Hetter",
+   "coordinate": {
+    "lat": 51.84413657533995,
+    "long": 6.333140910540637
+   },
+   "description": [
+    "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+    "31.10.26 von 07:30 bis 16:00 Uhr",
+    "",
+    "A3: Arnheim -> Oberhausen, zwischen 1.7 km hinter Löwenberger Landwehr und 0.6 km vor Hetter",
+    "",
+    "Länge: 0.2 km | Maximale Durchfahrtsbreite: 6.5 m",
+    "",
+    "A3 von Löwenberger Landwehr (Parkplatz) nach Hetter (Parkplatz) Leitungsarbeiten"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2026-039042--vi-bs.2026-07-28_00-00-00-000.devi-zus.2026-07-28_00-00-00-000.de1",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "51.84742266929131,6.302168247108139,51.84640992723549,6.306598588335973",
+   "point": "51.84742266929131,6.302168247108139",
+   "startLcPosition": "253",
+   "impact": {
+    "lower": "Löwenberger Landwehr",
+    "upper": "Emmerich-Ost",
+    "symbols": [
+     "SEPARATE",
+     "ARROW_UP",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "CLOSED"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Arnheim -> Oberhausen",
+   "title": "A3 | Emmerich-Ost - Löwenberger Landwehr",
+   "startTimestamp": "2026-07-28T00:00:00+02:00",
+   "coordinate": {
+    "lat": 51.84742266929131,
+    "long": 6.302168247108139
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 28.07.26 um 00:00 Uhr",
+    "Ende: 05.12.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 05.12.26)",
+    "",
+    "A3: Arnheim -> Oberhausen, zwischen 0.6 km hinter AS Emmerich-Ost und 0.1 km vor Löwenberger Landwehr",
+    "",
+    "Länge: 0.32 km | Maximale Durchfahrtsbreite: 7.5 m",
+    "",
+    "Sperrung Parkplatz Löwenberger Landwehr"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2026-053827--vi-bs.2026-10-26_20-00-00-000.devi-bs.2026-10-26_20-00-00-000_010.de3",
+   "icon": "warnkegel",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "51.63682503218959,6.74528099491859,51.63467239823351,6.746667199024299",
+   "point": "51.63682503218959,6.74528099491859",
+   "startLcPosition": "1000",
+   "impact": {
+    "symbols": [
+     "SEPARATE",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "SHORT_TERM_ROADWORKS",
+   "subtitle": " Hünxe (aus Richtung Hünxe)",
+   "title": "A3 Hünxe Fahrbahninstandhaltung",
+   "coordinate": {
+    "lat": 51.63682503218959,
+    "long": 6.74528099491859
+   },
+   "description": [
+    "Die Baustelle ist zu folgenden Zeiträumen gültig:",
+    "27.10.26 20:00 bis zum 28.10.26 05:00 Uhr.",
+    "28.10.26 20:00 bis zum 29.10.26 05:00 Uhr.",
+    "29.10.26 20:00 bis zum 30.10.26 05:00 Uhr.",
+    "02.11.26 20:00 bis zum 03.11.26 05:00 Uhr.",
+    "",
+    "Auffahrt auf die A3: Hünxe (aus Richtung Hünxe)",
+    "",
+    "Länge: 0.26 km | Maximale Durchfahrtsbreite: 3.25 m",
+    "",
+    "A3 Hünxe Fahrbahninstandhaltung"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2024-026607--vi-bs.2026-10-12_00-00-00-000.devi-zus.2024-07-22_00-00-00-000.de32",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "48.418161101282315,13.40401330186424,48.44212270161587,13.375362021602102",
+   "point": "48.418161101282315,13.40401330186424",
+   "startLcPosition": "1",
+   "impact": {
+    "lower": "Rottal-West",
+    "upper": "Neuhaus am Inn",
+    "symbols": [
+     "SEPARATE",
+     "ARROW_UP",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "CLOSED"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Linz -> Passau",
+   "title": "A3 | Neuhaus am Inn - Rottal-West",
+   "startTimestamp": "2026-10-12T00:00:00+02:00",
+   "coordinate": {
+    "lat": 48.418161101282315,
+    "long": 13.40401330186424
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 12.10.26 um 00:00 Uhr",
+    "Ende: 19.12.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 01.08.27)",
+    "",
+    "A3: Linz -> Passau, zwischen 1.2 km hinter Neuhaus am Inn und 1.6 km vor Rottal-West",
+    "",
+    "Länge: 3.61 km | Maximale Durchfahrtsbreite: 6 m",
+    "",
+    "A3 Brückenneubau"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  }
+ ]
+}

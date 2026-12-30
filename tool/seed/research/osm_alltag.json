@@ -1,0 +1,3898 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-27T09:31:34Z",
+    "timestamp_areas_base": "2026-10-27T02:47:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 260059634,
+      "lat": 51.7069596,
+      "lon": 6.3198674,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1",
+        "addr:postcode": "47546",
+        "addr:street": "Römerstraße",
+        "bettundbike": "yes",
+        "name": "Landhaus Beckmann",
+        "phone": "+49 2824 96256666",
+        "tourism": "hotel",
+        "website": "https://www.landhaus-beckmann.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 264990609,
+      "lat": 51.7450952,
+      "lon": 6.2813492,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282842190,
+      "lat": 51.7237831,
+      "lon": 6.3521807,
+      "tags": {
+        "amenity": "post_box",
+        "operator": "Deutsche Post",
+        "source": "photograph"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282842191,
+      "lat": 51.7245782,
+      "lon": 6.3509864,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "18",
+        "addr:postcode": "47546",
+        "addr:street": "St.-Lambertus-Straße",
+        "name": "Haarstudio M",
+        "operator": "Michaela Schraven",
+        "phone": "+492824 9769666",
+        "shop": "hairdresser",
+        "source": "photograph",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282905994,
+      "lat": 51.7193959,
+      "lon": 6.3450497,
+      "tags": {
+        "amenity": "post_box",
+        "brand": "Deutsche Post",
+        "brand:wikidata": "Q157645",
+        "brand:wikipedia": "en:Deutsche Post",
+        "operator": "Deutsche Post AG",
+        "operator:wikidata": "Q157645",
+        "operator:wikipedia": "en:Deutsche Post",
+        "source": "photograph"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282915572,
+      "lat": 51.7242449,
+      "lon": 6.3537412,
+      "tags": {
+        "information": "map",
+        "map_size": "region",
+        "map_type": "topo",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288534570,
+      "lat": 51.7493283,
+      "lon": 6.3777785,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 288539164,
+      "lat": 51.7474704,
+      "lon": 6.3989181,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 308880557,
+      "lat": 51.730407,
+      "lon": 6.2736936,
+      "tags": {
+        "caravans": "no",
+        "group_only": "yes",
+        "name": "Internationaler Pfadfindertreffpunkt Kalkar",
+        "scout": "yes",
+        "tents": "yes",
+        "toilets:wheelchair": "yes",
+        "tourism": "camp_site",
+        "website": "http://www.ipt-kalkar.de/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309979888,
+      "lat": 51.71005,
+      "lon": 6.3704613,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 309980698,
+      "lat": 51.7101566,
+      "lon": 6.3400361,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "371",
+        "addr:postcode": "47546",
+        "addr:street": "Xantener Straße",
+        "addr:suburb": "Kehrum",
+        "amenity": "fuel",
+        "brand": "bft",
+        "brand:wikidata": "Q1009104",
+        "brand:wikipedia": "de:Bundesverband freier Tankstellen",
+        "fuel:diesel": "yes",
+        "name": "bft",
+        "phone": "+49 2824 962245",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 426969692,
+      "lat": 51.7314747,
+      "lon": 6.2972785,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "5-7",
+        "addr:postcode": "47546",
+        "addr:street": "Kastellstraße",
+        "name": "Wolters Reisemobile",
+        "shop": "car",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 672811407,
+      "lat": 51.7875143,
+      "lon": 6.3176118,
+      "tags": {
+        "name": "Rheinwiese",
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 678774922,
+      "lat": 51.7384296,
+      "lon": 6.2923842,
+      "tags": {
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 678829556,
+      "lat": 51.7375493,
+      "lon": 6.2941947,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "38",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Beginen-Apotheke OHG",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 680104566,
+      "lat": 51.7865016,
+      "lon": 6.3161926,
+      "tags": {
+        "amenity": "post_box",
+        "operator": "Deutsche Post"
+      }
+    },
+    {
+      "type": "node",
+      "id": 683068191,
+      "lat": 51.7724274,
+      "lon": 6.2887138,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "32",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "addr:suburb": "Wissel",
+        "name": "Boot",
+        "shop": "clothes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 683230796,
+      "lat": 51.7730709,
+      "lon": 6.2881585,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "4",
+        "addr:postcode": "47546",
+        "addr:street": "Emmericher Straße",
+        "addr:suburb": "Wissel",
+        "amenity": "library",
+        "lastcheck": "2016-05-26",
+        "name": "Bücherei St. Clemens",
+        "opening_hours": "Su 10:30-12:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 683230797,
+      "lat": 51.7729415,
+      "lon": 6.2891644,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "52",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "addr:suburb": "Wissel",
+        "contact:phone": "+49 2824 6373",
+        "contact:website": "http://www.salon-bouwmann.de/",
+        "female": "yes",
+        "lastcheck": "2016-05-26",
+        "male": "yes",
+        "name": "Salon Bouwmann",
+        "shop": "hairdresser",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 683362820,
+      "lat": 51.7686001,
+      "lon": 6.2924957,
+      "tags": {
+        "amenity": "doctors",
+        "name": "Dr. Neuwirth",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 683362825,
+      "lat": 51.773429,
+      "lon": 6.2846729,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "20",
+        "addr:postcode": "47546",
+        "addr:street": "Emmericher Straße",
+        "addr:suburb": "Wissel",
+        "amenity": "social_facility",
+        "name": "Altenheim St.Helena",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior"
+      }
+    },
+    {
+      "type": "node",
+      "id": 695497770,
+      "lat": 51.7459676,
+      "lon": 6.276996,
+      "tags": {
+        "amenity": "post_box"
+      }
+    },
+    {
+      "type": "node",
+      "id": 701763759,
+      "lat": 51.7689988,
+      "lon": 6.2791604,
+      "tags": {
+        "backrest": "yes",
+        "colour": "brown",
+        "material": "wood",
+        "seats": "4",
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 802164309,
+      "lat": 51.7435145,
+      "lon": 6.2831449,
+      "tags": {
+        "amenity": "post_box",
+        "collection_times": "Mo-Sa 10:00",
+        "operator": "Deutsche Post",
+        "operator:wikidata": "Q157645",
+        "postal_code": "47546"
+      }
+    },
+    {
+      "type": "node",
+      "id": 802164414,
+      "lat": 51.7375458,
+      "lon": 6.2869839,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "6",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "amenity": "fuel",
+        "brand": "SB Tank",
+        "brand:wikidata": "Q96758296",
+        "fuel:diesel": "yes",
+        "fuel:e10": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "SB Tank",
+        "operator": "Manfred Janssen",
+        "payment:uta": "no",
+        "phone": "+49 2824 940 33",
+        "shop": "kiosk",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 854660988,
+      "lat": 51.7364245,
+      "lon": 6.28861,
+      "tags": {
+        "amenity": "post_box"
+      }
+    },
+    {
+      "type": "node",
+      "id": 860046855,
+      "lat": 51.7385023,
+      "lon": 6.2926374,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "25",
+        "addr:postcode": "47546",
+        "addr:street": "Markt",
+        "name": "Stillleben",
+        "tourism": "hotel",
+        "website": "http://www.hotel-stillleben.com",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 879359970,
+      "lat": 51.8139103,
+      "lon": 6.2638503,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 879359975,
+      "lat": 51.8138518,
+      "lon": 6.2643591,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 976500632,
+      "lat": 51.73165,
+      "lon": 6.2987464,
+      "tags": {
+        "brand": "Centershop",
+        "brand:wikidata": "Q108716135",
+        "name": "Centershop",
+        "shop": "variety_store",
+        "wheelchair": "yes",
+        "wheelchair:description": "Nur Behindertentoilette fehlt"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1317144168,
+      "lat": 51.7513394,
+      "lon": 6.3368632,
+      "tags": {
+        "amenity": "fire_station",
+        "name": "Freiw. Feuerwehr"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1317144178,
+      "lat": 51.7513456,
+      "lon": 6.3366153,
+      "tags": {
+        "amenity": "community_centre",
+        "name": "Ritter Elbert Zentrum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1446067398,
+      "lat": 51.7498438,
+      "lon": 6.3931617,
+      "tags": {
+        "leisure": "marina",
+        "name": "WSV Wassersportverein Xanten",
+        "phone": "+49 151 61023790",
+        "seamark:harbour:category": "marina",
+        "seamark:name": "WSV Wassersportverein Xanten",
+        "seamark:type": "harbour",
+        "website": "https://www.wsv-xanten.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1693730735,
+      "lat": 51.7720092,
+      "lon": 6.2974702,
+      "tags": {
+        "board_type": "plants",
+        "check_date": "2024-02-03",
+        "information": "board",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1693730737,
+      "lat": 51.7722633,
+      "lon": 6.3019776,
+      "tags": {
+        "information": "board",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2384350447,
+      "lat": 51.7585321,
+      "lon": 6.3370367,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2384353996,
+      "lat": 51.7620299,
+      "lon": 6.3313946,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2385138866,
+      "lat": 51.8208546,
+      "lon": 6.2630485,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2385138889,
+      "lat": 51.8211216,
+      "lon": 6.2624104,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2459757560,
+      "lat": 51.7728013,
+      "lon": 6.2885443,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2459757563,
+      "lat": 51.7729073,
+      "lon": 6.2886948,
+      "tags": {
+        "amenity": "post_box"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2558734456,
+      "lat": 51.7370747,
+      "lon": 6.2879513,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2836334785,
+      "lat": 51.7510945,
+      "lon": 6.394958,
+      "tags": {
+        "amenity": "toilets",
+        "fee": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3261906039,
+      "lat": 51.7386083,
+      "lon": 6.2930209,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "21,22",
+        "addr:postcode": "47546",
+        "addr:street": "Markt",
+        "amenity": "bank",
+        "atm": "yes",
+        "bic": "WELADED1KLE",
+        "brand": "Sparkasse",
+        "name": "Sparkasse Geschäftsstelle Kalkar",
+        "opening_hours": "Mo-Fr 09:30-12:30, Mo,Tu 14:00-16:00, Th 14:00-18:00; PH off",
+        "operator": "Sparkasse Kleve",
+        "website": "https://www.sparkasse-kleve.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3335213008,
+      "lat": 51.7368166,
+      "lon": 6.2938033,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "49",
+        "addr:postcode": "47546",
+        "addr:street": "Monrestraße",
+        "amenity": "pharmacy",
+        "fax": "+49 2824 804854",
+        "healthcare": "pharmacy",
+        "name": "Nicolai-Apotheke",
+        "opening_hours": "Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:30; Sa 08:30-13:00",
+        "operator": "Markus Haurand",
+        "phone": "+49 2824 2237",
+        "website": "http://www.gesundheit-kalkar.de/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3618381103,
+      "lat": 51.7636001,
+      "lon": 6.3256844,
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657644271,
+      "lat": 51.7634278,
+      "lon": 6.3273076,
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "fee": "no",
+        "toilets:disposal": "flush",
+        "toilets:position": "seated;urinal",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657658664,
+      "lat": 51.7625857,
+      "lon": 6.3257079,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657658666,
+      "lat": 51.7632942,
+      "lon": 6.328112,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657658667,
+      "lat": 51.7633271,
+      "lon": 6.3271745,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657658668,
+      "lat": 51.7634804,
+      "lon": 6.3275242,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657658669,
+      "lat": 51.7636718,
+      "lon": 6.328973,
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3867881233,
+      "lat": 51.7335914,
+      "lon": 6.2923657,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "86",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "contact:phone": "+49 2824 961834",
+        "lastcheck": "2016-05-25",
+        "name": "Pannenbecker KFZ-Ersatzteile",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-13:00",
+        "operator": "Gerhard Pannenbecker KG",
+        "shop": "car_parts"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3867934480,
+      "lat": 51.7390499,
+      "lon": 6.2929029,
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "check_date": "2026-04-20",
+        "fee": "no",
+        "name": "Öffentliche Toiletten am Rathaus",
+        "operator": "Stadt Kalkar",
+        "source": "local_Knowledge",
+        "toilets:disposal": "flush",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3868719848,
+      "lat": 51.760643,
+      "lon": 6.2835784,
+      "tags": {
+        "access": "customers",
+        "amenity": "toilets",
+        "check_date": "2025-06-20",
+        "toilets:disposal": "flush",
+        "unisex": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3868719849,
+      "lat": 51.7616193,
+      "lon": 6.2817815,
+      "tags": {
+        "access": "customers",
+        "amenity": "toilets",
+        "fee": "no",
+        "toilets:disposal": "flush",
+        "unisex": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3868719850,
+      "lat": 51.7612167,
+      "lon": 6.2854892,
+      "tags": {
+        "access": "customers",
+        "amenity": "toilets",
+        "toilets:disposal": "flush",
+        "unisex": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3868719851,
+      "lat": 51.7610506,
+      "lon": 6.2902539,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3868719852,
+      "lat": 51.7625161,
+      "lon": 6.2901015,
+      "tags": {
+        "access": "customers",
+        "amenity": "toilets",
+        "fee": "no",
+        "unisex": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3869262756,
+      "lat": 51.7048235,
+      "lon": 6.3547236,
+      "tags": {
+        "information": "board",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3892445477,
+      "lat": 51.7373501,
+      "lon": 6.2879014,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "26",
+        "addr:postcode": "47546",
+        "addr:street": "Altkalkarer Straße",
+        "brand": "Matratzen Concord",
+        "brand:wikidata": "Q18629057",
+        "name": "Matratzen Concord",
+        "shop": "bed"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3892445497,
+      "lat": 51.7379069,
+      "lon": 6.2868009,
+      "tags": {
+        "amenity": "recycling",
+        "opening_hours": "24/7",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4209040316,
+      "lat": 51.7699769,
+      "lon": 6.2894603,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "2",
+        "addr:postcode": "47546",
+        "addr:street": "Nejwittweg",
+        "addr:suburb": "Wissel",
+        "amenity": "kindergarten",
+        "contact:phone": "+49 2824 6737",
+        "lastcheck": "2016-05-26",
+        "name": "Kath. Kindergarten Dünennest",
+        "operator": "Kath. Kirchengemeinde St. Clemens"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4379469162,
+      "lat": 51.7392866,
+      "lon": 6.2932348,
+      "tags": {
+        "amenity": "charging_station",
+        "amperage": "32",
+        "bicycle": "no",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "name": "Kalkar Grabenstraße",
+        "opening_hours": "24/7",
+        "operator": "RWE-Effizienz",
+        "socket:type2": "2",
+        "voltage": "230"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4433176615,
+      "lat": 51.7516757,
+      "lon": 6.3956988,
+      "tags": {
+        "board_type": "nature",
+        "information": "board",
+        "name": "Flutrinne",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518670003,
+      "lat": 51.7304761,
+      "lon": 6.3024021,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518670004,
+      "lat": 51.7141294,
+      "lon": 6.3611023,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518670005,
+      "lat": 51.7391965,
+      "lon": 6.2963912,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518670006,
+      "lat": 51.7391512,
+      "lon": 6.3030768,
+      "tags": {
+        "bicycle": "yes",
+        "image": "http://www.rogmann.org/osm/img/osm_eos26286.jpg",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518670007,
+      "lat": 51.734948,
+      "lon": 6.3121928,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518670008,
+      "lat": 51.7286484,
+      "lon": 6.3107354,
+      "tags": {
+        "bicycle": "yes",
+        "image": "http://www.rogmann.org/osm/img/osm_eos26278.jpg",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518831001,
+      "lat": 51.7480386,
+      "lon": 6.3724863,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4518831004,
+      "lat": 51.7415992,
+      "lon": 6.3955396,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4522017344,
+      "lat": 51.7859333,
+      "lon": 6.3150302,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4522017345,
+      "lat": 51.7838219,
+      "lon": 6.3131035,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4523859973,
+      "lat": 51.810955,
+      "lon": 6.2704825,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4538108494,
+      "lat": 51.7489583,
+      "lon": 6.3386672,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4538108497,
+      "lat": 51.747287,
+      "lon": 6.3532945,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4538108498,
+      "lat": 51.7660336,
+      "lon": 6.319728,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4538108499,
+      "lat": 51.7566997,
+      "lon": 6.329809,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4538108500,
+      "lat": 51.7416156,
+      "lon": 6.3314804,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4538108501,
+      "lat": 51.741886,
+      "lon": 6.3303161,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867247986,
+      "lat": 51.7355669,
+      "lon": 6.286127,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "13",
+        "addr:postcode": "47546",
+        "addr:street": "Gocher Straße",
+        "name": "Friseurbetrieb Karins Haarmoden",
+        "phone": "+49 2824 5085",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867249685,
+      "lat": 51.735414,
+      "lon": 6.2852633,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "23",
+        "addr:postcode": "47546",
+        "addr:street": "Gocher Straße",
+        "name": "Thoneick Augenoptik & Optometrie",
+        "phone": "+49 2824 927 67",
+        "shop": "optician"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867270489,
+      "lat": 51.7360021,
+      "lon": 6.2880689,
+      "tags": {
+        "brand": "K+K Schuh-Center",
+        "brand:wikidata": "Q100272258",
+        "name": "K+K Schuh-Center",
+        "shop": "shoes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867273885,
+      "lat": 51.7363841,
+      "lon": 6.2878919,
+      "tags": {
+        "brand": "KiK",
+        "brand:wikidata": "Q883965",
+        "brand:wikipedia": "en:KiK",
+        "name": "KiK",
+        "shop": "clothes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867273886,
+      "lat": 51.7358625,
+      "lon": 6.2881869,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "26",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "amenity": "post_office",
+        "brand": "Deutsche Post",
+        "brand:wikidata": "Q157645",
+        "brand:wikipedia": "en:Deutsche Post",
+        "name": "Deutsche Post",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:30",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867273887,
+      "lat": 51.7353642,
+      "lon": 6.2858588,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "17",
+        "addr:postcode": "47546",
+        "addr:street": "Gocher Straße",
+        "name": "K.INK Tattoo",
+        "shop": "tattoo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867276285,
+      "lat": 51.7361183,
+      "lon": 6.2882781,
+      "tags": {
+        "brand": "Takko Fashion",
+        "brand:wikidata": "Q1371302",
+        "name": "Takko Fashion",
+        "shop": "clothes",
+        "short_name": "Takko"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867292685,
+      "lat": 51.7363708,
+      "lon": 6.2867492,
+      "tags": {
+        "brand": "Ernsting's family",
+        "brand:wikidata": "Q1361016",
+        "name": "Ernsting's family",
+        "shop": "clothes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867303085,
+      "lat": 51.73562,
+      "lon": 6.2884605,
+      "tags": {
+        "brand": "Fressnapf",
+        "brand:wikidata": "Q875796",
+        "brand:wikipedia": "en:Fressnapf",
+        "name": "Fressnapf",
+        "shop": "pet",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867323985,
+      "lat": 51.7373541,
+      "lon": 6.2871087,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "10",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "motorcycle:parts": "yes",
+        "motorcycle:repair": "yes",
+        "name": "Wolfgang Winkels Zweiradservice Parts & More",
+        "shop": "motorcycle",
+        "website": "https://www.zweirad-winkels.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867325985,
+      "lat": 51.7350569,
+      "lon": 6.2846906,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "27",
+        "addr:postcode": "47546",
+        "addr:street": "Gocher Straße",
+        "name": "Autoteile Kamphoven",
+        "shop": "car_repair",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867330286,
+      "lat": 51.7369036,
+      "lon": 6.293695,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "47",
+        "addr:postcode": "47546",
+        "addr:street": "Monrestraße",
+        "name": "Flinterhoff",
+        "shop": "gift"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867331786,
+      "lat": 51.7305407,
+      "lon": 6.2995027,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "18",
+        "addr:postcode": "47546",
+        "addr:street": "Oyweg",
+        "name": "Autohaus Evers & Seitz GmbH",
+        "shop": "car_repair"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867337485,
+      "lat": 51.7289154,
+      "lon": 6.2984169,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "51",
+        "addr:postcode": "47546",
+        "addr:street": "Kastellstraße",
+        "name": "Völkers Baustoffhandel",
+        "shop": "doityourself"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5876070289,
+      "lat": 51.7350401,
+      "lon": 6.3115873,
+      "tags": {
+        "leisure": "picnic_table"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5876070290,
+      "lat": 51.7351135,
+      "lon": 6.3110743,
+      "tags": {
+        "name": "Glasatelier Lucas",
+        "operator": "Sabine und Harald Lucas",
+        "phone": "+49 2824 9757646",
+        "shop": "art"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6633538818,
+      "lat": 51.7480258,
+      "lon": 6.3725134,
+      "tags": {
+        "bicycle": "yes",
+        "check_date": "2026-04-20",
+        "description": "Knotenpunktsystem",
+        "emergency_telephone_code": "112",
+        "highway": "emergency_access_point",
+        "hiking": "no",
+        "image": "https://commons.wikimedia.org/wiki/File:Knotenpunkt_59_Niederm%C3%B6rmter_Karte.jpg",
+        "information": "map",
+        "map_size": "region",
+        "map_type": "street",
+        "ref": "KLK 59",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6690976947,
+      "lat": 51.7368255,
+      "lon": 6.2867035,
+      "tags": {
+        "bicycle": "yes",
+        "information": "map",
+        "map_size": "city",
+        "map_type": "street",
+        "name": "Stadtplan",
+        "tourism": "information",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6735537744,
+      "lat": 51.7357499,
+      "lon": 6.2888956,
+      "tags": {
+        "name": "Clever Pflanzencenter",
+        "shop": "florist",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7392984225,
+      "lat": 51.7719684,
+      "lon": 6.2958495,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "37",
+        "addr:postcode": "47546",
+        "addr:street": "Hellendornstraße",
+        "amenity": "bicycle_rental",
+        "name": "Fahrradverleih Kalkar",
+        "website": "https://www.fahrradverleih-grenzland.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7394137691,
+      "lat": 51.7371655,
+      "lon": 6.28738,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7750329316,
+      "lat": 51.7240848,
+      "lon": 6.28904,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "75",
+        "addr:postcode": "47546",
+        "addr:street": "Römerstraße",
+        "amenity": "social_facility",
+        "capacity": "20",
+        "name": "Haus am Monreberg",
+        "social_facility": "group_home",
+        "social_facility:for": "senior"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7756507905,
+      "lat": 51.7106225,
+      "lon": 6.2901545,
+      "tags": {
+        "amenity": "community_centre",
+        "community_centre": "parish_hall",
+        "community_centre:for": "multigeneration",
+        "name": "Ev. Gemeindehaus Neulouisendorf",
+        "social_facility": "outreach"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7756507906,
+      "lat": 51.7106575,
+      "lon": 6.29001,
+      "tags": {
+        "amenity": "community_centre",
+        "community_centre": "youth_centre",
+        "community_centre:for": "juvenile",
+        "name": "Jugendtreff Evangelische Kirche Neulouisendorf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8063532025,
+      "lat": 51.7563764,
+      "lon": 6.2936484,
+      "tags": {
+        "access": "customers",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8071641878,
+      "lat": 51.7604896,
+      "lon": 6.2827851,
+      "tags": {
+        "access": "customers",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8094612044,
+      "lat": 51.7175791,
+      "lon": 6.3429937,
+      "tags": {
+        "amenity": "fire_station",
+        "name": "Löschgruppe Appeldorn",
+        "operator": "Freiwillige Feuerwehr Kalkar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8219405584,
+      "lat": 51.7390523,
+      "lon": 6.296388,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8430128126,
+      "lat": 51.7405209,
+      "lon": 6.2703573,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "3",
+        "addr:postcode": "47546",
+        "addr:street": "Horster Weg",
+        "amenity": "social_facility",
+        "name": "Seniorenresidenz Haus Horst",
+        "social_facility": "group_home",
+        "social_facility:for": "senior",
+        "website": "https://www.altenheime-keller.de/haus-horst-kalkar.html"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8443386977,
+      "lat": 51.7707977,
+      "lon": 6.3244799,
+      "tags": {
+        "leisure": "picnic_table"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8577511597,
+      "lat": 51.7395066,
+      "lon": 6.2955158,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "authentication:none": "yes",
+        "bicycle": "yes",
+        "description": "Stadtwindmühle Kalkar",
+        "fee": "no",
+        "name": "E-Bike-Ladestation",
+        "operator": "Brauhaus Kalkarer Mühle",
+        "socket:schuko": "3",
+        "socket:schuko:voltage": "230"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9596709605,
+      "lat": 51.7377707,
+      "lon": 6.2897402,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9596709606,
+      "lat": 51.7377624,
+      "lon": 6.289729,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9596798734,
+      "lat": 51.7238455,
+      "lon": 6.3519105,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9596798735,
+      "lat": 51.7235203,
+      "lon": 6.3514832,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9596818107,
+      "lat": 51.7448289,
+      "lon": 6.3864279,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9597390856,
+      "lat": 51.7875475,
+      "lon": 6.3111387,
+      "tags": {
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10246741809,
+      "lat": 51.706841,
+      "lon": 6.3204662,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "description": "Landhaus Beckmann\nGenaue Lage unbekannt.",
+        "name": "E-Bike-Ladestation",
+        "operator": "Landhaus Beckmann"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10272720198,
+      "lat": 51.7362816,
+      "lon": 6.2955965,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "8",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "amenity": "social_facility",
+        "check_date": "2025-10-21",
+        "name": "Marienstift - Haus für Senioren",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10272800490,
+      "lat": 51.73996,
+      "lon": 6.293321,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "86",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "amenity": "social_facility",
+        "name": "Seniorenzentrum St. Nikolaus",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10277614136,
+      "lat": 51.7393603,
+      "lon": 6.293574,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "76",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "amenity": "social_facility",
+        "name": "Seniorenzentrum St. Nikolaus Tagespflege Haus Sieben Linden",
+        "social_facility": "day_care"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10298505084,
+      "lat": 51.7365178,
+      "lon": 6.2931097,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1",
+        "addr:postcode": "47546",
+        "addr:street": "Kückstege",
+        "description": "2 großzügige moderne Ferienwohnungen im denkmalgeschützen Gebäude mit bewegter Geschichte.",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Kückstege1",
+        "operator": "Peter Eckartz",
+        "rooms": "3",
+        "tourism": "apartment",
+        "website": "https://www.kueckstege1.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10722811842,
+      "lat": 51.7390906,
+      "lon": 6.2930589,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "authentication:none": "yes",
+        "bicycle": "yes",
+        "capacity": "10",
+        "fee": "no",
+        "opening_hours": "24/7",
+        "operator": "Stadt Kalkar",
+        "socket:schuko": "20",
+        "voltage": "230"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10722811843,
+      "lat": 51.7869656,
+      "lon": 6.3169399,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "capacity": "3",
+        "fee": "no",
+        "opening_hours": "24/7",
+        "operator": "Stadt Kalkar",
+        "socket:device:USB-A": "6",
+        "socket:schuko": "3",
+        "voltage": "230"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10722856110,
+      "lat": 51.7624232,
+      "lon": 6.3259021,
+      "tags": {
+        "access": "customers",
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "description": "Wunderland Kalkar\nGenaue Lage unbekannt.",
+        "operator": "Wunderland Kalkar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10804838392,
+      "lat": 51.7418125,
+      "lon": 6.4099564,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323273,
+      "lat": 51.7367158,
+      "lon": 6.2901027,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "4",
+        "addr:postcode": "47546",
+        "addr:street": "Am Stadtpark",
+        "name": "Altstadtnahe Ferienwohnung in Kalkar",
+        "operator": "Klaus van Elsbergen",
+        "phone": "+49 2824 5602",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/altstadtnahe-ferienwohnung-in-kalkar/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323274,
+      "lat": 51.7457633,
+      "lon": 6.3755658,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "10a",
+        "addr:postcode": "47546",
+        "addr:street": "Nelkenstraße",
+        "name": "Ferienwohnung",
+        "operator": "Leo Lamers",
+        "phone": "+49 2824 5671",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/attraktive-ferienwohnung/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323275,
+      "lat": 51.7906891,
+      "lon": 6.3128453,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "23",
+        "addr:postcode": "47546",
+        "addr:street": "Hansestraße",
+        "name": "B&B Haus Rheinblick",
+        "operator": "Piet van Greuningen",
+        "phone": "+49 2824 9760321",
+        "tourism": "apartment",
+        "website": "https://www.bed-breakfast-grieth.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323276,
+      "lat": 51.7710008,
+      "lon": 6.2861944,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "18",
+        "addr:postcode": "47546",
+        "addr:street": "Prostewardsweg",
+        "name": "Barrierefreie Ferienwohnung Brauer 'Kanonikerhaus'",
+        "operator": "Frau Sonja Brauer",
+        "phone": "+49 2824 7324",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/barrierefreie-ferienwohnung-brauer-kanonikerhaus/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323277,
+      "lat": 51.7886841,
+      "lon": 6.3152598,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "19",
+        "addr:postcode": "47546",
+        "addr:street": "Schloßstraße",
+        "guest_house": "bed_and_breakfast",
+        "name": "Bed and Breakfast \"Haus Grieth\"",
+        "operator": "Frau Katja Hell",
+        "phone": "+49 2824 9763557",
+        "tourism": "guest_house",
+        "website": "https://www.haus-grieth.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323278,
+      "lat": 51.7287459,
+      "lon": 6.3481229,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "247",
+        "addr:postcode": "47546",
+        "addr:street": "Reeser Straße",
+        "guest_house": "pension",
+        "name": "Burg Boetzelaer",
+        "operator": "Maximilian von Wendt",
+        "phone": "+49 2824 977990",
+        "tourism": "hotel",
+        "website": "https://www.burgboetzelaer.de",
+        "wikidata": "Q111852112"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323279,
+      "lat": 51.7506541,
+      "lon": 6.332401,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "13",
+        "addr:postcode": "47546",
+        "addr:street": "Kemkesweg",
+        "name": "Ferienhaus \"Kalkar\"",
+        "operator": "Frau Sonja Wälbers",
+        "phone": "+49 1525 3149022",
+        "tourism": "chalet",
+        "website": "https://www.ferienhaus-kalkar.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323280,
+      "lat": 51.7639976,
+      "lon": 6.2908336,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "11",
+        "addr:postcode": "47546",
+        "addr:street": "Am Pappelwäldchen",
+        "name": "Ferienhaus \"Marie\"",
+        "operator": "Familie Annemarie und Ralf van Wickeren",
+        "phone": "+49 2824 9762003",
+        "tourism": "chalet",
+        "website": "https://www.ferienhaus-marie.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323281,
+      "lat": 51.7625365,
+      "lon": 6.288344,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "25",
+        "addr:postcode": "47546",
+        "addr:street": "Am Tannenbusch",
+        "name": "Ferienhaus \"Seestern\"",
+        "operator": "Familie Schoofs",
+        "phone": "+49 2824 7317",
+        "tourism": "apartment",
+        "website": "https://www.ferienwohnungen-wissel.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323282,
+      "lat": 51.7468246,
+      "lon": 6.3518941,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "149",
+        "addr:postcode": "47546",
+        "addr:street": "Birgelfeld",
+        "name": "Ferienhaus \"van den Boom\"",
+        "operator": "Familie Christina und Ludger van den Boom",
+        "phone": "+49 2824 9620926",
+        "tourism": "apartment",
+        "website": "https://www.birgelfeld.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926323283,
+      "lat": 51.7636776,
+      "lon": 6.2905019,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "17",
+        "addr:postcode": "47546",
+        "addr:street": "Am Pappelwäldchen",
+        "name": "Ferienhaus am See",
+        "operator": "Frau Edeltraud van Elten-Heiming",
+        "phone": "+49 2824 93326",
+        "tourism": "apartment",
+        "website": "https://www.traum-ferienwohnungen.de/223596/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348888,
+      "lat": 51.7228692,
+      "lon": 6.3509339,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "167",
+        "addr:postcode": "47546",
+        "addr:street": "Reeser Straße",
+        "name": "Ferienwohnung \"Haus Änne\"",
+        "operator": "Familie Schoofs",
+        "phone": "+49 2824 3341",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/ferienwohnung-haus-aenne-schoofs/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348889,
+      "lat": 51.7366077,
+      "lon": 6.2940348,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "55",
+        "addr:postcode": "47546",
+        "addr:street": "Monrestraße",
+        "name": "Ferienwohnung \"Berendonk\"",
+        "operator": "Frau Barbara Berendonk",
+        "phone": "+49 2824 2828",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/ferienwohnung-berendonk/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348890,
+      "lat": 51.7255205,
+      "lon": 6.2993426,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1",
+        "addr:postcode": "47546",
+        "addr:street": "Trompetweg",
+        "name": "Ferienwohnung \"Beus\"",
+        "operator": "Frau Helene Beus",
+        "phone": "+49 2824 5796",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/ferienwohnung-beus/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348891,
+      "lat": 51.7521272,
+      "lon": 6.3276578,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "8",
+        "addr:postcode": "47546",
+        "addr:street": "Schwäwelsweg",
+        "name": "Ferienwohnung \"Brücker\"",
+        "operator": "Frau Mechthild Brücker",
+        "phone": "+49 2824 999206",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/ferienwohnung-bruecker/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348892,
+      "lat": 51.7227638,
+      "lon": 6.3507471,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "165",
+        "addr:postcode": "47546",
+        "addr:street": "Reeser Straße",
+        "name": "Ferienwohnung \"H&W Jakobs\"",
+        "operator": "Winfried Jakobs",
+        "phone": "+49 2824 9615548",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348893,
+      "lat": 51.7696588,
+      "lon": 6.2922667,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "67",
+        "addr:postcode": "47546",
+        "addr:street": "Dünenweg",
+        "check_date": "2026-08-12",
+        "name": "Ferienwohnung \"Haus Dünenblick\"",
+        "number_of_apartments": "2",
+        "operator": "Familie Christa & Richard Schoofs",
+        "phone": "+49 2823 207950",
+        "stars": "4",
+        "tourism": "apartment",
+        "website": "https://www.ferienwohnung-wisseler-see.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348894,
+      "lat": 51.7376106,
+      "lon": 6.283114,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "11",
+        "addr:postcode": "47546",
+        "addr:street": "Feldhuysenweg",
+        "name": "Ferienwohnung \"Haus Lena\"",
+        "operator": "Frau Christel van de Löcht",
+        "phone": "+49 2824 5690",
+        "tourism": "apartment",
+        "website": "https://www.loecht.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348895,
+      "lat": 51.7231041,
+      "lon": 6.3481945,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "19",
+        "addr:postcode": "47546",
+        "addr:street": "Kerkpad",
+        "name": "Ferienwohnung \"Hillmer\"",
+        "operator": "Klaus Hillmer",
+        "phone": "+49 2824 5843",
+        "tourism": "apartment",
+        "website": "https://www.ferienwohnung-hillmer.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348896,
+      "lat": 51.750539,
+      "lon": 6.3330149,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "9",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "name": "Ferienwohnung \"Huypen\"",
+        "operator": "Familie Huypen",
+        "phone": "+49 2824 3974",
+        "tourism": "apartment",
+        "website": "https://www.huypen-hoennepel.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348897,
+      "lat": 51.7395003,
+      "lon": 6.2903287,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "27",
+        "addr:postcode": "47546",
+        "addr:street": "Wallstraße",
+        "name": "Ferienwohnung \"Janßen\"",
+        "operator": "Frau Maria Janßen",
+        "phone": "+49 2824 8685",
+        "tourism": "apartment",
+        "website": "https://www.janssen-kalkar.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348898,
+      "lat": 51.7471681,
+      "lon": 6.3362822,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "10",
+        "addr:postcode": "47546",
+        "addr:street": "Hochend",
+        "name": "Ferienwohnung \"Poorten\"",
+        "operator": "Frau Vera Poorten",
+        "phone": "+49 2824 2337",
+        "tourism": "apartment",
+        "website": "https://www.ferienwohnung-poorten.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348899,
+      "lat": 51.7672604,
+      "lon": 6.2914964,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "22",
+        "addr:postcode": "47546",
+        "addr:street": "Friedrich-Ebert-Straße",
+        "name": "Ferienwohnung \"Rose\" und \"Tulpe\"",
+        "number_of_apartments": "2",
+        "operator": "Werner Schoofs",
+        "phone": "+49 2824 7317",
+        "tourism": "apartment",
+        "website": "https://www.ferienwohnungen-wissel.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926348900,
+      "lat": 51.7156132,
+      "lon": 6.3199937,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "193",
+        "addr:postcode": "47546",
+        "addr:street": "Xantener Straße",
+        "name": "Ferienwohnung \"Verweyen\"",
+        "operator": "Familie Verweyen",
+        "phone": "+49 2824 5325",
+        "tourism": "apartment"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926391932,
+      "lat": 51.7298975,
+      "lon": 6.2866184,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "43",
+        "addr:postcode": "47546",
+        "addr:street": "Postweg",
+        "name": "Ferienwohnung Kirchner \"Kalkarberg\"",
+        "operator": "Familie Karla und Ralf Kirchner",
+        "phone": "+49 151 15911784",
+        "tourism": "apartment",
+        "website": "https://www.ferien-kirchner.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926391933,
+      "lat": 51.8100609,
+      "lon": 6.2418365,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "181",
+        "addr:postcode": "47546",
+        "addr:street": "Emmericher Straße",
+        "name": "Ferienwohnungen \"Königsgut 1\"",
+        "operator": "Martin Schäpers",
+        "phone": "+49 2824 9399541",
+        "stars": "4",
+        "tourism": "apartment",
+        "website": "https://www.koenigsgut.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926391934,
+      "lat": 51.741005,
+      "lon": 6.2928011,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "111",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "name": "Gästeappartements \"Vreden\"",
+        "phone": "+49 2824 80234",
+        "tourism": "apartment",
+        "website": "https://www.kalkar.de/de/unterkuenfte/gaestezimmer-vreden/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926391935,
+      "lat": 51.7890032,
+      "lon": 6.2981749,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "38",
+        "addr:postcode": "47546",
+        "addr:street": "Weidenweg",
+        "guest_house": "pension",
+        "name": "Gästezimmer Schwalbennest",
+        "operator": "Eheleute Fischer",
+        "phone": "+49 2824 6682",
+        "tourism": "guest_house",
+        "website": "https://www.schwalbennest-ferienzimmer.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10926391936,
+      "lat": 51.7667369,
+      "lon": 6.2871478,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "2a",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "name": "Jugendgästehaus Mühle Wissel",
+        "operator": "Karl Heinz Lammerich",
+        "phone": "+49 2822 51231",
+        "tourism": "apartment",
+        "website": "https://www.muehle-wissel.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11185019768,
+      "lat": 51.77214,
+      "lon": 6.2956988,
+      "tags": {
+        "amenity": "post_box",
+        "operator": "Deutsche Post",
+        "post_box:type": "lamp"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11266271246,
+      "lat": 51.773702,
+      "lon": 6.2897157,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "33",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "name": "Ferienwohnung \"Leukers-Thul\"",
+        "phone": "+49 2824 97230",
+        "tourism": "apartment",
+        "website": "https://www.urlaub-in-wissel.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11278433395,
+      "lat": 51.7347576,
+      "lon": 6.2973458,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "14",
+        "addr:postcode": "47546",
+        "addr:street": "Am Bollwerk",
+        "amenity": "school",
+        "check_date": "2026-09-12",
+        "contact:phone": "+49 2824 13290",
+        "contact:website": "https://www.realschule-kalkar.de",
+        "name": "Städtische Realschule"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11278433396,
+      "lat": 51.7343384,
+      "lon": 6.2976441,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "18",
+        "addr:postcode": "47546",
+        "addr:street": "Am Bollwerk",
+        "amenity": "school",
+        "contact:fax": "+49 2824 13245",
+        "contact:phone": "+49 2824 13250",
+        "contact:website": "https://loerks.jimdofree.com",
+        "name": "Josef-Lörks-Schule, katholische Grundschule"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11278433397,
+      "lat": 51.7345677,
+      "lon": 6.2987148,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "16",
+        "addr:postcode": "47546",
+        "addr:street": "Am Bollwerk",
+        "amenity": "school",
+        "contact:phone": "+49 2824 13280",
+        "contact:website": "https://jan-joest-gymnasium.de",
+        "name": "Jan-Joest-Gymnasium",
+        "short_name": "JJG"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11521221209,
+      "lat": 51.7076685,
+      "lon": 6.3350312,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "5",
+        "addr:postcode": "47546",
+        "addr:street": "Bruchweg",
+        "name": "Ferienwohnung Hans und Ferienwohnung Marlis",
+        "number_of_apartments": "2",
+        "phone": "+49 2825 5939482",
+        "tourism": "apartment",
+        "website": "https://www.ferienwohnungen-keppeln.de"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11559655281,
+      "lat": 51.7380584,
+      "lon": 6.2896085,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "opening_hours": "24/7",
+        "operator": "Stadt Kalkar",
+        "socket:type2": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11559663500,
+      "lat": 51.7390467,
+      "lon": 6.2933475,
+      "tags": {
+        "description": "Stadt Kalkar",
+        "information": "map",
+        "map_size": "city",
+        "map_type": "street",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11560020358,
+      "lat": 51.7865139,
+      "lon": 6.3163467,
+      "tags": {
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "opening_hours": "24/7",
+        "operator": "Stadt Kalkar",
+        "socket:type2": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11690574078,
+      "lat": 51.7349566,
+      "lon": 6.2848851,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1",
+        "addr:postcode": "47546",
+        "addr:street": "Birkenallee",
+        "amenity": "community_centre",
+        "community_centre": "youth_centre",
+        "name": "KOT-Heim der Stadt Kalkar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11690574079,
+      "lat": 51.7348918,
+      "lon": 6.2850286,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1a",
+        "addr:postcode": "47546",
+        "addr:street": "Birkenallee",
+        "amenity": "community_centre",
+        "community_centre": "youth_centre",
+        "name": "Ev. Jugendhaus Altkalkar der Evangelischen Kirchengemeinde Kalkar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11730173227,
+      "lat": 51.7710438,
+      "lon": 6.301152,
+      "tags": {
+        "information": "board",
+        "name": "Wisseler Dünen",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11744800808,
+      "lat": 51.7368961,
+      "lon": 6.2969723,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "9",
+        "addr:postcode": "47546",
+        "addr:street": "Burggarten",
+        "amenity": "kindergarten",
+        "name": "St. Nikolaus Kita",
+        "operator": "Kath. Kirchengemeinde Heilig Geist",
+        "phone": "+49 2824 2980"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11744800809,
+      "lat": 51.7347444,
+      "lon": 6.2857059,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1",
+        "addr:postcode": "47546",
+        "addr:street": "Fichtenweg",
+        "amenity": "kindergarten",
+        "name": "WurzelWerk",
+        "operator": "Kolping Kindergarten Kalkar-Altkalkar e.V.",
+        "phone": "+49 2824 9617028"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11744800810,
+      "lat": 51.7363355,
+      "lon": 6.2848866,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "8",
+        "addr:postcode": "47546",
+        "addr:street": "Karl-Leisner-Platz",
+        "amenity": "kindergarten",
+        "name": "Kolping-Kindergarten Kalkar-Altkalkar e.V.",
+        "operator": "Kolping Kindergarten Kalkar-Altkalkar e.V.",
+        "phone": "+49 2824 2790"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12353813703,
+      "lat": 51.7374118,
+      "lon": 6.2915437,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "10, 12",
+        "addr:postcode": "47546",
+        "addr:street": "Jan-Joest-Straße",
+        "amenity": "library",
+        "name": "Katholische Öffentliche Bücherei (KÖB) St. Nicolai Kalkar",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12353813704,
+      "lat": 51.7239766,
+      "lon": 6.3514223,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "13",
+        "addr:postcode": "47546",
+        "addr:street": "St.-Lambertus-Straße",
+        "amenity": "library",
+        "name": "Katholische öffentliche Bücherei (KÖB) St. Lambertus Appeldorn"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12353813705,
+      "lat": 51.7512263,
+      "lon": 6.336456,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "32 - 34",
+        "addr:postcode": "47546",
+        "addr:street": "Kirchfeld",
+        "amenity": "library",
+        "name": "Bücherei Hönnepel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12353813706,
+      "lat": 51.7730842,
+      "lon": 6.2880877,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "19",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "amenity": "community_centre",
+        "community_centre": "youth_centre",
+        "name": "Jugendfreizeittreff Wissel Dorf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12353813707,
+      "lat": 51.7427622,
+      "lon": 6.2959179,
+      "tags": {
+        "amenity": "community_centre",
+        "community_centre": "jugend-container_in_der_graben-_und_wallzone"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12357515757,
+      "lat": 51.7339812,
+      "lon": 6.2977077,
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12801086567,
+      "lat": 51.7301598,
+      "lon": 6.2923215,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "37",
+        "addr:postcode": "47546",
+        "addr:street": "Talstraße",
+        "amenity": "doctors",
+        "check_date": "2025-04-30",
+        "fax": "+49 2824 8749",
+        "healthcare": "doctor",
+        "name": "Gemeinschaftspraxis am Monreberg",
+        "opening_hours": "Mo-Fr 08:00-12:00; Mo,Tu,Th 15:00-18:00",
+        "phone": "+49 2824 93060",
+        "website": "https://www.praxis-am-monreberg.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12858028520,
+      "lat": 51.7467804,
+      "lon": 6.2751564,
+      "tags": {
+        "bicycle": "yes",
+        "information": "guidepost",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13021728747,
+      "lat": 51.7358199,
+      "lon": 6.2875073,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:contactless": "yes",
+        "authentication:none": "yes",
+        "bicycle": "no",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "fixme": "EVSE fehlt",
+        "man_made": "charge_point",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "network": "EnBW mobility+",
+        "opening_hours": "24/7",
+        "operator": "EnBW mobility+ AG und Co.KG",
+        "parking:fee": "no",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "200 kW"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13021728748,
+      "lat": 51.7358545,
+      "lon": 6.2875573,
+      "tags": {
+        "access": "yes",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:contactless": "yes",
+        "authentication:none": "yes",
+        "bicycle": "no",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "fixme": "EVSE fehlt",
+        "man_made": "charge_point",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "network": "EnBW mobility+",
+        "opening_hours": "24/7",
+        "operator": "EnBW mobility+ AG und Co.KG",
+        "parking:fee": "no",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "200 kW"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13393146439,
+      "lat": 51.7672448,
+      "lon": 6.3076886,
+      "tags": {
+        "leisure": "picnic_table"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13393146457,
+      "lat": 51.7719819,
+      "lon": 6.3096701,
+      "tags": {
+        "leisure": "picnic_table"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13861336034,
+      "lat": 51.7719944,
+      "lon": 6.3044599,
+      "tags": {
+        "access": "yes",
+        "direction": "0-360",
+        "ele": "20",
+        "fee": "no",
+        "height": "6",
+        "man_made": "tower",
+        "material": "wood",
+        "name": "Wisseler Dünen",
+        "observation": "landscape",
+        "opening_hours": "24/7",
+        "tourism": "viewpoint",
+        "tower:type": "observation"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13897443703,
+      "lat": 51.76954,
+      "lon": 6.28616,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "5",
+        "addr:postcode": "47546",
+        "addr:street": "Anton-Heuken-Straße",
+        "addr:suburb": "Wissel",
+        "description": "Blumengroßhandel für Floristen und Fachgeschäfte am Niederrhein — Schnittblumen, Topfpflanzen, Schnittgrün und Dekomaterial. Lieferung 6 Tage Mo–Sa zwischen Niederrhein, Münsterland, Ruhrgebiet und Rheinland.",
+        "name": "Blumengroßhandel Osterkamp",
+        "official_name": "Blumengroßhandel Herbert Osterkamp GbR",
+        "opening_hours": "Mo-Fr 06:30-16:30",
+        "operator": "Blumengroßhandel Herbert Osterkamp GbR",
+        "phone": "+49 2824 998960",
+        "shop": "florist",
+        "start_date": "1973",
+        "website": "https://blumen-osterkamp.de",
+        "wholesale": "yes",
+        "wikidata": "Q139989241"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53166761,
+      "center": {
+        "lat": 51.7856199,
+        "lon": 6.3165935
+      },
+      "tags": {
+        "name": "Stockanker",
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53265307,
+      "center": {
+        "lat": 51.7406927,
+        "lon": 6.2896285
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53265718,
+      "center": {
+        "lat": 51.7368637,
+        "lon": 6.2909445
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Stadtpark"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53767894,
+      "center": {
+        "lat": 51.7380527,
+        "lon": 6.2962274
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53773401,
+      "center": {
+        "lat": 51.7329765,
+        "lon": 6.2963943
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "29",
+        "addr:postcode": "47546",
+        "addr:street": "Xantener Straße",
+        "amenity": "police",
+        "name": "Bezirksdienststelle Kalkar",
+        "phone": "+49 2821 504-1620"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53773409,
+      "center": {
+        "lat": 51.7369115,
+        "lon": 6.2885311
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53773412,
+      "center": {
+        "lat": 51.7348621,
+        "lon": 6.2909564
+      },
+      "tags": {
+        "amenity": "fire_station",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53870923,
+      "center": {
+        "lat": 51.7872182,
+        "lon": 6.3163626
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "30",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Markt",
+        "amenity": "social_facility",
+        "building": "yes",
+        "name": "St. Marien - Haus für Senioren",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior",
+        "source": "Geoatlas NRW, ALK"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53876304,
+      "center": {
+        "lat": 51.7885054,
+        "lon": 6.3141974
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Ehrenmal"
+      }
+    },
+    {
+      "type": "way",
+      "id": 54412280,
+      "center": {
+        "lat": 51.76845,
+        "lon": 6.2908982
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 59373983,
+      "center": {
+        "lat": 51.7103465,
+        "lon": 6.2900743
+      },
+      "tags": {
+        "leisure": "playground",
+        "source": "extrapolation"
+      }
+    },
+    {
+      "type": "way",
+      "id": 149382496,
+      "center": {
+        "lat": 51.764974,
+        "lon": 6.3233648
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "110-120",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "building": "yes",
+        "name": "Charlotte",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 149382949,
+      "center": {
+        "lat": 51.7645658,
+        "lon": 6.3240679
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "110-120",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "building": "yes",
+        "name": "Barbara",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 173669109,
+      "center": {
+        "lat": 51.7361444,
+        "lon": 6.2893804
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "15",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "brand": "JYSK",
+        "brand:wikidata": "Q138913",
+        "brand:wikipedia": "en:Jysk (store)",
+        "building": "retail",
+        "contact:phone": "+49 2824 9620620",
+        "lastcheck": "2016-05-25",
+        "name": "JYSK",
+        "old_name": "Dänisches Bettenlager",
+        "opening_hours": "Mo-Fr 09:30-18:30; Sa 09:30-16:00",
+        "shop": "furniture",
+        "wheelchair": "limited",
+        "wheelchair:description": "Nur Behindertentoilette fehlt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 205276975,
+      "center": {
+        "lat": 51.7649325,
+        "lon": 6.2938131
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Wisseler Park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 235863133,
+      "center": {
+        "lat": 51.7566547,
+        "lon": 6.2935991
+      },
+      "tags": {
+        "access": "customers",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 236992673,
+      "center": {
+        "lat": 51.7737945,
+        "lon": 6.2887087
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "29",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "amenity": "school",
+        "denomination": "catholic",
+        "grades": "1-4",
+        "name": "St. Luthard-Schule, katholische Grundschule Wissel",
+        "religion": "christian",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 245827685,
+      "center": {
+        "lat": 51.7414486,
+        "lon": 6.4095267
+      },
+      "tags": {
+        "access": "customers",
+        "addr:housenumber": "151 A",
+        "addr:street": "Husenweg",
+        "fee": "yes",
+        "internet_access": "no",
+        "name": "Camping Niederrhein",
+        "operator": "J. Nünninghoff",
+        "payment:cash": "yes",
+        "phone": "+49 2804 8128",
+        "shower": "yes",
+        "tourism": "camp_site",
+        "website": "http://camping-niederrhein.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254689149,
+      "center": {
+        "lat": 51.7371026,
+        "lon": 6.2931948
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "36",
+        "addr:postcode": "47546",
+        "addr:street": "Monrestraße",
+        "amenity": "post_office",
+        "brand": "Deutsche Post",
+        "brand:wikidata": "Q157645",
+        "brand:wikipedia": "en:Deutsche Post",
+        "building": "yes",
+        "name": "Deutsche Post",
+        "opening_hours": "Mo-Fr 09:00-13:00,14:30-18:00; Sa 09:00-13:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254689515,
+      "center": {
+        "lat": 51.7379038,
+        "lon": 6.2911753
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "7-11",
+        "addr:postcode": "47546",
+        "addr:street": "Altkalkarer Straße",
+        "amenity": "bank",
+        "atm": "yes",
+        "bic": "GENODED1KLL",
+        "brand": "Volksbank",
+        "building": "yes",
+        "name": "Volksbank Geschäftsstelle Kalkar",
+        "network": "BankCard ServiceNetz",
+        "opening_hours": "Mo-We 09:30-12:30, 14:00-17:00; Th 09:30-12:30, 14:00-18:00; Fr 09:30-12:30, 14:00-17:00; PH off",
+        "operator": "Volksbank Kleverland eG",
+        "website": "https://www.volksbank-kleverland.de/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254689546,
+      "center": {
+        "lat": 51.7391968,
+        "lon": 6.2929115
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "69",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "amenity": "townhall",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254689553,
+      "center": {
+        "lat": 51.7391209,
+        "lon": 6.2953962
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Radsport Giltjes",
+        "shop": "bicycle",
+        "website": "https://www.giltjes.de/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254690306,
+      "center": {
+        "lat": 51.7376047,
+        "lon": 6.2867334
+      },
+      "tags": {
+        "amenity": "car_wash",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254691422,
+      "center": {
+        "lat": 51.7331924,
+        "lon": 6.294678
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "51",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:e10": "yes",
+        "fuel:lpg": "yes",
+        "name": "tank point",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "operator": "Giesen GmbH",
+        "self_service": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254691520,
+      "center": {
+        "lat": 51.740061,
+        "lon": 6.2935893
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "86-88",
+        "addr:postcode": "47546",
+        "addr:street": "Grabenstraße",
+        "amenity": "hospital",
+        "building": "yes",
+        "contact:phone": "+49 2824 170",
+        "contact:website": "http://www.kkikk.de/snh/index.html",
+        "healthcare": "hospital",
+        "name": "St. Nikolaus-Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714020,
+      "center": {
+        "lat": 51.7406842,
+        "lon": 6.2859799
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "8",
+        "addr:postcode": "47546",
+        "addr:street": "Tiller Straße",
+        "amenity": "kindergarten",
+        "building": "kindergarten",
+        "contact:phone": "+49 2824 4594",
+        "lastcheck": "2016-05-25",
+        "name": "Kindergarten Eulenspiegel",
+        "operator": "Elterninitiative Kindergarten Eulenspiegel e. V.",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714045,
+      "center": {
+        "lat": 51.7637663,
+        "lon": 6.3260695
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "110-120",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "building": "yes",
+        "check_date": "2025-12-09",
+        "name": "Plaza",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714364,
+      "center": {
+        "lat": 51.76452,
+        "lon": 6.3282771
+      },
+      "tags": {
+        "amenity": "toilets",
+        "fee": "no",
+        "height": "4",
+        "toilets:disposal": "flush",
+        "toilets:position": "seated;urinal",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 259198778,
+      "center": {
+        "lat": 51.7450601,
+        "lon": 6.3858349
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "1-7",
+        "addr:postcode": "47546",
+        "addr:street": "Mittelsandweg",
+        "addr:suburb": "Niedermörbter",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "Freiwillige Feuerwehr Niedermörmter",
+        "operator": "Stadt Kalkar",
+        "source": "NRW Geobasis ALK"
+      }
+    },
+    {
+      "type": "way",
+      "id": 262910742,
+      "center": {
+        "lat": 51.7510733,
+        "lon": 6.3314237
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "7",
+        "addr:postcode": "47546",
+        "addr:street": "Schwäwelsweg",
+        "building": "yes",
+        "internet_access": "wlan",
+        "name": "Casa Markus",
+        "phone": "+49 1573 6225168",
+        "tourism": "chalet",
+        "website": "https://fewo-casa-markus.de/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361018701,
+      "center": {
+        "lat": 51.7649356,
+        "lon": 6.3285265
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361020518,
+      "center": {
+        "lat": 51.7643752,
+        "lon": 6.3281006
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Fire Chief"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361106817,
+      "center": {
+        "lat": 51.7647915,
+        "lon": 6.3283274
+      },
+      "tags": {
+        "tourism": "picnic_site"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361106818,
+      "center": {
+        "lat": 51.7651511,
+        "lon": 6.3279317
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Demolitions Derby"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361106825,
+      "center": {
+        "lat": 51.7646349,
+        "lon": 6.327495
+      },
+      "tags": {
+        "description": "Innenschaufeln der Turbine",
+        "information": "board",
+        "name": "Turbine",
+        "tourism": "information"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361112109,
+      "center": {
+        "lat": 51.7638097,
+        "lon": 6.3281633
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Flying Elephant"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361112110,
+      "center": {
+        "lat": 51.7640172,
+        "lon": 6.3274601
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Mini Scooter"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361248822,
+      "center": {
+        "lat": 51.7635533,
+        "lon": 6.3289292
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "layer": "1",
+        "outdoor_seating": "yes",
+        "smoking": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361249261,
+      "center": {
+        "lat": 51.7632113,
+        "lon": 6.3291883
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "layer": "1",
+        "outdoor_seating": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361249435,
+      "center": {
+        "lat": 51.7630071,
+        "lon": 6.328732
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "outdoor_seating": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361253291,
+      "center": {
+        "lat": 51.7633953,
+        "lon": 6.3283052
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "layer": "1",
+        "outdoor_seating": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361264817,
+      "center": {
+        "lat": 51.76299,
+        "lon": 6.3278074
+      },
+      "tags": {
+        "access": "customers",
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 383531891,
+      "center": {
+        "lat": 51.7353399,
+        "lon": 6.2921927
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Spielplatz am Stadtpark",
+        "source": "local_knowledge"
+      }
+    },
+    {
+      "type": "way",
+      "id": 383588476,
+      "center": {
+        "lat": 51.7601716,
+        "lon": 6.2852073
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "15",
+        "addr:postcode": "47546",
+        "addr:street": "Zum Wisseler See",
+        "addr:suburb": "Wissel",
+        "description": "dog allowed",
+        "fee": "yes",
+        "internet_access": "yes",
+        "name": "Ferien- und Campingpark Wisseler See",
+        "phone": "+49 2824 9631-0",
+        "tents": "yes",
+        "tourism": "camp_site",
+        "website": "https://www.wisseler-see.de/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 383616693,
+      "center": {
+        "lat": 51.7293042,
+        "lon": 6.2950363
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "19",
+        "addr:postcode": "47546",
+        "addr:street": "Auf dem Großen Damm",
+        "building": "yes",
+        "name": "EAGO Deutschland",
+        "operator": "EAGO Deutschland GmbH",
+        "shop": "bathroom_furnishing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 434912186,
+      "center": {
+        "lat": 51.787912,
+        "lon": 6.3127892
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 476184416,
+      "center": {
+        "lat": 51.7213745,
+        "lon": 6.3553975
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "29",
+        "addr:postcode": "47546",
+        "addr:street": "Marienbaumer Straße",
+        "amenity": "kindergarten",
+        "name": "Kindergarten St. Lambertus",
+        "operator": "Kath. Kirchengemeinde Heilig Geist",
+        "phone": "+49 2824 3350"
+      }
+    },
+    {
+      "type": "way",
+      "id": 512598893,
+      "center": {
+        "lat": 51.7593751,
+        "lon": 6.2900576
+      },
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "way",
+      "id": 512598896,
+      "center": {
+        "lat": 51.7643058,
+        "lon": 6.293878
+      },
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "way",
+      "id": 848406442,
+      "center": {
+        "lat": 51.7073295,
+        "lon": 6.3334012
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 850230273,
+      "center": {
+        "lat": 51.7565629,
+        "lon": 6.2944836
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "20",
+        "addr:postcode": "47546",
+        "addr:street": "Fingerhutshof",
+        "amenity": "community_centre",
+        "community_centre": "youth_centre",
+        "description": "Für Kinder und Jugendgruppen, für Tagesveranstaltungen, Übernachtungen bis 60 Personen und für Seminare aus dem Bereich der Kinder und Jugendarbeit",
+        "name": "Jugendfreizeitstätte Fingerhutshof",
+        "opening_hours": "\"Anmietung Haupthaus ganzjährig möglich, Scheunen 01.05.-30.09. nutzbar\"",
+        "operator": "Kreis Kleve",
+        "phone": "+49 2824 97192-10"
+      }
+    },
+    {
+      "type": "way",
+      "id": 865331929,
+      "center": {
+        "lat": 51.7448276,
+        "lon": 6.2834786
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 865331930,
+      "center": {
+        "lat": 51.7410548,
+        "lon": 6.2863384
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 865389745,
+      "center": {
+        "lat": 51.7473787,
+        "lon": 6.2778067
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 869910479,
+      "center": {
+        "lat": 51.7452252,
+        "lon": 6.3870446
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "8",
+        "addr:postcode": "47546",
+        "addr:street": "Mittelsandweg",
+        "amenity": "kindergarten",
+        "name": "St. Barnabas",
+        "operator": "Kath. Kirchengemeinde Heilig Geist",
+        "phone": "+49 2824 2739"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875747815,
+      "center": {
+        "lat": 51.7281641,
+        "lon": 6.3481364
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875835641,
+      "center": {
+        "lat": 51.7241511,
+        "lon": 6.3497131
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875839529,
+      "center": {
+        "lat": 51.7256528,
+        "lon": 6.3485717
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "10",
+        "addr:postcode": "47546",
+        "addr:street": "Heinrich-Eger-Straße",
+        "amenity": "school",
+        "denomination": "catholic",
+        "grades": "1-4",
+        "name": "Heinrich-Eger-Schule, katholische Grundschule Appeldorn",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875846329,
+      "center": {
+        "lat": 51.7208782,
+        "lon": 6.3493646
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 907840252,
+      "center": {
+        "lat": 51.7405612,
+        "lon": 6.2711166
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 907840254,
+      "center": {
+        "lat": 51.74064,
+        "lon": 6.2709038
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 963263188,
+      "center": {
+        "lat": 51.7625242,
+        "lon": 6.3264742
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "110-120",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "building": "yes",
+        "check_date": "2025-12-09",
+        "name": "Kernie's",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 976141993,
+      "center": {
+        "lat": 51.7707539,
+        "lon": 6.2899019
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1093814055,
+      "center": {
+        "lat": 51.7435264,
+        "lon": 6.2798835
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1108305942,
+      "center": {
+        "lat": 51.7507515,
+        "lon": 6.3359678
+      },
+      "tags": {
+        "leisure": "playground",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1148280905,
+      "center": {
+        "lat": 51.7689063,
+        "lon": 6.2849093
+      },
+      "tags": {
+        "leisure": "park",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1148280906,
+      "center": {
+        "lat": 51.7687251,
+        "lon": 6.2861237
+      },
+      "tags": {
+        "leisure": "park",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1161734059,
+      "center": {
+        "lat": 51.7421267,
+        "lon": 6.4094403
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1235206422,
+      "center": {
+        "lat": 51.733074,
+        "lon": 6.2708458
+      },
+      "tags": {
+        "access": "military",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1243728593,
+      "center": {
+        "lat": 51.7859079,
+        "lon": 6.3144135
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1a",
+        "addr:postcode": "47546",
+        "addr:street": "Stadtwall",
+        "amenity": "kindergarten",
+        "contact:phone": "+49 2824 6109",
+        "name": "Kindergarten Die Deichspatzen",
+        "operator": "Kath. Kirchengemeinde St. Clemens"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887641,
+      "center": {
+        "lat": 51.735448,
+        "lon": 6.3330366
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887642,
+      "center": {
+        "lat": 51.7447602,
+        "lon": 6.3736662
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887644,
+      "center": {
+        "lat": 51.7440199,
+        "lon": 6.380379
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887645,
+      "center": {
+        "lat": 51.7904726,
+        "lon": 6.313427
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887646,
+      "center": {
+        "lat": 51.7740646,
+        "lon": 6.2891085
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887647,
+      "center": {
+        "lat": 51.7401589,
+        "lon": 6.2922977
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887648,
+      "center": {
+        "lat": 51.7256699,
+        "lon": 6.3488757
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887649,
+      "center": {
+        "lat": 51.7453661,
+        "lon": 6.3861916
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1442865370,
+      "center": {
+        "lat": 51.7319478,
+        "lon": 6.2927422
+      },
+      "tags": {
+        "amenity": "kindergarten",
+        "name": "Kita Abenteuerland",
+        "operator": "Kolping Kindergarten Kalkar-Altkalkar e.V.",
+        "phone": "+49 2824 9777793"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1460284950,
+      "center": {
+        "lat": 51.7672858,
+        "lon": 6.2860039
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "1c",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "addr:suburb": "Wissel",
+        "amenity": "fire_station",
+        "building": "fire_station",
+        "name": "Freiwillige Feuerwehr Kalkar, Löschgruppe Wissel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1510425209,
+      "center": {
+        "lat": 51.7627113,
+        "lon": 6.3269851
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1510425211,
+      "center": {
+        "lat": 51.7652707,
+        "lon": 6.3276984
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1510425216,
+      "center": {
+        "lat": 51.7652673,
+        "lon": 6.3272619
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1562178103,
+      "center": {
+        "lat": 51.7636345,
+        "lon": 6.2921302
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569514010,
+      "center": {
+        "lat": 51.7508033,
+        "lon": 6.3359272
+      },
+      "tags": {
+        "access": "yes",
+        "leisure": "playground",
+        "name": "Spielplatz am Ritter-Elbert-Zentrum",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 3412625,
+      "center": {
+        "lat": 51.7637577,
+        "lon": 6.3248738
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "110-120",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "building": "yes",
+        "name": "Rosalie",
+        "tourism": "hotel",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16520600,
+      "center": {
+        "lat": 51.7637505,
+        "lon": 6.3249391
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "110-120",
+        "addr:postcode": "47546",
+        "addr:street": "Griether Straße",
+        "name": "Wunderland Kalkar",
+        "phone": "+49 2824 9100",
+        "tourism": "hotel",
+        "type": "site",
+        "website": "https://www.wunderlandkalkar.eu"
+      }
+    }
+  ]
+}

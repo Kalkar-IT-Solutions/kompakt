@@ -1,0 +1,669 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-27T08:57:01Z",
+    "timestamp_areas_base": "2026-10-27T02:42:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 276963962,
+      "lat": 51.7193815,
+      "lon": 6.3452766,
+      "tags": {
+        "amenity": "pub",
+        "created_by": "Potlatch 0.9c",
+        "name": "Spickermann",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282902874,
+      "lat": 51.7236894,
+      "lon": 6.3526213,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Wirtshaus Op den Huck / Janßen",
+        "phone": "+49 2824 2207",
+        "website": "https://www.op-den-huck.com/",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 282905997,
+      "lat": 51.7193151,
+      "lon": 6.3449329,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "Rosa Grill",
+        "source": "photograph",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 365509579,
+      "lat": 51.7387526,
+      "lon": 6.2930086,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "20",
+        "addr:postcode": "47546",
+        "addr:street": "Markt",
+        "amenity": "restaurant",
+        "cuisine": "german",
+        "indoor_seating": "yes",
+        "name": "Ratskeller im Rathaus",
+        "opening_hours": "Mo off; Tu-Sa 11:30-13:30,17:15-20:30; Su,PH 11:00-20:00",
+        "operator": "Dennis Haps",
+        "outdoor_seating": "yes",
+        "phone": "+4928242460",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 385541723,
+      "lat": 51.740483,
+      "lon": 6.2704514,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Café der Seniorenresidenz Haus Horst",
+        "phone": "+49 2824 204125",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 413764710,
+      "lat": 51.7874177,
+      "lon": 6.3174353,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "6",
+        "addr:postcode": "47546",
+        "addr:street": "Durchlaß",
+        "addr:suburb": "Grieth",
+        "amenity": "cafe",
+        "name": "De Deichgräf",
+        "opening_hours": "We-Su 11:00-22:00",
+        "phone": "+49 2824 6357",
+        "website": "https://www.deichgraef.de/",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 603559257,
+      "lat": 51.7384673,
+      "lon": 6.2925629,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "25",
+        "addr:postcode": "47546",
+        "addr:street": "Markt",
+        "amenity": "pub",
+        "indoor_seating": "yes",
+        "name": "Marktstübchen",
+        "outdoor_seating": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 672811401,
+      "lat": 51.7887794,
+      "lon": 6.3153696,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Haus Grieth",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 678863107,
+      "lat": 51.7373652,
+      "lon": 6.2944023,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "pizza",
+        "name": "Pizzeria Derya",
+        "opening_hours": "Tu-Fr 11:30-14:00, 17:00-23:00; Sa 17:00-23:00; Su 17:00-22:00; Mo off",
+        "wheelchair": "limited",
+        "wheelchair:description": "Nur Behindertentoilette fehlt"
+      }
+    },
+    {
+      "type": "node",
+      "id": 683068190,
+      "lat": 51.7724007,
+      "lon": 6.2880909,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "17",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "addr:suburb": "Wissel",
+        "amenity": "restaurant",
+        "contact:phone": "+49 2824 9997010",
+        "contact:website": "http://www.zumschwan-wissel.de",
+        "cuisine": "regional",
+        "lastcheck": "2023-09-03",
+        "level": "0",
+        "name": "Zum Schwan",
+        "opening_hours": "Mo,Th off; Tu-We 16:00-23:00; Fr-Sa 16:00-23:00; Su,PH 11:00-14:00,17:00-22:00",
+        "outdoor_seating": "yes",
+        "self_service": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 860046857,
+      "lat": 51.7390426,
+      "lon": 6.2924813,
+      "tags": {
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "Meier's",
+        "outdoor_seating": "yes",
+        "phone": "+49 2824 3277",
+        "website": "https://www.meiers-restaurant.de",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1317493718,
+      "lat": 51.7438251,
+      "lon": 6.3609506,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Mühlenhof"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1846042686,
+      "lat": 51.7511276,
+      "lon": 6.3949219,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Landhaus-Café am Rhein GbR",
+        "opening_hours": "We-Su 12:00-18:00",
+        "phone": "+49 2824 70 91 37",
+        "website": "https://www.x-ypsilon-z.de/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2459757562,
+      "lat": 51.772215,
+      "lon": 6.2956794,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Dünencafé",
+        "website": "https://www.duenencafe-wissel.de/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657496475,
+      "lat": 51.7629918,
+      "lon": 6.3286812,
+      "tags": {
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657496477,
+      "lat": 51.7632835,
+      "lon": 6.3282037,
+      "tags": {
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657496480,
+      "lat": 51.7633369,
+      "lon": 6.3292438,
+      "tags": {
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3657496482,
+      "lat": 51.7636247,
+      "lon": 6.3287087,
+      "tags": {
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4537530805,
+      "lat": 51.7389458,
+      "lon": 6.291852,
+      "tags": {
+        "amenity": "ice_cream",
+        "indoor_seating": "yes",
+        "name": "Eis Café Venezia",
+        "outdoor_seating": "yes",
+        "phone": "+49 2824 4127",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4537530806,
+      "lat": 51.7390133,
+      "lon": 6.2923868,
+      "tags": {
+        "amenity": "cafe",
+        "indoor_seating": "yes",
+        "name": "Mango",
+        "outdoor_seating": "yes",
+        "phone": "+49 2824 3277",
+        "toilets:wheelchair": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4537530807,
+      "lat": 51.738991,
+      "lon": 6.2922141,
+      "tags": {
+        "addr:housenumber": "11",
+        "addr:street": "Markt",
+        "amenity": "cafe",
+        "check_date": "2025-07-09",
+        "indoor_seating": "yes",
+        "name": "Glüxxklee",
+        "opening_hours": "Mo-Tu,Th-Su 11:00-22:00; We off",
+        "outdoor_seating": "yes",
+        "toilets:wheelchair": "no",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5008075471,
+      "lat": 51.760945,
+      "lon": 6.2856147,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "german",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Campino",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5008075642,
+      "lat": 51.76258,
+      "lon": 6.2902914,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "german",
+        "internet_access": "wlan",
+        "internet_access:fee": "yes",
+        "name": "Sunseabar",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5060542921,
+      "lat": 51.7067858,
+      "lon": 6.3202396,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "1",
+        "addr:postcode": "47546",
+        "addr:street": "Römerstraße",
+        "amenity": "restaurant",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Landhaus Beckmann",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.landhaus-beckmann.de/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5867325986,
+      "lat": 51.7390722,
+      "lon": 6.2928202,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "17-18",
+        "addr:postcode": "47546",
+        "addr:street": "Markt",
+        "amenity": "restaurant",
+        "check_date": "2025-07-09",
+        "indoor_seating": "yes",
+        "name": "GIANNI`S",
+        "opening_hours": "Mo-Tu,Th-Sa 16:30-22:00; We off; Su 12:30-22:00",
+        "outdoor_seating": "yes",
+        "phone": "+49 2824 977 89 57",
+        "website": "https://www.giannis-restaurant.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6703009287,
+      "lat": 51.7871586,
+      "lon": 6.316827,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Griether Hanselädchen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8158368847,
+      "lat": 51.7478317,
+      "lon": 6.3634934,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Gasthof zur Jägerruh",
+        "opening_hours": "Mo-Sa 18:00-23:00; Su 11:00-15:00",
+        "operator": "Ewald Angenendt",
+        "phone": "+49 2824 2215"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8877735463,
+      "lat": 51.7361937,
+      "lon": 6.2873369,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "asian"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8989514044,
+      "lat": 51.7396321,
+      "lon": 6.2955482,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "8",
+        "addr:postcode": "47546",
+        "addr:street": "Mühlenstege",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "regional",
+        "microbrewery": "yes",
+        "name": "Brauhaus Kalkarer Mühle",
+        "opening_hours": "Tu-Fr 11:00-14:00,17:00-23:00; Sa,Su 10:00-23:00",
+        "operator": "Frank Ligensa",
+        "outdoor_seating": "yes",
+        "phone": "+49 2824 93230",
+        "toilets:wheelchair": "no",
+        "website": "http://www.kalkarermuehle.de/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11185219541,
+      "lat": 51.7389777,
+      "lon": 6.2933976,
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "turkish",
+        "name": "Goldenes Horn",
+        "opening_hours": "Mo-Tu 11:30-14:00,17:00-21:30;We 17:00-21:30;Th-Fr 11:30-14:00,17:00-21:30; Sa-Su 17:00-21:30",
+        "outdoor_seating": "yes",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12851458403,
+      "lat": 51.7747463,
+      "lon": 6.2908468,
+      "tags": {
+        "addr:housenumber": "39",
+        "addr:street": "Dorfstraße",
+        "amenity": "cafe",
+        "cuisine": "cake",
+        "level": "0",
+        "name": "Café Kemnade",
+        "opening_hours": "Sa-Su 10:00-17:00",
+        "outdoor_seating": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12988004496,
+      "lat": 51.7383794,
+      "lon": 6.2926074,
+      "tags": {
+        "amenity": "pub",
+        "check_date": "2026-04-20",
+        "check_date:opening_hours": "2026-04-20",
+        "cuisine": "vietnamese",
+        "name": "VINASIA",
+        "opening_hours": "Tu-Fr 11:00-15:00,17:00-21:00; Sa 15:00-21:00; Su 12:00-20:00; Mo off",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 149382485,
+      "center": {
+        "lat": 51.7627643,
+        "lon": 6.3265626
+      },
+      "tags": {
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "Grand Cafe"
+      }
+    },
+    {
+      "type": "way",
+      "id": 236994509,
+      "center": {
+        "lat": 51.7718654,
+        "lon": 6.2885416
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "26",
+        "addr:postcode": "47546",
+        "addr:street": "Dorfstraße",
+        "addr:suburb": "Wissel",
+        "amenity": "restaurant",
+        "building": "yes",
+        "level": "0",
+        "name": "Wisseler Schnitzelhaus",
+        "opening_hours": "Mo-Tu off; We-Su 11:30-14:00,17:00-21:00",
+        "outdoor_seating": "yes",
+        "source": "NRW Geobasis ALK",
+        "toilets:wheelchair": "no",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254691498,
+      "center": {
+        "lat": 51.7357667,
+        "lon": 6.289593
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "25",
+        "addr:postcode": "47546",
+        "addr:street": "Bahnhofstraße",
+        "amenity": "fast_food",
+        "building": "yes",
+        "cuisine": "german",
+        "name": "Traberstübchen",
+        "smoking": "outside",
+        "takeaway": "yes",
+        "toilets:wheelchair": "no",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714002,
+      "center": {
+        "lat": 51.7634521,
+        "lon": 6.3263517
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Buffet restaurant",
+        "opening_hours": "07:00-10:00, 12:00-14:00, 18:00-20:30"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714348,
+      "center": {
+        "lat": 51.7647766,
+        "lon": 6.3282184
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 279427958,
+      "center": {
+        "lat": 51.7512026,
+        "lon": 6.3945025
+      },
+      "tags": {
+        "amenity": "biergarten",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361161334,
+      "center": {
+        "lat": 51.7638367,
+        "lon": 6.3285322
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "ice_cream",
+        "vending": "food"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361248822,
+      "center": {
+        "lat": 51.7635533,
+        "lon": 6.3289292
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "layer": "1",
+        "outdoor_seating": "yes",
+        "smoking": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361249261,
+      "center": {
+        "lat": 51.7632113,
+        "lon": 6.3291883
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "layer": "1",
+        "outdoor_seating": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361249435,
+      "center": {
+        "lat": 51.7630071,
+        "lon": 6.328732
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "outdoor_seating": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361253291,
+      "center": {
+        "lat": 51.7633953,
+        "lon": 6.3283052
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "building": "roof",
+        "layer": "1",
+        "outdoor_seating": "yes",
+        "tourism": "picnic_site",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361254986,
+      "center": {
+        "lat": 51.7631549,
+        "lon": 6.328227
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "cuisine": "ice_cream",
+        "vending": "food"
+      }
+    }
+  ]
+}

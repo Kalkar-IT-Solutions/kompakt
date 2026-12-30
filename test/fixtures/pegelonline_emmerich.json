@@ -1,0 +1,48 @@
+{
+  "uuid": "9598e4cb-0849-401e-bba0-689234b27644",
+  "number": "2790020",
+  "shortname": "EMMERICH",
+  "longname": "EMMERICH",
+  "km": 851.9,
+  "agency": "STANDORT DUISBURG",
+  "longitude": 6.245594,
+  "latitude": 51.829252,
+  "voiceServiceNumber": "+49 228 286527 572",
+  "water": {
+    "shortname": "RHEIN",
+    "longname": "RHEIN"
+  },
+  "timeseries": [
+    {
+      "shortname": "Q",
+      "longname": "ABFLUSS_ROHDATEN",
+      "unit": "m³/s",
+      "equidistance": 15,
+      "currentMeasurement": {
+        "timestamp": "2026-10-26T18:30:00+01:00",
+        "value": 913.0
+      },
+      "comment": {
+        "shortDescription": "Abflussermittlung unter W = -1cm aktuell nicht möglich",
+        "longDescription": "Abflussermittlung unter W=-1cm aktuell nicht möglich"
+      }
+    },
+    {
+      "shortname": "W",
+      "longname": "WASSERSTAND ROHDATEN",
+      "unit": "cm",
+      "equidistance": 15,
+      "currentMeasurement": {
+        "timestamp": "2026-10-26T18:45:00+01:00",
+        "value": 50.0,
+        "stateMnwMhw": "low",
+        "stateNswHsw": "normal"
+      },
+      "gaugeZero": {
+        "unit": "m. ü. NHN",
+        "value": 7.998,
+        "validFrom": "2019-11-01"
+      }
+    }
+  ]
+}

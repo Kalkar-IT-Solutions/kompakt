@@ -1,0 +1,82 @@
+name: Check and build web
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+  statuses: read
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  # tool/release.sh push marks a commit it has checked; nothing left to do then.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      verified: ${{ steps.stamp.outputs.verified }}
+    steps:
+      - id: stamp
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          verified=false
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            for _ in 1 2 3; do
+              state=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA/statuses" \
+                --jq '[.[] | select(.context == "werkbank/verify")][0].state // ""' \
+                2>/dev/null || true)
+              if [ "$state" = success ]; then verified=true; break; fi
+              sleep 10
+            done
+          fi
+          echo "verified=$verified" >> "$GITHUB_OUTPUT"
+  check:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.outputs.verified != 'true' }}
+    runs-on: ubuntu-latest
+    env:
+      HAS_DEPLOY_KEY: ${{ secrets.LANDING_DEPLOY_KEY != '' }}
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.1
+          channel: stable
+          cache: true
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      # Layout, l10n, format, analyze, tests without goldens (their pixels
+      # differ on Linux) and the backend parsers. main only takes checked PRs.
+      - name: Verify
+        if: github.ref != 'refs/heads/main'
+        run: tool/release.sh verify --quick
+      - name: Build web
+        if: github.ref == 'refs/heads/main'
+        run: flutter build web --release --no-web-resources-cdn --base-href /kompakt/app/
+      # Publishes to kalkar-it.de/kompakt/app/ through the branch kompakt-build
+      # of the landing page, with the deploy key from docs/betrieb.md.
+      # Without the key: tool/deploy/publish_web.sh from a dev machine.
+      - name: Publish the web build
+        if: github.ref == 'refs/heads/main' && env.HAS_DEPLOY_KEY == 'true'
+        env:
+          LANDING_DEPLOY_KEY: ${{ secrets.LANDING_DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$LANDING_DEPLOY_KEY" > ~/.ssh/landing
+          chmod 600 ~/.ssh/landing
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/landing -o IdentitiesOnly=yes" \
+            tool/deploy/publish_web.sh build/web
+      - name: Note when the deploy key is missing
+        if: github.ref == 'refs/heads/main' && env.HAS_DEPLOY_KEY != 'true'
+        run: echo "::notice::No LANDING_DEPLOY_KEY secret; publish with tool/deploy/publish_web.sh (docs/betrieb.md)."

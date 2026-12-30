@@ -1,0 +1,21 @@
+# Pinned to the very_good_analysis version in pubspec.lock; raise both together.
+include: package:very_good_analysis/analysis_options.11.0.0.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  exclude:
+    # Copy of the shared tools; checked in their own repository.
+    - tool/werkbank/**
+    - lib/l10n/gen/**
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+
+linter:
+  rules:
+    # An app, not a package: the public surface is documented where it helps.
+    public_member_api_docs: false

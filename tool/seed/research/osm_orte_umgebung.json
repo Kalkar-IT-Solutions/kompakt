@@ -1,0 +1,2249 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-27T10:04:23Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 29366744,
+      "lat": 51.6547254,
+      "lon": 6.3296535,
+      "tags": {
+        "name": "Uedemerbruch",
+        "place": "village",
+        "population": "568",
+        "population:date": "2018-12-31",
+        "postal_code": "47589",
+        "source:population": "Gemeinde Uedem",
+        "wikidata": "Q64355085",
+        "wikipedia": "de:Uedemerbruch"
+      }
+    },
+    {
+      "type": "node",
+      "id": 30143624,
+      "lat": 51.6686375,
+      "lon": 6.2735726,
+      "tags": {
+        "ele": "21",
+        "is_in": "Kreis Kleve,Regierungsbezirk Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "is_in:country_code": "DE",
+        "is_in:iso_3166_2": "DE-NW",
+        "name": "Uedem",
+        "name:ru": "Удем",
+        "openGeoDB:auto_update": "population",
+        "openGeoDB:community_identification_number": "05154056",
+        "openGeoDB:is_in": "Kleve,Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "openGeoDB:is_in_loc_id": "414",
+        "openGeoDB:layer": "6",
+        "openGeoDB:license_plate_code": "KLE",
+        "openGeoDB:loc_id": "25176",
+        "openGeoDB:name": "Uedem",
+        "openGeoDB:population": "8385",
+        "openGeoDB:postal_codes": "47589",
+        "openGeoDB:sort_name": "UEDEM",
+        "openGeoDB:telephone_area_code": "02825",
+        "openGeoDB:type": "Gemeinde",
+        "openGeoDB:version": "0.2.6.11 / 2007-12-04 / http://fa-technik.adfc.de/code/opengeodb/dump/",
+        "opengeodb:lat": "51.6686329",
+        "opengeodb:lon": "6.2735741",
+        "place": "town",
+        "population": "8503",
+        "population:date": "2018-12-31",
+        "postal_code": "47589",
+        "source:population": "Gemeinde Uedem",
+        "website": "https://www.uedem.de/",
+        "wikidata": "Q243177",
+        "wikipedia": "de:Uedem"
+      }
+    },
+    {
+      "type": "node",
+      "id": 31408921,
+      "lat": 51.6755765,
+      "lon": 6.1593045,
+      "tags": {
+        "ele": "18",
+        "is_in": "Kreis Kleve,Regierungsbezirk Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "is_in:country_code": "DE",
+        "is_in:iso_3166_2": "DE-NW",
+        "name": "Goch",
+        "name:ja": "ゴッホ",
+        "name:nl": "Goch",
+        "name:ru": "Гох",
+        "name:uk": "Ґох",
+        "name:zh": "戈赫",
+        "openGeoDB:community_identification_number": "05154016",
+        "openGeoDB:is_in_loc_id": "414",
+        "openGeoDB:layer": "6",
+        "openGeoDB:license_plate_code": "KLE",
+        "openGeoDB:loc_id": "17120",
+        "openGeoDB:telephone_area_code": "02823",
+        "place": "town",
+        "population": "33063",
+        "postal_code": "47574",
+        "wikidata": "Q16006",
+        "wikipedia": "de:Goch"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34070766,
+      "lat": 51.735802,
+      "lon": 6.3159136,
+      "tags": {
+        "name": "Hanselaer",
+        "place": "hamlet",
+        "wikidata": "Q1583744",
+        "wikipedia": "de:Hanselaer"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34913364,
+      "lat": 51.6328906,
+      "lon": 6.2777784,
+      "tags": {
+        "name": "Kervenheim",
+        "place": "village",
+        "population": "2262",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Kevelaer",
+        "wikidata": "Q1739728",
+        "wikipedia": "de:Kervenheim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 34915342,
+      "lat": 51.6993686,
+      "lon": 6.3713446,
+      "tags": {
+        "name": "Marienbaum",
+        "place": "village",
+        "website": "https://www.marienbaum.de/",
+        "wikidata": "Q1725995",
+        "wikipedia": "de:Marienbaum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36052095,
+      "lat": 51.8322137,
+      "lon": 6.2428283,
+      "tags": {
+        "alt_name": "Emmerich",
+        "ele": "17",
+        "is_in": "Kleve,Kreis Kleve,Regierungsbezirk Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "is_in:country_code": "DE",
+        "is_in:iso_3166_2": "DE-NW",
+        "name": "Emmerich am Rhein",
+        "name:be": "Эмерых-на-Рэйне",
+        "name:nl": "Emmerik",
+        "name:prefix": "Stadt",
+        "name:ru": "Эммерих-на-Рейне",
+        "name:uk": "Еммеріх-ам-Райн",
+        "openGeoDB:community_identification_number": "05154008",
+        "openGeoDB:is_in_loc_id": "414",
+        "openGeoDB:layer": "6",
+        "openGeoDB:license_plate_code": "KLE",
+        "openGeoDB:loc_id": "16185",
+        "openGeoDB:telephone_area_code": "02822",
+        "place": "town",
+        "population": "30105",
+        "postal_code": "46446",
+        "ref:LOCODE": "DEEMM",
+        "short_name": "Emmerich",
+        "website": "https://www.emmerich.de/",
+        "wikidata": "Q57006",
+        "wikipedia": "de:Emmerich am Rhein"
+      }
+    },
+    {
+      "type": "node",
+      "id": 36130075,
+      "lat": 51.6267298,
+      "lon": 6.2011559,
+      "tags": {
+        "name": "Weeze",
+        "name:ru": "Веце",
+        "name:uk": "Веце",
+        "openGeoDB:auto_update": "population",
+        "openGeoDB:community_identification_number": "05154064",
+        "openGeoDB:is_in": "Kleve,Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "openGeoDB:is_in_loc_id": "414",
+        "openGeoDB:layer": "6",
+        "openGeoDB:license_plate_code": "KLE",
+        "openGeoDB:loc_id": "25767",
+        "openGeoDB:name": "Weeze",
+        "openGeoDB:population": "10126",
+        "openGeoDB:postal_codes": "47652",
+        "openGeoDB:sort_name": "WEEZE",
+        "openGeoDB:telephone_area_code": "02837",
+        "openGeoDB:type": "Gemeinde",
+        "openGeoDB:version": "0.2.6.11 / 2007-12-04 / http://fa-technik.adfc.de/code/opengeodb/dump/",
+        "opengeodb:lat": "51.6266137",
+        "opengeodb:lon": "6.201037",
+        "place": "village",
+        "population": "10126",
+        "wikidata": "Q243079",
+        "wikipedia": "de:Weeze"
+      }
+    },
+    {
+      "type": "node",
+      "id": 38455550,
+      "lat": 51.6799324,
+      "lon": 6.0716288,
+      "tags": {
+        "created_by": "is_in-bot",
+        "name": "Hassum",
+        "place": "village",
+        "wikidata": "Q1588753"
+      }
+    },
+    {
+      "type": "node",
+      "id": 41131643,
+      "lat": 51.7581242,
+      "lon": 6.3956605,
+      "tags": {
+        "ele": "17",
+        "name": "Rees",
+        "name:be": "Рэс",
+        "name:en": "Rees",
+        "name:ru": "Рес",
+        "name:uk": "Рес",
+        "place": "town",
+        "population": "21892",
+        "population:date": "2019-12-31",
+        "postal_code": "46459",
+        "source:population": "Stadt Rees",
+        "website": "https://www.stadt-rees.de/",
+        "wikidata": "Q243474",
+        "wikipedia": "de:Rees"
+      }
+    },
+    {
+      "type": "node",
+      "id": 41173350,
+      "lat": 51.7749048,
+      "lon": 6.4592717,
+      "tags": {
+        "name": "Haldern",
+        "place": "village",
+        "population": "5000",
+        "wikidata": "Q1570787",
+        "wikipedia": "de:Haldern"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43244247,
+      "lat": 51.6167432,
+      "lon": 6.0523,
+      "tags": {
+        "name": "Smal",
+        "place": "hamlet",
+        "postal_code": "5854"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43319346,
+      "lat": 51.6377273,
+      "lon": 6.0958648,
+      "tags": {
+        "name": "Beekheuvel",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43337967,
+      "lat": 51.6423218,
+      "lon": 6.0756217,
+      "tags": {
+        "name": "Kleine Horst",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43367091,
+      "lat": 51.649002,
+      "lon": 6.0589738,
+      "tags": {
+        "name": "Lakei",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43368944,
+      "lat": 51.6494766,
+      "lon": 6.1065773,
+      "tags": {
+        "name": "Siebengewald",
+        "name:carnaval": "'t Bessembiendersriek",
+        "name:ru": "Сибенгевалд",
+        "place": "village",
+        "population": "2028",
+        "population:date": "2017-01-01",
+        "postal_code": "5853",
+        "source:population": "https://www.bergen.nl/de-gemeente/feiten-en-cijfers_44532",
+        "wikidata": "Q2277323",
+        "wikipedia": "nl:Siebengewald"
+      }
+    },
+    {
+      "type": "node",
+      "id": 43412757,
+      "lat": 51.65987,
+      "lon": 6.07366,
+      "tags": {
+        "name": "Vrij",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44096008,
+      "lat": 51.8531599,
+      "lon": 6.1026538,
+      "tags": {
+        "name": "Tolkamer",
+        "name:carnaval": "Tollusland",
+        "place": "village",
+        "population": "2786",
+        "population:date": "2018-01-01",
+        "postal_code": "6916",
+        "source:population": "https://www.zevenaar.nl/zevenaar-cijfers",
+        "wikidata": "Q3468576"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44129234,
+      "lat": 51.8615431,
+      "lon": 6.1176754,
+      "tags": {
+        "name": "Lobith",
+        "name:carnaval": "Tollusland",
+        "place": "village",
+        "population": "3091",
+        "population:date": "2018-01-01",
+        "postal_code": "6915",
+        "source:population": "https://www.zevenaar.nl/zevenaar-cijfers",
+        "wikidata": "Q3110427",
+        "wikipedia": "nl:Lobith"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44157633,
+      "lat": 51.8690847,
+      "lon": 6.3626356,
+      "tags": {
+        "name": "Wieken",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44171693,
+      "lat": 51.8722058,
+      "lon": 6.3750059,
+      "tags": {
+        "name": "Gendringen",
+        "name:ru": "Гендринген",
+        "place": "village",
+        "population": "4380",
+        "population:date": "2019-01-01",
+        "postal_code": "7081",
+        "source:population": "https://www.oude-ijsselstreek.nl/inwoneraantallen",
+        "wikidata": "Q171268",
+        "wikipedia": "nl:Gendringen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44187943,
+      "lat": 51.875993,
+      "lon": 6.0504985,
+      "tags": {
+        "name": "Kijfwaard",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44195309,
+      "lat": 51.8775409,
+      "lon": 6.0688317,
+      "tags": {
+        "name": "Geitenwaard",
+        "place": "hamlet",
+        "postal_code": "6913",
+        "wikidata": "Q171210"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44196313,
+      "lat": 51.8779448,
+      "lon": 6.2548363,
+      "tags": {
+        "name": "'s-Heerenberg",
+        "name:carnaval": "Waskupenstad;Waskuupstad",
+        "name:nl": "'s-Heerenberg",
+        "name:ru": "Херенберг",
+        "place": "village",
+        "population": "8350",
+        "population:date": "2017-01-01",
+        "postal_code": "7041",
+        "source:population": "CBS Wijk & Buurt 2017",
+        "wikidata": "Q425810",
+        "wikipedia": "nl:'s-Heerenberg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44197212,
+      "lat": 51.8779818,
+      "lon": 6.4083917,
+      "tags": {
+        "name": "Voorst",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 44205106,
+      "lat": 51.8793923,
+      "lon": 6.3521328,
+      "tags": {
+        "name": "Milt",
+        "place": "hamlet",
+        "postal_code": "7076"
+      }
+    },
+    {
+      "type": "node",
+      "id": 45335581,
+      "lat": 51.661519,
+      "lon": 6.4543203,
+      "tags": {
+        "ele": "22",
+        "name": "Xanten",
+        "name:ru": "Ксантен",
+        "name:uk": "Ксантен",
+        "openGeoDB:community_identification_number": "05170052",
+        "openGeoDB:is_in_loc_id": "201",
+        "openGeoDB:layer": "6",
+        "openGeoDB:license_plate_code": "WES",
+        "openGeoDB:loc_id": "26514",
+        "openGeoDB:telephone_area_code": "02801",
+        "place": "town",
+        "population": "21186",
+        "postal_code": "46509",
+        "website": "https://www.xanten.de/",
+        "wikidata": "Q162890",
+        "wikipedia": "de:Xanten"
+      }
+    },
+    {
+      "type": "node",
+      "id": 47087043,
+      "lat": 51.6897228,
+      "lon": 6.2697156,
+      "tags": {
+        "name": "Keppeln",
+        "place": "village",
+        "population": "1600",
+        "population:date": "2018-12-31",
+        "postal_code": "47589",
+        "source:population": "Gemeinde Uedem",
+        "wikidata": "Q27027146",
+        "wikipedia": "de:Keppeln"
+      }
+    },
+    {
+      "type": "node",
+      "id": 48050099,
+      "lat": 51.6453723,
+      "lon": 6.3805449,
+      "tags": {
+        "name": "Labbeck",
+        "place": "village",
+        "wikidata": "Q44992767",
+        "wikipedia": "de:Labbeck"
+      }
+    },
+    {
+      "type": "node",
+      "id": 61077457,
+      "lat": 51.7105713,
+      "lon": 6.2912695,
+      "tags": {
+        "name": "Neulouisendorf",
+        "place": "village",
+        "population": "302",
+        "wikidata": "Q1646188"
+      }
+    },
+    {
+      "type": "node",
+      "id": 69198120,
+      "lat": 51.7031104,
+      "lon": 6.4133671,
+      "tags": {
+        "name": "Vynen",
+        "place": "village",
+        "website": "http://www.vynen.de/",
+        "wikidata": "Q2535566",
+        "wikipedia": "de:Vynen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 78518288,
+      "lat": 51.6094069,
+      "lon": 6.3760442,
+      "tags": {
+        "name": "Sonsbeck",
+        "place": "village",
+        "population": "8613",
+        "wikidata": "Q163100"
+      }
+    },
+    {
+      "type": "node",
+      "id": 196171023,
+      "lat": 51.729768,
+      "lon": 6.402604,
+      "tags": {
+        "name": "Obermörmter",
+        "place": "village",
+        "population": "400",
+        "website": "https://www.obermörmter.de/",
+        "wikidata": "Q1725602",
+        "wikipedia": "de:Obermörmter"
+      }
+    },
+    {
+      "type": "node",
+      "id": 196171199,
+      "lat": 51.7450273,
+      "lon": 6.3789413,
+      "tags": {
+        "name": "Niedermörmter",
+        "place": "village",
+        "population": "1167",
+        "wikidata": "Q1369618",
+        "wikipedia": "de:Niedermörmter"
+      }
+    },
+    {
+      "type": "node",
+      "id": 196171918,
+      "lat": 51.7520555,
+      "lon": 6.3326926,
+      "tags": {
+        "name": "Hönnepel",
+        "place": "village",
+        "population": "950",
+        "wikidata": "Q1644202",
+        "wikipedia": "de:Hönnepel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 196172620,
+      "lat": 51.7866645,
+      "lon": 6.3140609,
+      "tags": {
+        "name": "Grieth",
+        "place": "village",
+        "population": "842",
+        "wikidata": "Q882661",
+        "wikipedia": "de:Grieth"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197650539,
+      "lat": 51.8019986,
+      "lon": 6.0947889,
+      "tags": {
+        "addr:postcode": "47533",
+        "name": "Donsbrüggen",
+        "place": "village",
+        "population": "1526",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q1242115",
+        "wikipedia": "de:Donsbrüggen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197650821,
+      "lat": 51.789185,
+      "lon": 6.0659345,
+      "tags": {
+        "ele": "19",
+        "name": "Nütterden",
+        "place": "village",
+        "population": "3008",
+        "website": "https://www.kranenburg.de/de/inhalt/daten-und-fakten/",
+        "wikidata": "Q2007155",
+        "wikipedia": "de:Nütterden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197802858,
+      "lat": 51.7987583,
+      "lon": 6.1562181,
+      "tags": {
+        "name": "Kellen",
+        "place": "village",
+        "population": "7566",
+        "wikidata": "Q1361890",
+        "wikipedia": "de:Kellen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197807338,
+      "lat": 51.7730041,
+      "lon": 6.1127516,
+      "tags": {
+        "name": "Materborn",
+        "place": "village",
+        "population": "10959",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q1875959",
+        "wikipedia": "de:Materborn"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197832236,
+      "lat": 51.7631565,
+      "lon": 6.2584421,
+      "tags": {
+        "name": "Till",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197855363,
+      "lat": 51.7256708,
+      "lon": 6.1387806,
+      "tags": {
+        "name": "Nierswalde",
+        "place": "village",
+        "wikidata": "Q1989307",
+        "wikipedia": "de:Nierswalde"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197855375,
+      "lat": 51.7037652,
+      "lon": 6.1583148,
+      "tags": {
+        "name": "Pfalzdorf",
+        "place": "village",
+        "wikidata": "Q1968389",
+        "wikipedia": "de:Pfalzdorf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 197896021,
+      "lat": 51.7290733,
+      "lon": 6.2307567,
+      "tags": {
+        "name": "Louisendorf",
+        "place": "village",
+        "population": "525",
+        "website": "https://louisendorf.de/",
+        "wikidata": "Q1872219",
+        "wikipedia": "de:Louisendorf"
+      }
+    },
+    {
+      "type": "node",
+      "id": 206371667,
+      "lat": 51.8438186,
+      "lon": 6.0770785,
+      "tags": {
+        "name": "Keeken",
+        "place": "village",
+        "population": "718",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q1737716",
+        "wikipedia": "de:Keeken"
+      }
+    },
+    {
+      "type": "node",
+      "id": 206845632,
+      "lat": 51.772603,
+      "lon": 6.2883976,
+      "tags": {
+        "name": "Wissel",
+        "place": "village",
+        "population": "2030",
+        "wikidata": "Q472948",
+        "wikipedia": "de:Wissel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 240049904,
+      "lat": 51.8344194,
+      "lon": 6.4614134,
+      "tags": {
+        "is_in": "Kreis Borken,Regierungsbezirk Münster,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "is_in:country_code": "DE",
+        "is_in:iso_3166_2": "DE-NW",
+        "name": "Isselburg",
+        "openGeoDB:auto_update": "population,place,name,is_in",
+        "openGeoDB:community_identification_number": "05554032",
+        "openGeoDB:is_in": "Borken,Münster,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "openGeoDB:is_in_loc_id": "200",
+        "openGeoDB:layer": "6",
+        "openGeoDB:license_plate_code": "BOR",
+        "openGeoDB:loc_id": "18880",
+        "openGeoDB:location": "political_structure",
+        "openGeoDB:name": "Isselburg",
+        "openGeoDB:population": "11147",
+        "openGeoDB:postal_codes": "46419",
+        "openGeoDB:sort_name": "ISSELBURG",
+        "openGeoDB:telephone_area_code": "02874",
+        "openGeoDB:type": "Stadt",
+        "openGeoDB:version": "0.2.6.11 / 2007-12-04 / http://fa-technik.adfc.de/code/opengeodb/dump/",
+        "place": "village",
+        "population": "11147",
+        "wikidata": "Q200602",
+        "wikipedia": "de:Isselburg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 240060564,
+      "lat": 51.7388793,
+      "lon": 6.2927546,
+      "tags": {
+        "description": "Kalkar am Niederrhein",
+        "ele": "14",
+        "name": "Kalkar",
+        "name:ru": "Калькар",
+        "place": "town",
+        "population": "14389",
+        "website": "https://www.kalkar.de/",
+        "wikidata": "Q243554"
+      }
+    },
+    {
+      "type": "node",
+      "id": 240099431,
+      "lat": 51.7895571,
+      "lon": 6.1376008,
+      "tags": {
+        "ele": "12",
+        "is_in": "Kreis Kleve,Regierungsbezirk Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "is_in:country_code": "DE",
+        "is_in:iso_3166_2": "DE-NW",
+        "name": "Kleve",
+        "name:be": "Клевэ",
+        "name:bg": "Клеве",
+        "name:ca": "Clèveris",
+        "name:de": "Kleve",
+        "name:es": "Cléveris",
+        "name:fa": "کلوه",
+        "name:fr": "Clèves",
+        "name:ja": "クレーフェ",
+        "name:kl": "Kleff",
+        "name:la": "Clivia",
+        "name:nl": "Kleef",
+        "name:pt": "Cleves",
+        "name:ru": "Клеве",
+        "name:uk": "Клеве",
+        "old_name": "Cleve",
+        "openGeoDB:community_identification_number": "05154036",
+        "openGeoDB:license_plate_code": "KLE",
+        "openGeoDB:loc_id": "19441",
+        "openGeoDB:name": "Kleve, Niederrhein",
+        "openGeoDB:telephone_area_code": "02821",
+        "place": "town",
+        "population": "22643",
+        "postal_code": "47533",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q6842",
+        "wikipedia": "nl:Kleef (stad)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 240809558,
+      "lat": 51.6134884,
+      "lon": 6.4561088,
+      "tags": {
+        "name": "Veen",
+        "place": "village",
+        "population": "1818",
+        "population:date": "2020-10-01",
+        "source:population": "Gemeinde Alpan",
+        "wikidata": "Q2511719",
+        "wikipedia": "de:Veen (Alpen)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 260546002,
+      "lat": 51.6335569,
+      "lon": 6.4770669,
+      "tags": {
+        "name": "Birten",
+        "place": "village",
+        "wikidata": "Q865894",
+        "wikipedia": "de:Birten"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262146893,
+      "lat": 51.6488035,
+      "lon": 6.1481654,
+      "tags": {
+        "created_by": "is_in-bot",
+        "name": "Hülm",
+        "place": "village",
+        "wikidata": "Q1610103"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262155339,
+      "lat": 51.6409003,
+      "lon": 6.1565523,
+      "tags": {
+        "name": "Oberhelsum",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262155359,
+      "lat": 51.6328759,
+      "lon": 6.1532987,
+      "tags": {
+        "name": "Niederhelsum",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 262155360,
+      "lat": 51.6668667,
+      "lon": 6.1217597,
+      "tags": {
+        "created_by": "is_in-bot",
+        "name": "Boeckelt",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 270546506,
+      "lat": 51.836004,
+      "lon": 6.1103097,
+      "tags": {
+        "name": "Schenkenschanz",
+        "place": "village",
+        "population": "102",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q466759",
+        "wikipedia": "de:Schenkenschanz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 271221294,
+      "lat": 51.8099873,
+      "lon": 6.2013771,
+      "tags": {
+        "name": "Warbeyen",
+        "place": "village",
+        "population": "762",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q2197261",
+        "wikipedia": "de:Warbeyen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274810486,
+      "lat": 51.6945448,
+      "lon": 6.1157207,
+      "tags": {
+        "name": "Asperden",
+        "place": "village",
+        "wikidata": "Q736209",
+        "wikipedia": "de:Asperden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274810488,
+      "lat": 51.7124189,
+      "lon": 6.0562668,
+      "tags": {
+        "name": "Nergena",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 274810490,
+      "lat": 51.7017468,
+      "lon": 6.0519792,
+      "tags": {
+        "name": "Viller",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276523820,
+      "lat": 51.808626,
+      "lon": 6.3961528,
+      "tags": {
+        "name": "Millingen",
+        "place": "village",
+        "population": "2988",
+        "wikidata": "Q1403245",
+        "wikipedia": "de:Millingen (Rees)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276524744,
+      "lat": 51.7375731,
+      "lon": 6.4537929,
+      "tags": {
+        "name": "Haffen",
+        "place": "village",
+        "population": "1099",
+        "wikidata": "Q24390299",
+        "wikipedia": "de:Haffen (Rees)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 276763479,
+      "lat": 51.7304577,
+      "lon": 6.475795,
+      "tags": {
+        "name": "Mehr",
+        "place": "village",
+        "population": "2319",
+        "postal_code": "46459",
+        "wikidata": "Q1917394",
+        "wikipedia": "de:Mehr (Rees)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 294543380,
+      "lat": 51.7679381,
+      "lon": 6.1995247,
+      "tags": {
+        "name": "Hasselt",
+        "place": "village",
+        "population": "2255",
+        "website": "https://www.bedburg-hau.de/de/inhalt/zahlen-daten-fakten/",
+        "wikidata": "Q15294309",
+        "wikipedia": "de:Hasselt (Bedburg-Hau)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 295350966,
+      "lat": 51.8631074,
+      "lon": 6.5607907,
+      "tags": {
+        "is_in": "Bocholt,Kreis Borken,Regierungsbezirk Münster,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "name": "Spork",
+        "place": "village",
+        "population": "1001",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Bocholt",
+        "wikidata": "Q28228279",
+        "wikipedia": "de:Spork (Bocholt)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 295797347,
+      "lat": 51.688944,
+      "lon": 6.4371478,
+      "tags": {
+        "name": "Wardt",
+        "place": "village",
+        "website": "http://www.wardt.de/",
+        "wikidata": "Q2549096",
+        "wikipedia": "de:Wardt"
+      }
+    },
+    {
+      "type": "node",
+      "id": 308690339,
+      "lat": 51.7082717,
+      "lon": 6.3375992,
+      "tags": {
+        "name": "Kehrum",
+        "place": "village",
+        "population": "897",
+        "wikidata": "Q1737878"
+      }
+    },
+    {
+      "type": "node",
+      "id": 308690824,
+      "lat": 51.7240722,
+      "lon": 6.3509719,
+      "tags": {
+        "name": "Appeldorn",
+        "place": "village",
+        "population": "1671",
+        "wikidata": "Q620752"
+      }
+    },
+    {
+      "type": "node",
+      "id": 310271375,
+      "lat": 51.7383256,
+      "lon": 6.5077741,
+      "tags": {
+        "name": "Mehrhoog",
+        "place": "village",
+        "population": "6412",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Hamminkeln",
+        "wikidata": "Q1917485",
+        "wikipedia": "de:Mehrhoog"
+      }
+    },
+    {
+      "type": "node",
+      "id": 310450794,
+      "lat": 51.6682254,
+      "lon": 6.2940229,
+      "tags": {
+        "name": "Uedemerfeld",
+        "place": "hamlet",
+        "population": "388",
+        "population:date": "2018-12-31",
+        "source:population": "Gemeinde Uedem",
+        "wikidata": "Q64739075",
+        "wikipedia": "de:Uedemerfeld"
+      }
+    },
+    {
+      "type": "node",
+      "id": 320271085,
+      "lat": 51.8731461,
+      "lon": 6.1620438,
+      "tags": {
+        "name": "Elten",
+        "place": "village",
+        "wikidata": "Q895714"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321652356,
+      "lat": 51.814726,
+      "lon": 6.3099568,
+      "tags": {
+        "name": "Dornick",
+        "place": "village",
+        "wikidata": "Q1245781"
+      }
+    },
+    {
+      "type": "node",
+      "id": 321653071,
+      "lat": 51.8254059,
+      "lon": 6.3101363,
+      "tags": {
+        "name": "Vrasselt",
+        "place": "village",
+        "wikidata": "Q2505754"
+      }
+    },
+    {
+      "type": "node",
+      "id": 352916154,
+      "lat": 51.8221788,
+      "lon": 6.3400098,
+      "tags": {
+        "name": "Praest",
+        "place": "village",
+        "wikidata": "Q2076235"
+      }
+    },
+    {
+      "type": "node",
+      "id": 365964596,
+      "lat": 51.8015916,
+      "lon": 6.369737,
+      "tags": {
+        "name": "Bienen",
+        "place": "village",
+        "population": "884",
+        "wikidata": "Q857498",
+        "wikipedia": "de:Bienen (Rees)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 366787919,
+      "lat": 51.7701282,
+      "lon": 6.3763138,
+      "tags": {
+        "name": "Esserden",
+        "place": "village",
+        "wikidata": "Q56006328",
+        "wikipedia": "de:Esserden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 384730731,
+      "lat": 51.6127877,
+      "lon": 6.167813,
+      "tags": {
+        "name": "Hees",
+        "place": "hamlet",
+        "postal_code": "47652"
+      }
+    },
+    {
+      "type": "node",
+      "id": 389058325,
+      "lat": 51.7636799,
+      "lon": 6.100172,
+      "tags": {
+        "name": "Reichswalde",
+        "place": "village",
+        "population": "2481",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q2139844",
+        "wikipedia": "de:Reichswalde"
+      }
+    },
+    {
+      "type": "node",
+      "id": 389344482,
+      "lat": 51.6161885,
+      "lon": 6.5318618,
+      "tags": {
+        "name": "Menzelen-Ost",
+        "place": "village",
+        "population": "2321",
+        "population:date": "2020-10-01",
+        "source:population": "Gemeinde Alpen",
+        "wikidata": "Q1921016",
+        "wikipedia": "de:Menzelen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 389344483,
+      "lat": 51.603044,
+      "lon": 6.5118782,
+      "tags": {
+        "name": "Menzelen-West",
+        "place": "village",
+        "population": "1656",
+        "population:date": "2020-10-01",
+        "source:population": "Gemeinde Alpen",
+        "wikidata": "Q1921016",
+        "wikipedia": "de:Menzelen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 389597832,
+      "lat": 51.6728452,
+      "lon": 6.4614724,
+      "tags": {
+        "name": "Lüttingen",
+        "place": "village",
+        "website": "https://www.luettingen.de/",
+        "wikidata": "Q1880470",
+        "wikipedia": "de:Lüttingen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 401234473,
+      "lat": 51.6591304,
+      "lon": 6.4714243,
+      "tags": {
+        "name": "Beek",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 401875814,
+      "lat": 51.6432263,
+      "lon": 6.5396218,
+      "tags": {
+        "name": "Ginderich",
+        "place": "village",
+        "population": "1796",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Wesel",
+        "website": "http://www.ginderich.com/",
+        "wikidata": "Q1524914",
+        "wikipedia": "de:Ginderich"
+      }
+    },
+    {
+      "type": "node",
+      "id": 401875819,
+      "lat": 51.65273,
+      "lon": 6.5487885,
+      "tags": {
+        "name": "Perrich",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 401875823,
+      "lat": 51.6501583,
+      "lon": 6.5323755,
+      "tags": {
+        "name": "Werrich",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 412536378,
+      "lat": 51.7973683,
+      "lon": 6.4171356,
+      "tags": {
+        "name": "Empel",
+        "place": "village",
+        "wikidata": "Q1339126",
+        "wikipedia": "de:Empel (Rees)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 412543104,
+      "lat": 51.7552676,
+      "lon": 6.5071562,
+      "tags": {
+        "name": "Töven",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 424570391,
+      "lat": 51.6150944,
+      "lon": 6.4819204,
+      "tags": {
+        "name": "Winnenthal",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 461038199,
+      "lat": 51.8487348,
+      "lon": 6.2050212,
+      "tags": {
+        "name": "Hüthum",
+        "place": "village",
+        "wikidata": "Q2729570"
+      }
+    },
+    {
+      "type": "node",
+      "id": 462197105,
+      "lat": 51.8198006,
+      "lon": 6.5096905,
+      "tags": {
+        "is_in": "Isselburg,Kreis Borken,Regierungsbezirk Münster,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "name": "Werth",
+        "place": "village",
+        "population": "1800",
+        "wikidata": "Q1594292",
+        "wikipedia": "de:Werth (Isselburg)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 462197106,
+      "lat": 51.8339152,
+      "lon": 6.5500667,
+      "tags": {
+        "is_in": "Bocholt,Kreis Borken,Regierungsbezirk Münster,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "name": "Liedern",
+        "place": "village",
+        "population": "964",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Bocholt",
+        "wikidata": "Q44052318",
+        "wikipedia": "de:Liedern"
+      }
+    },
+    {
+      "type": "node",
+      "id": 468428006,
+      "lat": 51.8531313,
+      "lon": 6.2550687,
+      "tags": {
+        "name": "Klein-Netterden",
+        "place": "village",
+        "wikidata": "Q2128453",
+        "wikipedia": "de:Klein-Netterden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 524654997,
+      "lat": 51.8572447,
+      "lon": 6.2253312,
+      "tags": {
+        "name": "Borghees",
+        "place": "suburb",
+        "wikidata": "Q893544",
+        "wikipedia": "de:Borghees"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598318073,
+      "lat": 51.8298391,
+      "lon": 6.1065451,
+      "tags": {
+        "name": "Düffelward",
+        "place": "village",
+        "population": "616",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q1271639",
+        "wikipedia": "nl:Düffelward"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598318074,
+      "lat": 51.825655,
+      "lon": 6.1398793,
+      "tags": {
+        "name": "Wardhausen",
+        "place": "village",
+        "population": "206",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q14517846",
+        "wikipedia": "nl:Wardhausen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598318075,
+      "lat": 51.8241081,
+      "lon": 6.143268,
+      "tags": {
+        "name": "Brienen",
+        "place": "village",
+        "population": "333",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q915117",
+        "wikipedia": "de:Brienen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598324131,
+      "lat": 51.7631312,
+      "lon": 6.1631453,
+      "tags": {
+        "name": "Hau",
+        "place": "village",
+        "population": "5935",
+        "website": "https://www.bedburg-hau.de/de/inhalt/zahlen-daten-fakten/",
+        "wikidata": "Q3146968",
+        "wikipedia": "de:Hau (Bedburg-Hau)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598324135,
+      "lat": 51.7534331,
+      "lon": 6.238806,
+      "tags": {
+        "name": "Moyland",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598324139,
+      "lat": 51.775723,
+      "lon": 6.1795727,
+      "tags": {
+        "name": "Qualburg",
+        "place": "village",
+        "population": "5935",
+        "website": "https://www.bedburg-hau.de/de/inhalt/zahlen-daten-fakten/",
+        "wikidata": "Q114961",
+        "wikipedia": "de:Qualburg"
+      }
+    },
+    {
+      "type": "node",
+      "id": 598324142,
+      "lat": 51.7893822,
+      "lon": 6.2311166,
+      "tags": {
+        "name": "Huisberden",
+        "place": "village",
+        "population": "267",
+        "website": "https://www.bedburg-hau.de/de/inhalt/zahlen-daten-fakten/",
+        "wikidata": "Q1636155",
+        "wikipedia": "de:Huisberden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 641375346,
+      "lat": 51.6628665,
+      "lon": 6.2028121,
+      "tags": {
+        "name": "Kalbeck",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 641385623,
+      "lat": 51.6456668,
+      "lon": 6.1906242,
+      "tags": {
+        "name": "Rottum",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 641404964,
+      "lat": 51.6554789,
+      "lon": 6.1925017,
+      "tags": {
+        "name": "Höst",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 641414483,
+      "lat": 51.605651,
+      "lon": 6.2129401,
+      "tags": {
+        "name": "Laar",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 641414490,
+      "lat": 51.6029889,
+      "lon": 6.2418227,
+      "tags": {
+        "name": "Hüdderath",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 641414508,
+      "lat": 51.633735,
+      "lon": 6.2394618,
+      "tags": {
+        "name": "Vorselaer",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655282518,
+      "lat": 51.8542772,
+      "lon": 6.4548908,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Hahnerfeld",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655282519,
+      "lat": 51.8630364,
+      "lon": 6.4046238,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Dwarsefeld",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655282520,
+      "lat": 51.857498,
+      "lon": 6.4372372,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Regniet",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655282834,
+      "lat": 51.8443004,
+      "lon": 6.4503842,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Breels",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655291744,
+      "lat": 51.8493644,
+      "lon": 6.4724154,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Dreibömer",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655298251,
+      "lat": 51.8153856,
+      "lon": 6.4114803,
+      "tags": {
+        "name": "Schovelt",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655298256,
+      "lat": 51.8403375,
+      "lon": 6.4123133,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Diesfeld",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655298259,
+      "lat": 51.8222365,
+      "lon": 6.4556466,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Bruchschläge",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655298262,
+      "lat": 51.839408,
+      "lon": 6.4298555,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Groß Schlüsen",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 655298265,
+      "lat": 51.8364903,
+      "lon": 6.4446792,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Klein Schlüsen",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 656179900,
+      "lat": 51.831381,
+      "lon": 6.4938994,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Schüttenstein",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 656179901,
+      "lat": 51.841676,
+      "lon": 6.4786019,
+      "tags": {
+        "is_in": "Isselburg",
+        "name": "Herzebocholt",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 656491629,
+      "lat": 51.8605859,
+      "lon": 6.4994486,
+      "tags": {
+        "is_in": "Bocholt,Kreis Borken,Regierungsbezirk Münster,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "name": "Suderwick",
+        "place": "village",
+        "population": "2132",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Bocholt",
+        "wikidata": "Q485684",
+        "wikipedia": "de:Suderwick"
+      }
+    },
+    {
+      "type": "node",
+      "id": 672911602,
+      "lat": 51.791117,
+      "lon": 6.3267226,
+      "tags": {
+        "name": "Grietherort",
+        "place": "village",
+        "wikidata": "Q64010714",
+        "wikipedia": "de:Grietherort"
+      }
+    },
+    {
+      "type": "node",
+      "id": 672911641,
+      "lat": 51.7771944,
+      "lon": 6.3405518,
+      "tags": {
+        "name": "Reeserward",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 693681198,
+      "lat": 51.8100894,
+      "lon": 6.126392,
+      "tags": {
+        "name": "Rindern",
+        "place": "village",
+        "population": "2706",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q2053536",
+        "wikipedia": "de:Rindern"
+      }
+    },
+    {
+      "type": "node",
+      "id": 892000661,
+      "lat": 51.7912981,
+      "lon": 6.137888,
+      "tags": {
+        "name": "Unterstadt",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 945003471,
+      "lat": 51.7073036,
+      "lon": 6.0751889,
+      "tags": {
+        "name": "Kessel",
+        "place": "village",
+        "wikidata": "Q1739779",
+        "wikipedia": "de:Kessel (Goch)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1046584303,
+      "lat": 51.7718943,
+      "lon": 6.5671022,
+      "tags": {
+        "is_in": "Hamminkeln,Kreis Wesel,Regierungsbezirk Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "name": "Loikum",
+        "place": "village",
+        "population": "800",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Hamminkeln",
+        "wikidata": "Q1868316",
+        "wikipedia": "de:Loikum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1299300297,
+      "lat": 51.8234418,
+      "lon": 6.1661859,
+      "tags": {
+        "name": "Griethausen",
+        "place": "village",
+        "population": "1246",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q1546536",
+        "wikipedia": "de:Griethausen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1997022064,
+      "lat": 51.8397422,
+      "lon": 6.1499316,
+      "tags": {
+        "name": "Salmorth",
+        "place": "hamlet",
+        "population": "24",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2093588180,
+      "lat": 51.6789676,
+      "lon": 6.493184,
+      "tags": {
+        "name": "Bislich",
+        "place": "suburb",
+        "wikidata": "Q866394"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2573657311,
+      "lat": 51.786173,
+      "lon": 6.2053731,
+      "tags": {
+        "name": "Erfgen",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2685753433,
+      "lat": 51.8491529,
+      "lon": 6.1530754,
+      "tags": {
+        "name": "Spijk",
+        "place": "village",
+        "population": "683",
+        "population:date": "2018-01-01",
+        "postal_code": "6917",
+        "source:population": "https://www.zevenaar.nl/zevenaar-cijfers",
+        "wikidata": "Q1873896"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2858219005,
+      "lat": 51.6913479,
+      "lon": 6.5479823,
+      "tags": {
+        "name": "Diersfordt",
+        "place": "village",
+        "population": "262",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Wesel",
+        "wikidata": "Q26208588",
+        "wikipedia": "de:Diersfordt"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3130260132,
+      "lat": 51.8730662,
+      "lon": 6.4723596,
+      "tags": {
+        "name": "Breedenbroek",
+        "place": "village",
+        "population": "925",
+        "population:date": "2019-01-01",
+        "source:population": "https://www.oude-ijsselstreek.nl/inwoneraantallen",
+        "wikidata": "Q2488679",
+        "wikipedia": "nl:Breedenbroek"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3544892811,
+      "lat": 51.7157011,
+      "lon": 6.5163169,
+      "tags": {
+        "name": "Bergerfurth",
+        "place": "hamlet",
+        "population": "125",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Wesel",
+        "wikidata": "Q26208579",
+        "wikipedia": "de:Bergerfurth"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3661652733,
+      "lat": 51.7923151,
+      "lon": 6.5253125,
+      "tags": {
+        "is_in": "Hamminkeln,Kreis Wesel,Regierungsbezirk Düsseldorf,Nordrhein-Westfalen,Bundesrepublik Deutschland,Europe",
+        "name": "Wertherbruch",
+        "place": "village",
+        "population": "1020",
+        "population:date": "2020-12-31",
+        "source:population": "Stadt Hamminkeln",
+        "wikidata": "Q920467",
+        "wikipedia": "de:Wertherbruch"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3699540496,
+      "lat": 51.791698,
+      "lon": 6.3398933,
+      "tags": {
+        "name": "Grietherbusch",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4174968924,
+      "lat": 51.6548944,
+      "lon": 6.4990953,
+      "tags": {
+        "name": "Bislicher Insel",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4268786975,
+      "lat": 51.8690083,
+      "lon": 6.4720462,
+      "tags": {
+        "alt_name": "Beggelder",
+        "alt_name_1": "`t Beggelder",
+        "name": "Het Beggelder",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4338629405,
+      "lat": 51.8104249,
+      "lon": 6.056506,
+      "tags": {
+        "name": "Mehr",
+        "place": "village",
+        "population": "542",
+        "website": "https://www.kranenburg.de/de/inhalt/daten-und-fakten/",
+        "wikidata": "Q1917397",
+        "wikimedia_commons": "Category:Mehr (Kranenburg)",
+        "wikipedia": "nl:Mehr (Kranenburg)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4385030998,
+      "lat": 51.7942269,
+      "lon": 6.389696,
+      "tags": {
+        "name": "Androp",
+        "place": "hamlet",
+        "postal_code": "46459"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709491408,
+      "lat": 51.6437419,
+      "lon": 6.2515071,
+      "tags": {
+        "name": "Grotendonk",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709491410,
+      "lat": 51.6214744,
+      "lon": 6.2739058,
+      "tags": {
+        "name": "Kervendonk",
+        "place": "hamlet",
+        "population": "200",
+        "wikidata": "Q1739726",
+        "wikipedia": "de:Kervendonk"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709491412,
+      "lat": 51.6259587,
+      "lon": 6.2687898,
+      "tags": {
+        "name": "Kolvendonk",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709491414,
+      "lat": 51.6207793,
+      "lon": 6.3006108,
+      "tags": {
+        "name": "Maasbruch",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709491416,
+      "lat": 51.6132425,
+      "lon": 6.2645926,
+      "tags": {
+        "name": "Schravelnsche Heide",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4709492454,
+      "lat": 51.6108597,
+      "lon": 6.3231578,
+      "tags": {
+        "name": "Hestert",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5067356961,
+      "lat": 51.8382457,
+      "lon": 6.3921648,
+      "tags": {
+        "name": "Megchelen",
+        "name:carnaval": "Timpenhol",
+        "name:ru": "Мехелен",
+        "place": "village",
+        "population": "1020",
+        "population:date": "2019-01-01",
+        "postal_code": "7078",
+        "source:population": "https://www.oude-ijsselstreek.nl/inwoneraantallen",
+        "wikidata": "Q3112485",
+        "wikipedia": "nl:Megchelen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310681745,
+      "lat": 51.6504633,
+      "lon": 6.0765678,
+      "tags": {
+        "name": "Koekoek",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310681772,
+      "lat": 51.6049733,
+      "lon": 6.0531478,
+      "tags": {
+        "name": "Nieuw Bergen",
+        "name:de": "Neu Bergen",
+        "network": "rwn",
+        "note": "Nieuw Bergen is onderdeel van de woonplaats Bergen.",
+        "place": "village",
+        "population": "4690",
+        "population:date": "2017-01-01",
+        "postal_code": "5854",
+        "source:population": "CBS Wijk 2017",
+        "wikidata": "Q2549737",
+        "wikipedia": "nl:Nieuw Bergen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5352845157,
+      "lat": 51.863757,
+      "lon": 6.4879872,
+      "tags": {
+        "name": "Dinxperlo",
+        "name:nds-nl": "Dinsper | Dinxper",
+        "name:nl": "Dinxperlo",
+        "place": "village",
+        "population": "7000",
+        "population:date": "2020-01-01",
+        "source:population": "https://www.aalten.nl/in-de-gemeente/feiten-en-cijfers_42833",
+        "wikidata": "Q1226753",
+        "wikipedia": "nl:Dinxperlo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5551500265,
+      "lat": 51.8790298,
+      "lon": 6.2214782,
+      "tags": {
+        "name": "Stokkum",
+        "name:carnaval": "Leertrekkersdarp",
+        "place": "village",
+        "population": "1145",
+        "population:date": "2017-01-01",
+        "postal_code": "7039",
+        "source:population": "CBS Buurt 2017",
+        "wikidata": "Q2682889",
+        "wikipedia": "nl:Stokkum (Gelderland)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6284631604,
+      "lat": 51.6553455,
+      "lon": 6.1201604,
+      "tags": {
+        "name": "Gaesdonck",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6472530246,
+      "lat": 51.8549159,
+      "lon": 6.0945194,
+      "tags": {
+        "name": "Tuindorp",
+        "note": "Tuindorp heeft geen officiële status, maar is eigenlijk een klein dorp op zich. Daarom ook geen admin_level.",
+        "place": "hamlet",
+        "wikidata": "Q2513958",
+        "wikipedia": "nl:Tuindorp (Zevenaar)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6724818890,
+      "lat": 51.8014445,
+      "lon": 6.2563163,
+      "tags": {
+        "name": "Emmericher Eyland",
+        "place": "village",
+        "wikidata": "Q2546591",
+        "wikipedia": "de:Emmericher Eyland"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7072044787,
+      "lat": 51.6364869,
+      "lon": 6.0514511,
+      "tags": {
+        "name": "Bleijenbeek",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND",
+        "wikidata": "Q4925955"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7072044788,
+      "lat": 51.6420825,
+      "lon": 6.0923494,
+      "tags": {
+        "name": "Groote Horst",
+        "place": "hamlet",
+        "postal_code": "5853",
+        "source": "AND"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8048201121,
+      "lat": 51.7354516,
+      "lon": 6.333129,
+      "tags": {
+        "name": "Oybaum",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8158088053,
+      "lat": 51.7474577,
+      "lon": 6.3557964,
+      "tags": {
+        "name": "Mühlenfeld",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8715394022,
+      "lat": 51.8584336,
+      "lon": 6.0684646,
+      "tags": {
+        "name": "Bimmen",
+        "place": "village",
+        "population": "149",
+        "website": "https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/https://web.archive.org/web/20190423131528/https://www.kleve.de/de/inhalt/kleve-in-kuerze/",
+        "wikidata": "Q510099",
+        "wikipedia": "de:Bimmen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8928322535,
+      "lat": 51.7590932,
+      "lon": 6.1944501,
+      "tags": {
+        "name": "Schneppenbaum",
+        "place": "village",
+        "population": "2887",
+        "website": "https://www.bedburg-hau.de/de/inhalt/zahlen-daten-fakten/",
+        "wikidata": "Q1790749",
+        "wikipedia": "de:Schneppenbaum"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8928322536,
+      "lat": 51.7560064,
+      "lon": 6.2446438,
+      "tags": {
+        "name": "Till-Moyland",
+        "place": "village",
+        "population": "874",
+        "website": "https://www.bedburg-hau.de/de/inhalt/zahlen-daten-fakten/",
+        "wikidata": "Q2264182",
+        "wikipedia": "de:Till-Moyland"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9724334487,
+      "lat": 51.7773356,
+      "lon": 6.4159326,
+      "tags": {
+        "name": "Groin",
+        "place": "hamlet",
+        "wikidata": "Q65182530",
+        "wikipedia": "de:Groin"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10016037002,
+      "lat": 51.6016142,
+      "lon": 6.5401937,
+      "tags": {
+        "name": "Rill",
+        "place": "village",
+        "wikidata": "Q1409188",
+        "wikipedia": "de:Rill"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10166482754,
+      "lat": 51.8563227,
+      "lon": 6.3130429,
+      "tags": {
+        "name": "Netterden",
+        "name:ru": "Неттерден",
+        "place": "village",
+        "population": "503",
+        "population:date": "2019-01-01",
+        "postal_code": "7077",
+        "source:population": "https://www.oude-ijsselstreek.nl/inwoneraantallen",
+        "wikidata": "Q2351985",
+        "wikipedia": "nl:Netterden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10166482755,
+      "lat": 51.8607557,
+      "lon": 6.354357,
+      "tags": {
+        "name": "Wals",
+        "place": "hamlet",
+        "postal_code": "7078"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10438163389,
+      "lat": 51.696076,
+      "lon": 6.4989603,
+      "tags": {
+        "name": "Bauerschaft Jöckern",
+        "place": "hamlet",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11655822075,
+      "lat": 51.8465534,
+      "lon": 6.4275793,
+      "tags": {
+        "name": "Anholt",
+        "place": "village",
+        "wikidata": "Q545414",
+        "wikipedia": "de:Anholt"
+      }
+    }
+  ]
+}

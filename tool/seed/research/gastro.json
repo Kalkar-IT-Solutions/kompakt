@@ -1,0 +1,661 @@
+{
+ "comment": "Prüfung der Lokale aus osm_gastro.json, 27.10.2026. Zeiten von den Seiten der Lokale; wo diese fehlen, aus OSM nur bei Prüfung ab 2025 (note). skip: nicht in der App, mit Grund.",
+ "retrievedAt": "2026-10-27",
+ "places": {
+  "node/365509579": {
+   "name": "Ratskeller im Rathaus",
+   "kind": "restaurant",
+   "cuisine": "deutsch, regional",
+   "ortsteil": "kalkar",
+   "address": "Markt 20, 47546 Kalkar",
+   "phone": "02824 2460",
+   "hoursText": "Di–Sa 11:30–13:30 und 17:15–20:30, So und Feiertage 11–20 Uhr; Mo Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "from": "11:30",
+      "to": "13:30"
+     },
+     {
+      "days": [
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "from": "17:15",
+      "to": "20:30"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "11:00",
+      "to": "20:00"
+     }
+    ]
+   },
+   "note": "Zeiten aus OpenStreetMap (zuletzt geprüft 2026-07), das Lokal nennt keine eigenen"
+  },
+  "node/603559257": {
+   "name": "Marktstübchen",
+   "kind": "kneipe",
+   "ortsteil": "kalkar",
+   "address": "Markt 25, 47546 Kalkar",
+   "phone": "02824 9762246",
+   "hoursText": "Mo, Mi–Fr 17–24, Sa und So 11–24 Uhr; Küche 18–21, Sa/So auch 12–15 Uhr; Di Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       3,
+       4,
+       5
+      ],
+      "from": "17:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       6,
+       7
+      ],
+      "from": "11:00",
+      "to": "24:00"
+     }
+    ]
+   },
+   "cuisine": "deutsch",
+   "sources": [
+    "https://marktstuebchen-kalkar.eatbu.com/?lang=de",
+    "https://www.kalkar.de/gastronomie/marktstuebchen"
+   ]
+  },
+  "node/860046857": {
+   "name": "Meier's Restaurant und Café Mango",
+   "kind": "restaurant",
+   "cuisine": "Restaurant, Café",
+   "ortsteil": "kalkar",
+   "address": "Markt 14, 47546 Kalkar",
+   "phone": "02824 3277",
+   "note": "Meier's und Mango: gleiche Adresse, Telefon und Instagram, ein Eintrag; Website leitet nur auf Instagram",
+   "instagram": "https://www.instagram.com/meiersmangosmaries/"
+  },
+  "node/4537530806": {
+   "skip": "Café Mango steht mit Meier's in einem Eintrag (node/860046857)"
+  },
+  "node/5867325986": {
+   "name": "GIANNI'S Restaurant & Pizzeria",
+   "kind": "restaurant",
+   "cuisine": "italienisch, Pizza",
+   "ortsteil": "kalkar",
+   "address": "Markt 17–18, 47546 Kalkar",
+   "website": "https://www.giannis-restaurant.de/",
+   "phone": "02824 9778957",
+   "hoursText": "Mo, Di, Do–Sa 16:30–22, So 12:30–22 Uhr; Mi Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       4,
+       5,
+       6
+      ],
+      "from": "16:30",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "12:30",
+      "to": "22:00"
+     }
+    ]
+   },
+   "note": "Zeiten aus OpenStreetMap (zuletzt geprüft 2025-07), das Lokal nennt keine eigenen"
+  },
+  "node/8989514044": {
+   "name": "Brauhaus Kalkarer Mühle",
+   "kind": "restaurant",
+   "cuisine": "regional, Brauhaus",
+   "ortsteil": "kalkar",
+   "address": "Mühlenstege 8, 47546 Kalkar",
+   "phone": "02824 93230",
+   "note": "Website tot, Zeiten widersprüchlich; Betrieb 2026 nicht aus eigener Quelle bestätigt"
+  },
+  "node/4537530805": {
+   "name": "Eis Café Venezia",
+   "kind": "eiscafe",
+   "cuisine": "Eis",
+   "ortsteil": "kalkar",
+   "address": "Markt 9, 47546 Kalkar",
+   "phone": "02824 4127",
+   "season": "nur in der Sommersaison",
+   "sources": [
+    "https://www.kalkar.de/gastronomie/eis-cafe-venezia-familie-cason"
+   ]
+  },
+  "node/4537530807": {
+   "name": "Glüxxklee",
+   "kind": "cafe",
+   "cuisine": "vegetarisch, vegan",
+   "ortsteil": "kalkar",
+   "address": "Markt 11, 47546 Kalkar",
+   "hoursText": "Mo, Di, Do–So 11–22 Uhr; Mi Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       4,
+       5,
+       6,
+       7
+      ],
+      "from": "11:00",
+      "to": "22:00"
+     }
+    ]
+   },
+   "note": "Zeiten aus OpenStreetMap (zuletzt geprüft 2025-07), das Lokal nennt keine eigenen"
+  },
+  "node/11185219541": {
+   "name": "Goldenes Horn",
+   "kind": "imbiss",
+   "cuisine": "türkisch, Döner",
+   "ortsteil": "kalkar",
+   "address": "Grabenstraße 70, 47546 Kalkar",
+   "phone": "02824 8467"
+  },
+  "node/12988004496": {
+   "name": "VINASIA",
+   "kind": "restaurant",
+   "cuisine": "vietnamesisch",
+   "ortsteil": "kalkar",
+   "hoursText": "Di–Fr 11–15 und 17–21, Sa 15–21, So 12–20 Uhr; Mo Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       2,
+       3,
+       4,
+       5
+      ],
+      "from": "11:00",
+      "to": "15:00"
+     },
+     {
+      "days": [
+       2,
+       3,
+       4,
+       5
+      ],
+      "from": "17:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "15:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "12:00",
+      "to": "20:00"
+     }
+    ]
+   },
+   "note": "Zeiten aus OpenStreetMap (zuletzt geprüft 2026-04), das Lokal nennt keine eigenen; Adresse fehlt"
+  },
+  "node/678863107": {
+   "name": "Pizzeria Derya",
+   "kind": "imbiss",
+   "cuisine": "Pizza",
+   "ortsteil": "kalkar",
+   "sources": [
+    "Hinweis vor Ort, 27.10.2026",
+    "https://www.kalkar.de/gastronomie/pizzeria-derya"
+   ],
+   "note": "online zuletzt 2022, laut Hinweis vor Ort weiter geöffnet",
+   "address": "Grabenstraße 34, 47546 Kalkar",
+   "phone": "02824 8485"
+  },
+  "way/254691498": {
+   "name": "Mahlzeit",
+   "kind": "imbiss",
+   "ortsteil": "kalkar",
+   "address": "Bahnhofstraße 25, 47546 Kalkar",
+   "sources": [
+    "Hinweis vor Ort, 27.10.2026: früher Traberstübchen"
+   ],
+   "note": "in OSM noch als Traberstübchen"
+  },
+  "node/385541723": {
+   "skip": "Café Rittersitz im Seniorenheim Haus Horst: ob öffentlich, ist unklar"
+  },
+  "node/1317493718": {
+   "name": "Mühlenhof",
+   "kind": "restaurant",
+   "cuisine": "regional, Bio",
+   "ortsteil": "niedermoermter",
+   "address": "Greilack 33, 47546 Kalkar",
+   "phone": "02824 924092",
+   "note": "muehlenhof.net hinter Cloudflare, nicht geprüft; Ortsteil Hönnepel oder Niedermörmter",
+   "website": "https://muehlenhof.net/",
+   "sources": [
+    "https://www.kalkar.de/gastronomie/muehlenhof-restaurant"
+   ]
+  },
+  "node/8158368847": {
+   "skip": "Gasthof zur Jägerruh: im Verzeichnis als geschlossen, keine aktuelle Spur"
+  },
+  "node/276963962": {
+   "skip": "Spickermann (Appeldorn): nur Kartenverzeichnisse, vor Ort prüfen"
+  },
+  "node/282902874": {
+   "name": "Zum Apfelbaum",
+   "kind": "kneipe",
+   "cuisine": "Burger, Schnitzel",
+   "ortsteil": "appeldorn",
+   "address": "St.-Lambertus-Straße 2, 47546 Kalkar",
+   "website": "https://www.zumapfelbaum.de/",
+   "phone": "02824 8078394",
+   "hoursText": "Do 17–21, Fr und Sa 17–24, So 10–21 Uhr; Küche bis 20 bzw. 21 Uhr; Mo–Mi geschlossen; Kegelbahn, Festsaal, Biergarten",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       4
+      ],
+      "from": "17:00",
+      "to": "21:00"
+     },
+     {
+      "days": [
+       5,
+       6
+      ],
+      "from": "17:00",
+      "to": "24:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "10:00",
+      "to": "21:00"
+     }
+    ]
+   },
+   "sources": [
+    "https://www.zumapfelbaum.de/",
+    "https://www.kalkar.de/gastronomie/zum-apfelbaum"
+   ],
+   "note": "früher Wirtshaus Op den Huck (gleiche Adresse); in OSM noch unter altem Namen"
+  },
+  "node/282905997": {
+   "skip": "Rosa Grill (Appeldorn): nur Verzeichnisse, vor Ort prüfen"
+  },
+  "node/413764710": {
+   "name": "De Deichgräf",
+   "kind": "restaurant",
+   "cuisine": "Balkan, Grill",
+   "ortsteil": "grieth",
+   "address": "Durchlaß 6, 47546 Kalkar",
+   "website": "https://www.dedeichgraef.de/",
+   "phone": "02824 6357",
+   "hoursText": "Di–So 11–22 Uhr, Küche Di–Sa 12–14:30 und 17–21, So 11–22 Uhr; Mo Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "from": "11:00",
+      "to": "22:00"
+     }
+    ]
+   },
+   "sources": [
+    "https://www.dedeichgraef.de/kontakt/",
+    "https://www.kalkar.de/gastronomie/cafe-restaurant-de-deichgraef"
+   ],
+   "instagram": "https://www.instagram.com/restaurant_de_deichgraef/"
+  },
+  "node/672811401": {
+   "skip": "Haus Grieth ist ein Hotel mit Frühstück für Gäste, kein öffentliches Restaurant"
+  },
+  "node/6703009287": {
+   "name": "Griether Hanselädchen",
+   "kind": "cafe",
+   "cuisine": "Frühstück, Kuchen",
+   "ortsteil": "grieth",
+   "address": "Markt 28, 47546 Kalkar",
+   "website": "https://grieth.eu/hanselaedchen/",
+   "phone": "02824 9399866",
+   "hoursText": "ab 1.11.: Mo, Mi, Fr 6:30–18, Do 6:30–13, Sa 7–17, So 8–17 Uhr; Mai–Okt länger; Di Ruhetag",
+   "sources": [
+    "https://grieth.eu/hanselaedchen/"
+   ]
+  },
+  "node/683068190": {
+   "name": "Restaurant Zum Schwan",
+   "kind": "restaurant",
+   "cuisine": "deutsch, regional",
+   "ortsteil": "wissel",
+   "address": "Dorfstraße 17, 47546 Kalkar",
+   "website": "https://www.zumschwan-wissel.de/",
+   "phone": "02824 9997010",
+   "hoursText": "Di, Mi, Fr, Sa 16–23, So und Feiertage 11–14 und 17–22 Uhr; Mo und Do Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       2,
+       3,
+       5,
+       6
+      ],
+      "from": "16:00",
+      "to": "23:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "11:00",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "17:00",
+      "to": "22:00"
+     }
+    ]
+   },
+   "sources": [
+    "https://www.zumschwan-wissel.de/oeffnungszeiten.html"
+   ]
+  },
+  "way/236994509": {
+   "name": "Wisseler Schnitzelhäuschen",
+   "kind": "restaurant",
+   "cuisine": "Schnitzel",
+   "ortsteil": "wissel",
+   "address": "Dorfstraße 26, 47546 Kalkar",
+   "website": "https://www.wisseler-schnitzelhaeuschen.de/",
+   "phone": "02824 999733",
+   "hoursText": "Mi–Fr 11:30–14 und 17–20, Sa 17–20, So 11:30–14 und 17–20 Uhr; Mo und Di Ruhetag",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       3,
+       4,
+       5,
+       7
+      ],
+      "from": "11:30",
+      "to": "14:00"
+     },
+     {
+      "days": [
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "from": "17:00",
+      "to": "20:00"
+     }
+    ]
+   },
+   "sources": [
+    "https://www.wisseler-schnitzelhaeuschen.de/"
+   ],
+   "note": "ein Portal meldet 'vorübergehend geschlossen'; vor Ort prüfen"
+  },
+  "node/12851458403": {
+   "name": "Café Kemnade",
+   "kind": "cafe",
+   "cuisine": "Kuchen, Waffeln",
+   "ortsteil": "wissel",
+   "address": "Dorfstraße 39, 47546 Kalkar",
+   "season": "am Wochenende",
+   "phone": "0174 4937634",
+   "sources": [
+    "https://www.kalkar.de/gastronomie/cafe-kemnade"
+   ],
+   "facebook": "https://www.facebook.com/p/Caf%C3%A9-Kemnade-100095654737809/"
+  },
+  "node/2459757562": {
+   "skip": "Dünencafé Wissel seit 1.10.2026 geschlossen (eigene Website)"
+  },
+  "node/5008075471": {
+   "name": "COR-Restaurant am Wisseler See",
+   "kind": "restaurant",
+   "cuisine": "Pinsa, saisonal",
+   "ortsteil": "wissel",
+   "address": "Zum Wisseler See 15, 47546 Kalkar",
+   "website": "https://wisseler-see.de/bar-restaurant/",
+   "phone": "02824 963113",
+   "hoursText": "Mi–So ab 17 Uhr, Küche bis 21 Uhr; Reservierung empfohlen",
+   "sources": [
+    "https://wisseler-see.de/bar-restaurant/"
+   ]
+  },
+  "node/5008075642": {
+   "name": "SOL-Strandbar",
+   "kind": "imbiss",
+   "cuisine": "Snacks, Eis",
+   "ortsteil": "wissel",
+   "address": "Zum Wisseler See 15, 47546 Kalkar",
+   "website": "https://wisseler-see.de/sol-strandbar/",
+   "season": "Sommer, mit dem Naturbad; Saison 2026 beendet",
+   "sources": [
+    "https://wisseler-see.de/sol-strandbar/"
+   ]
+  },
+  "node/1846042686": {
+   "skip": "Landhaus-Café am Rhein: ob geöffnet, ist widersprüchlich; vor Ort prüfen"
+  },
+  "node/5060542921": {
+   "name": "Beckmanns Tellerrand",
+   "kind": "restaurant",
+   "cuisine": "regional, viel pflanzlich",
+   "ortsteil": "kehrum",
+   "address": "Römerstraße 1, 47546 Kalkar",
+   "website": "https://www.landhaus-beckmann.de/beckmanns-tellerrand/",
+   "phone": "02824 96256666",
+   "hoursText": "Mo–Sa 16–22, So 12–22 Uhr",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "from": "16:00",
+      "to": "22:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "12:00",
+      "to": "22:00"
+     }
+    ]
+   },
+   "sources": [
+    "https://www.landhaus-beckmann.de/beckmanns-tellerrand/"
+   ]
+  },
+  "way/149382485": {
+   "skip": "Grand Café im Wunderland: nur mit Eintritt bzw. für Hotelgäste"
+  },
+  "way/254714002": {
+   "skip": "Buffet im Wunderland-Hotel: nur für Hotelgäste"
+  },
+  "manual:amjad": {
+   "name": "Amjad's Pizzeria & Kneipe",
+   "kind": "kneipe",
+   "cuisine": "Pizza",
+   "ortsteil": "kalkar",
+   "address": "Altkalkarer Straße 16, 47546 Kalkar",
+   "phone": "02824 8079107",
+   "lat": 51.73807,
+   "lon": 6.29073,
+   "sources": [
+    "https://www.kalkar.de/gastronomie/amjads-pizzeria-kneipe"
+   ]
+  },
+  "manual:perau": {
+   "name": "Gaststätte Perau",
+   "kind": "kneipe",
+   "ortsteil": "kehrum",
+   "address": "Reeser Straße 2, 47546 Kalkar",
+   "phone": "02824 2352",
+   "lat": 51.70999,
+   "lon": 6.34192,
+   "sources": [
+    "https://www.kalkar.de/gastronomie/gaststaette-perau"
+   ]
+  },
+  "manual:altgrieth": {
+   "name": "Gasthaus Alt Grieth",
+   "kind": "restaurant",
+   "cuisine": "deutsch, regional",
+   "ortsteil": "grieth",
+   "address": "Legestraße 1, 47546 Kalkar",
+   "website": "https://www.altgrieth.de/",
+   "phone": "02824 7079963",
+   "lat": 51.78728,
+   "lon": 6.31431,
+   "hoursText": "im Winter täglich ab 17 Uhr, Mi und Do geschlossen",
+   "sources": [
+    "https://www.altgrieth.de/kontakt",
+    "https://www.kalkar.de/gastronomie/gasthaus-alt-grieth"
+   ]
+  },
+  "manual:hollaender": {
+   "name": "Imbiss Zum Holländer",
+   "kind": "imbiss",
+   "ortsteil": "wissel",
+   "address": "Dorfstraße 6, 47546 Kalkar",
+   "phone": "01523 7773324",
+   "lat": 51.77053,
+   "lon": 6.2882,
+   "sources": [
+    "https://www.kalkar.de/gastronomie/imbiss-zum-hollaender"
+   ]
+  },
+  "manual:rialto": {
+   "name": "Pizzeria Rialto",
+   "kind": "imbiss",
+   "cuisine": "Pizza",
+   "ortsteil": "kalkar",
+   "address": "Gocher Straße 9, 47546 Kalkar",
+   "website": "https://www.pizzeriarialto-kalkar.de/",
+   "lat": 51.7358,
+   "lon": 6.28616,
+   "sources": [
+    "https://www.kalkar.de/gastronomie/pizzeria-rialto-kalkar"
+   ]
+  },
+  "manual:neuemitte": {
+   "name": "Neue Mitte Appeldorn",
+   "kind": "cafe",
+   "cuisine": "Bäckerei, Café, Kiosk",
+   "ortsteil": "appeldorn",
+   "address": "St.-Lambertus-Straße 3, 47546 Kalkar",
+   "phone": "01514 4251389",
+   "lat": 51.72395,
+   "lon": 6.35245,
+   "hoursText": "Mo–Fr 6–13 und 15–18, Sa und So 7–14 Uhr; mit Büdchen und DHL-Paketshop",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "from": "06:00",
+      "to": "13:00"
+     },
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "from": "15:00",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       6,
+       7
+      ],
+      "from": "07:00",
+      "to": "14:00"
+     }
+    ]
+   },
+   "sources": [
+    "https://www.instagram.com/neuemitteappeldorn/",
+    "https://www.nrz.de/lokales/kleve-und-umland/ (29.12.2024: eröffnet)"
+   ],
+   "note": "Zeiten aus dem Instagram-Profil des Ladens; Lage neben dem Apfelbaum geschätzt (Nominatim kennt Nr. 3 nicht)",
+   "instagram": "https://www.instagram.com/neuemitteappeldorn/",
+   "facebook": "https://www.facebook.com/people/Neue-Mitte-Appeldorn/61561775924731/"
+  }
+ }
+}

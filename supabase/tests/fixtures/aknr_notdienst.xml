@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notdienstplan>
+  <beschreibung>Standort: 51.7393;6.2925</beschreibung>
+  <zeitraum>27.10.2026</zeitraum>
+  <notdienstzeiten>jeweils von 9:00 Uhr des angegebenen Tages bis 9:00 Uhr des Folgetages</notdienstzeiten>
+  <erstellungsdatum>27.10.2026 06:06:10</erstellungsdatum>
+  <notdienste>
+    <notdienst>
+      <datum>27.10.2026</datum>
+      <apotheke>Apotheke Rhein-Waal</apotheke>
+      <strasse>Ludwig-Jahn-Straße 7-15</strasse>
+      <plz>47533</plz>
+      <ort>Kleve</ort>
+      <ortsteil/>
+      <telefon>02821/9722690</telefon>
+      <latitude>51.792370</latitude>
+      <longitude>6.141310</longitude>
+    </notdienst>
+    <notdienst>
+      <datum>27.10.2026</datum>
+      <apotheke>Apotheke am Dombogen</apotheke>
+      <strasse>Lüttinger Straße 25</strasse>
+      <plz>46509</plz>
+      <ort>Xanten</ort>
+      <ortsteil/>
+      <telefon>+4928014455</telefon>
+      <latitude>51.662469</latitude>
+      <longitude>6.462234</longitude>
+    </notdienst>
+    <notdienst>
+      <datum>27.10.2026</datum>
+      <apotheke>Löwen-Apotheke OHG</apotheke>
+      <strasse>Venloer Straße 33</strasse>
+      <plz>47638</plz>
+      <ort>Straelen</ort>
+      <ortsteil/>
+      <telefon>02834/1814</telefon>
+      <latitude>51.443171</latitude>
+      <longitude>6.266612</longitude>
+    </notdienst>
+  </notdienste>
+</notdienstplan>

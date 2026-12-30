@@ -1,0 +1,10 @@
+Kalkar Kompakt bündelt Infos zu Kalkar: Abfuhr, Termine, Wetter und Rhein, Karte, Öffnungszeiten und Notdienste. Kein Angebot der Stadt Kalkar.
+
+Zum Testen:
+• Straße unter „Abfall“ wählen und die Erinnerung einschalten
+• Auf der Karte zwischen den Themen wechseln
+• Den eigenen Ortsteil wählen und schauen, was sich ändert
+
+Gut zu wissen: Es braucht kein Konto. Der Abfallkalender reicht bis 31. Dezember 2027.
+
+Feedback gerne per Screenshot direkt aus TestFlight oder an hi@kalkar-it.de.

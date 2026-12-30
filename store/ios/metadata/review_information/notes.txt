@@ -1,0 +1,9 @@
+Kalkar Kompakt shows public information about the town of Kalkar, Germany. No account and no sign-in are needed.
+
+It is a private project by Kalkar IT Solutions, not an app of the town; this is stated on the start page, in the settings and in the store description. Sources are named in each section and under Settings > Sources.
+
+Reminder: open "Abfall" (Waste), enter the street "Ackerstraße", choose it, then switch on "Erinnerung am Vorabend". The app schedules local notifications only.
+
+Reports by users ("Mitmachen") are checked automatically, appear only after three other people have confirmed them, and can be removed by us at any time. Phone numbers, e-mail addresses and links are refused in the form.
+
+The app language follows the device (German or English) and can be changed in the settings.

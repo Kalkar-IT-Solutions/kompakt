@@ -1,0 +1,251 @@
+{
+ "comment": "Recherche zu den Geschäften in OSM (osm_geschaefte.json): was die Seiten der Geschäfte sagen. Feste Zeiten nur mit Quelle beim Geschäft; sonst ohne Zeiten und mit Grund in note. skip: nicht in der App, mit Grund.",
+ "retrievedAt": "2026-10-27",
+ "shops": {
+  "node/5867269999": {
+   "name": "REWE",
+   "kind": "supermarkt",
+   "ortsteil": "kalkar",
+   "address": "Gocher Straße 3, 47546 Kalkar",
+   "website": "https://www.rewe.de/marktseite/kalkar/9067626/rewe-markt-gocher-str-3/",
+   "phone": "02824 9615505",
+   "sources": [
+    "https://www.rewe.de/marktseite/kalkar/9067626/rewe-markt-gocher-str-3/"
+   ],
+   "note": "Zeiten widersprüchlich (6–22, 7–21, 7–22), deshalb ohne Zeiten; Getränkemarkt im Markt"
+  },
+  "way/386828021": {
+   "name": "Lidl",
+   "kind": "supermarkt",
+   "ortsteil": "kalkar",
+   "address": "Bahnhofstraße 24–26, 47546 Kalkar",
+   "website": "https://www.lidl.de/s/de-DE/filialen/kalkar/bahnhofstr-24-26/",
+   "sources": [
+    "https://www.lidl.de/s/de-DE/filialen/kalkar/bahnhofstr-24-26/"
+   ],
+   "note": "Zeiten nur aus Verzeichnissen (7–21 oder 8–21); OSM-Hausnummer 44 vermutlich veraltet"
+  },
+  "node/5867238085": {
+   "name": "dm-drogerie markt",
+   "kind": "drogerie",
+   "ortsteil": "kalkar",
+   "address": "Bahnhofstraße 18, 47546 Kalkar",
+   "hoursText": "Mo–Sa 8–20 Uhr",
+   "hours": {
+    "closedOnHolidays": true,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "from": "08:00",
+      "to": "20:00"
+     }
+    ]
+   },
+   "website": "https://www.dm.de/store/d321/kalkar/bahnhofstrasse-18",
+   "phone": "02824 9615767",
+   "sources": [
+    "https://www.dm.de/store/d321/kalkar/bahnhofstrasse-18"
+   ]
+  },
+  "way/184220510": {
+   "name": "ALDI SÜD",
+   "kind": "supermarkt",
+   "ortsteil": "kalkar",
+   "address": "Xantener Straße 15, 47546 Kalkar",
+   "website": "https://www.aldi-sued.de/filialen/l/kalkar/xantener-strasse-15/b030",
+   "sources": [
+    "https://www.aldi-sued.de/filialen/l/kalkar/xantener-strasse-15/b030"
+   ],
+   "note": "OSM und Verzeichnisse Mo–Sa 8–20, ein Verzeichnis Sa 8–16; von ALDI nicht bestätigt"
+  },
+  "way/254691011": {
+   "name": "Netto Marken-Discount",
+   "kind": "supermarkt",
+   "ortsteil": "kalkar",
+   "address": "Bahnhofstraße 46, 47546 Kalkar",
+   "hoursText": "Mo–Sa 7–22 Uhr",
+   "hours": {
+    "closedOnHolidays": true,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "from": "07:00",
+      "to": "22:00"
+     }
+    ]
+   },
+   "website": "https://www.netto-online.de/filialen/kalkar/bahnhofstr-46/6437",
+   "sources": [
+    "https://www.netto-online.de/filialen/kalkar/bahnhofstr-46/6437"
+   ]
+  },
+  "node/603559236": {
+   "name": "Bäckerei Reffeling – Café van Calcar",
+   "kind": "baeckerei",
+   "ortsteil": "kalkar",
+   "address": "Markt 26, 47546 Kalkar",
+   "hoursText": "Mo–Fr 6:30–18, Sa 6:30–17, So 7–17 Uhr",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "from": "06:30",
+      "to": "18:00"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "06:30",
+      "to": "17:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "07:00",
+      "to": "17:00"
+     }
+    ]
+   },
+   "website": "https://reffeling.de/filialen/",
+   "phone": "02824 5252",
+   "sources": [
+    "https://reffeling.de/filialen/"
+   ]
+  },
+  "node/6735537765": {
+   "name": "Bäckerei Heicks & Teutenberg",
+   "kind": "baeckerei",
+   "ortsteil": "kalkar",
+   "address": "Bahnhofstraße 11, 47546 Kalkar",
+   "hoursText": "Mo–Fr 5:30–17:30, Sa 5:30–13, So 6–12 Uhr",
+   "hours": {
+    "closedOnHolidays": false,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "from": "05:30",
+      "to": "17:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "05:30",
+      "to": "13:00"
+     },
+     {
+      "days": [
+       7
+      ],
+      "from": "06:00",
+      "to": "12:00"
+     }
+    ]
+   },
+   "website": "https://heicks-teutenberg.de/filialen/",
+   "phone": "02824 9615166",
+   "sources": [
+    "https://heicks-teutenberg.de/filialen/"
+   ]
+  },
+  "node/12990102286": {
+   "name": "Bröd'je Backwaren",
+   "kind": "baeckerei",
+   "ortsteil": "kalkar",
+   "address": "Markt 7, 47546 Kalkar",
+   "phone": "02824 999466",
+   "sources": [
+    "https://www.openstreetmap.org/node/12990102286"
+   ],
+   "note": "Website nicht erreichbar, Zeiten nur aus Verzeichnissen und widersprüchlich; nur Barzahlung"
+  },
+  "node/276688372": {
+   "name": "Schinken Arntz",
+   "kind": "metzgerei",
+   "ortsteil": "kalkar",
+   "address": "Talstraße 3, 47546 Kalkar",
+   "hoursText": "Mo–Do 8–18:30, Fr 7:30–18:30, Sa 7:30–14 Uhr",
+   "hours": {
+    "closedOnHolidays": true,
+    "slots": [
+     {
+      "days": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "from": "08:00",
+      "to": "18:30"
+     },
+     {
+      "days": [
+       5
+      ],
+      "from": "07:30",
+      "to": "18:30"
+     },
+     {
+      "days": [
+       6
+      ],
+      "from": "07:30",
+      "to": "14:00"
+     }
+    ]
+   },
+   "website": "https://www.schinken-arntz.de/",
+   "phone": "02824 2886",
+   "sources": [
+    "https://www.schinken-arntz.de/"
+   ]
+  },
+  "node/5867339686": {
+   "skip": "zweiter Punkt für Schinken Arntz"
+  },
+  "node/5867307085": {
+   "skip": "REWE Getränkemarkt gehört zum REWE, keine eigenen Zeiten"
+  },
+  "node/802164414": {
+   "skip": "Kiosk der Tankstelle SB Tank"
+  },
+  "node/14089457757": {
+   "skip": "Dorfladen Wissel (Dorfstraße 64): nur in OSM, kein Name, keine Zeiten gefunden"
+  },
+  "node/2905676102": {
+   "skip": "Ingendaa, Rheinstraße 618 (Niedermörmter): Verzeichnisse widersprüchlich, Bewertungen von 2017/18, ob noch offen ist unklar"
+  },
+  "node/5008075472": {
+   "skip": "Backshop des Freizeitparks Wisseler See, vermutlich nur für Gäste und saisonal"
+  }
+ }
+}

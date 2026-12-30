@@ -1,0 +1,849 @@
+{
+  "@@locale": "de",
+  "appTitle": "Kalkar Kompakt",
+  "place": "Kalkar",
+  "navWaste": "Abfall",
+  "navEvents": "Termine",
+  "navInfo": "Info",
+  "refresh": "Aktualisieren",
+  "retry": "Erneut versuchen",
+  "loading": "Wird geladen …",
+  "asOf": "Stand {time}",
+  "@asOf": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notUpdated": "Nicht aktualisiert: {reason}",
+  "@notUpdated": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "failureNetwork": "Keine Verbindung",
+  "failureStatus": "Dienst antwortet nicht (Status {code})",
+  "@failureStatus": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "failureFormat": "Unerwartete Antwort",
+  "warningsTitle": "Warnungen",
+  "warningsNone": "Keine Warnungen für den Kreis Kleve",
+  "warningsUnavailable": "Warnungen nicht abrufbar: {reason}",
+  "@warningsUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "warningSeverity": "{severity, select, extreme{Extrem} severe{Schwer} moderate{Mäßig} minor{Gering} other{Unbekannt}}",
+  "@warningSeverity": {
+    "placeholders": {
+      "severity": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherTitle": "Wetter",
+  "weatherUnavailable": "Wetter nicht abrufbar: {reason}",
+  "@weatherUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherCondition": "{condition, select, clearDay{Klar} clearNight{Klare Nacht} partlyCloudyDay{Heiter} partlyCloudyNight{Leicht bewölkt} cloudy{Bewölkt} fog{Nebel} wind{Windig} rain{Regen} sleet{Schneeregen} snow{Schnee} hail{Hagel} thunderstorm{Gewitter} other{Keine Angabe}}",
+  "@weatherCondition": {
+    "placeholders": {
+      "condition": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherWind": "Wind",
+  "weatherGusts": "Böen",
+  "weatherPrecipitation": "Regen 1 h",
+  "weatherHumidity": "Luftfeuchte",
+  "weatherStation": "Station {name} · {time}",
+  "@weatherStation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "compass": "{direction, select, n{N} ne{NO} e{O} se{SO} s{S} sw{SW} w{W} nw{NW} other{–}}",
+  "@compass": {
+    "placeholders": {
+      "direction": {
+        "type": "String"
+      }
+    }
+  },
+  "noValue": "–",
+  "waterLevelTitle": "Rheinpegel",
+  "waterLevelUnavailable": "Pegel nicht abrufbar: {reason}",
+  "@waterLevelUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "gaugeStation": "{station, select, rees{Rees} emmerich{Emmerich} other{Pegel}}",
+  "@gaugeStation": {
+    "placeholders": {
+      "station": {
+        "type": "String"
+      }
+    }
+  },
+  "gaugeState": "{state, select, low{Niedrigwasser} normal{Normal} high{Hochwasser} aboveHsw{Über HSW} other{Ohne Einstufung}}",
+  "@gaugeState": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "gaugeMeta": "Rhein-km {km} · {time}",
+  "@gaugeMeta": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteDistrict": "Bezirk",
+  "wasteDistrictChoose": "Bezirk wählen",
+  "wasteNoDistrict": "Wählen Sie Ihre Straße oder Ihren Bezirk, dann stehen hier die Abfuhrtermine.",
+  "wasteUpcoming": "Nächste Abfuhren",
+  "wasteNoneLeft": "Für {district} stehen keine weiteren Termine im Kalender.",
+  "@wasteNoneLeft": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteCalendarEnds": "Der Abfallkalender reicht bis {date}. Der neue folgt, sobald er erscheint.",
+  "@wasteCalendarEnds": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteUnavailable": "Abfallkalender nicht lesbar: {reason}",
+  "@wasteUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteReminder": "Erinnerung am Vorabend",
+  "wasteReminderDetail": "Um {time} Uhr am Tag vor der Abfuhr.",
+  "@wasteReminderDetail": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteReminderWeb": "Erinnerungen gibt es in den Apps für iPhone, iPad und Android.",
+  "wasteReminderDenied": "Mitteilungen sind aus. Sie lassen sich in den Einstellungen des Geräts erlauben.",
+  "wasteReminderTitle": "Morgen: {types}",
+  "@wasteReminderTitle": {
+    "placeholders": {
+      "types": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteReminderBody": "Abfuhr in {district}",
+  "@wasteReminderBody": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "wasteChannel": "Abfuhrtermine",
+  "daysUntil": "{days, plural, =0{heute} =1{morgen} other{in {days} Tagen}}",
+  "@daysUntil": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "eventsFilterAll": "Alle",
+  "eventsFilterCouncil": "Rat",
+  "eventsNone": "Keine anstehenden Termine.",
+  "eventsNoneDetail": "Neue Termine kommen mit der nächsten Version der App.",
+  "eventsUnavailable": "Termine nicht lesbar: {reason}",
+  "@eventsUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "eventKindCouncil": "Ratssitzung",
+  "eventAllDay": "ganztägig",
+  "openLink": "Im Browser öffnen",
+  "openLinkFailed": "Der Link ließ sich nicht öffnen.",
+  "todayNoDistrict": "Noch kein Bezirk gewählt.",
+  "todayNoEvent": "Keine anstehenden Termine.",
+  "infoUnavailable": "Infos nicht lesbar: {reason}",
+  "@infoUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "infoGazette": "Amtsblatt",
+  "infoLinks": "Links",
+  "infoAbout": "Über die App",
+  "infoNotOfficial": "Kein Angebot der Stadt Kalkar. Alle Angaben ohne Gewähr; maßgeblich sind die verlinkten Quellen.",
+  "infoAttribution": "Ein Projekt von Kalkar IT Solutions aus Kalkar. Ohne Werbung, ohne Anmeldung, ohne Nutzungsanalyse.",
+  "infoAsOf": "Stand der Infos: {date}",
+  "@infoAsOf": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "infoGazetteAll": "Alle Ausgaben",
+  "loadingNothing": "Keine weiteren Termine im Kalender.",
+  "wasteStreet": "Straße",
+  "wasteStreetHint": "z. B. Grabenstraße",
+  "wasteStreetHelp": "Über die Straße findet sich der Bezirk.",
+  "wasteStreetNone": "Keine Straße gefunden.",
+  "wasteOptional": "Weitere Restabfall-Termine",
+  "wasteOptionalDetail": "Für Container mit wöchentlicher und 60-Liter-Tonnen mit vierwöchentlicher Leerung.",
+  "pollenTitle": "Pollenflug",
+  "pollenUnavailable": "Pollenflug nicht abrufbar: {reason}",
+  "@pollenUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "pollenNone": "Heute kein nennenswerter Pollenflug",
+  "pollenType": "{type, select, hasel{Hasel} erle{Erle} esche{Esche} birke{Birke} graeser{Gräser} roggen{Roggen} beifuss{Beifuß} ambrosia{Ambrosia} other{Pollen}}",
+  "@pollenType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "pollenLevel": "{level, select, none{keine} noneToLow{keine bis gering} low{gering} lowToMedium{gering bis mittel} medium{mittel} mediumToHigh{mittel bis hoch} high{hoch} other{unbekannt}}",
+  "@pollenLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "pollenMeta": "DWD · {region} · {time}",
+  "@pollenMeta": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "infoOpenUntil": "Jetzt geöffnet · bis {time}",
+  "@infoOpenUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "infoClosedOpensAt": "Geschlossen · öffnet {time}",
+  "@infoClosedOpensAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "infoClosed": "Geschlossen",
+  "wasteCalendarPdf": "Abfallkalender 2027 der Stadt (PDF)",
+  "navWeather": "Wetter & Rhein",
+  "backToStart": "Zurück",
+  "homeWarnings": "{count, plural, =1{1 Warnung für den Kreis Kleve} other{{count} Warnungen für den Kreis Kleve}}",
+  "@homeWarnings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeRhine": "Rhein in Rees · {level} · {state}",
+  "@homeRhine": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "homeRathaus": "Rathaus",
+  "eventsFilterMine": "Mein Kalender",
+  "eventSave": "Termin merken",
+  "eventSaved": "Gemerkt, aus dem Kalender nehmen",
+  "mineEmpty": "Noch nichts gemerkt.",
+  "mineEmptyDetail": "Der Stern an einem Termin legt ihn hier ab. Die Abfuhrtermine des gewählten Bezirks erscheinen von selbst.",
+  "mineNoDistrict": "Mit gewähltem Bezirk stehen auch die Abfuhrtermine hier.",
+  "minePickup": "Abfuhr",
+  "languageTitle": "Sprache · Language",
+  "ortsteilAll": "Ganz Kalkar",
+  "ortsteilTitle": "Ortsteil",
+  "localTitle": "Vor Ort",
+  "localHint": "Mit gewähltem Ortsteil stehen hier Kirchen und Treffpunkte vor Ort.",
+  "localServices": "Gottesdienstzeiten: {parish}",
+  "@localServices": {
+    "placeholders": {
+      "parish": {
+        "type": "String"
+      }
+    }
+  },
+  "localPlaces": "Treffpunkte",
+  "vereineTitle": "Vereine",
+  "vereineEmpty": "Für {place} stehen keine Vereine im Verzeichnis der Stadt.",
+  "@vereineEmpty": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "vereineSource": "Aus dem Vereinsverzeichnis der Stadt Kalkar",
+  "vereineTownWide": "Für ganz Kalkar",
+  "vereinCategory": "{category, select, sport{Sport} schuetzen{Schützen} politik{Politik} tambour{Musik, Tambourcorps} chor{Chöre} bruderschaft{Bruderschaften} gilde{Gilden} karneval{Karneval} landfrauen{Landfrauen} feuerwehr{Feuerwehr} other{Weitere Vereine}}",
+  "@vereinCategory": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "eventsOrtsteilEmpty": "Für {place} sind keine Termine bekannt.",
+  "@eventsOrtsteilEmpty": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "eventsOrtsteilEmptyDetail": "Viele Vereine veröffentlichen ihre Termine nur auf eigenen Seiten. Unter Info › Vor Ort stehen sie.",
+  "eventNearby": "Umgebung",
+  "localParish": "Aus den Pfarreien",
+  "localBulletin": "Gemeinde aktuell vom {date} (PDF)",
+  "@localBulletin": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "vereinTownEntry": "Eintrag auf kalkar.de",
+  "partnerLabel": "Anzeige · Partner vor Ort",
+  "partnerVisit": "Zur Website",
+  "partnerVacancyTitle": "Ihr Betrieb hier?",
+  "partnerVacancyText": "Diese Fläche ist frei für Betriebe aus Kalkar und den Ortsteilen.",
+  "partnerVacancyAction": "Kontakt aufnehmen",
+  "holidayName": "{name, select, neujahr{Neujahr} karfreitag{Karfreitag} ostermontag{Ostermontag} tagDerArbeit{Tag der Arbeit} himmelfahrt{Christi Himmelfahrt} pfingstmontag{Pfingstmontag} fronleichnam{Fronleichnam} einheit{Tag der Deutschen Einheit} allerheiligen{Allerheiligen} weihnachten1{1. Weihnachtstag} weihnachten2{2. Weihnachtstag} other{Feiertag}}",
+  "@holidayName": {
+    "description": "Name of a public holiday in NRW, by NrwHoliday.name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "schoolBreakName": "{name, select, herbst{Herbstferien} weihnacht{Weihnachtsferien} oster{Osterferien} pfingst{Pfingstferien} sommer{Sommerferien} other{Ferien}}",
+  "@schoolBreakName": {
+    "description": "Name of a school holiday period, by SchoolBreak.name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "markHoliday": "Feiertag",
+  "markSchoolBreak": "Schulferien NRW",
+  "departuresTitle": "Abfahrten · {stop}",
+  "@departuresTitle": {
+    "placeholders": {
+      "stop": {
+        "type": "String"
+      }
+    }
+  },
+  "departuresCancelled": "fällt aus",
+  "departuresLate": "+{minutes} Min.",
+  "@departuresLate": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "departuresNone": "Keine Abfahrten gefunden",
+  "departuresUnavailable": "Abfahrten gerade nicht abrufbar ({reason})",
+  "@departuresUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "departuresSource": "Fahrplan: VRR, ohne Gewähr · Stand {time}",
+  "@departuresSource": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "departuresPlanOnly": "Live-Daten gerade nicht abrufbar, Abfahrten nach Fahrplan",
+  "departuresPlanSource": "Fahrplan: VRR (CC BY 4.0), ohne Echtzeit, ohne Gewähr",
+  "departuresRefresh": "Aktualisieren",
+  "departuresLine": "Linie {line} nach {destination}",
+  "@departuresLine": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      },
+      "destination": {
+        "type": "String"
+      }
+    }
+  },
+  "parkingTitle": "Parken",
+  "parkingPlace": "Parkplatz",
+  "parkingNoneIn": "In {ortsteil} ist kein öffentlicher Parkplatz verzeichnet; hier die in der Innenstadt.",
+  "@parkingNoneIn": {
+    "placeholders": {
+      "ortsteil": {
+        "type": "String"
+      }
+    }
+  },
+  "parkingSpaces": "{count, plural, =1{1 Platz} other{{count} Plätze}}",
+  "@parkingSpaces": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "parkingFee": "kostenpflichtig",
+  "parkingFree": "kostenlos",
+  "parkingDisabled": "{count, plural, =1{1 Behindertenplatz} other{{count} Behindertenplätze}}",
+  "@parkingDisabled": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "parkingSource": "OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL); ohne Belegung, ohne Gewähr.",
+  "roadsTitle": "Straßen",
+  "roadsUnavailable": "Baustellen gerade nicht abrufbar ({reason})",
+  "@roadsUnavailable": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "roadsNone": "Keine Sperrungen in und um Kalkar bekannt",
+  "roadClosed": "Gesperrt",
+  "roadWorks": "Baustelle",
+  "roadPlanned": "Geplant",
+  "roadFrom": "ab {date}",
+  "@roadFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "roadUntil": "bis {date}",
+  "@roadUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "roadDistance": "{km} km entfernt",
+  "@roadDistance": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "roadInTown": "in Kalkar",
+  "roadsSource": "Autobahn GmbH, Kreis Kleve, Stadt Kalkar; Stadt- und Kreisstraßen ohne Gewähr auf Vollständigkeit",
+  "pharmaciesTitle": "Apotheken im Notdienst",
+  "pharmaciesSource": "Notdienst jeweils 9 bis 9 Uhr · Apothekerkammer Nordrhein, ohne Gewähr",
+  "reportedByUsers": "von Nutzern gemeldet",
+  "reportEventMissing": "Ein Termin fehlt?",
+  "reportEventAction": "Termin melden",
+  "reportRoadMissing": "Eine Sperrung fehlt?",
+  "reportRoadAction": "Sperrung melden",
+  "reportVereinMissing": "Ihr Verein fehlt?",
+  "reportVereinAction": "Verein eintragen",
+  "reportRules": "Nur Öffentliches, ohne Namen, Telefonnummern oder E-Mail-Adressen von Privatpersonen. Andere prüfen die Meldung; nach drei Bestätigungen erscheint sie mit dem Hinweis „von Nutzern gemeldet“.",
+  "reportSend": "Senden",
+  "reportCancel": "Abbrechen",
+  "reportThanks": "Danke. Sobald andere die Meldung bestätigen, erscheint sie.",
+  "reportLimit": "Von diesem Gerät kamen heute schon genug Meldungen. Morgen gern wieder.",
+  "reportRefused": "Bitte die Angaben prüfen: keine Kontaktdaten, Datum ab heute.",
+  "reportFailed": "Senden hat nicht geklappt: {reason}",
+  "@reportFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldTitle": "Was findet statt?",
+  "fieldDate": "Datum",
+  "fieldTime": "Uhrzeit (optional)",
+  "fieldPlace": "Ort (optional)",
+  "fieldOrtsteil": "Ortsteil",
+  "fieldLink": "Link (optional, https://…)",
+  "fieldStreet": "Straße oder Ort",
+  "fieldUntil": "Bis (optional)",
+  "fieldNote": "Hinweis (optional), z. B. Umleitung",
+  "fieldName": "Name des Vereins",
+  "fieldCategory": "Art",
+  "fieldWebsite": "Website (optional, https://…)",
+  "fieldRequired": "Bitte ausfüllen",
+  "fieldNoContact": "Bitte ohne Telefonnummer, E-Mail oder Link",
+  "fieldHttps": "Bitte mit https:// beginnen",
+  "reviewQuestion": "Stimmt das?",
+  "reviewHint": "Jemand hat das gemeldet. Ihre Antwort entscheidet mit, ob es erscheint.",
+  "reviewYes": "Stimmt",
+  "reviewNo": "Stimmt nicht",
+  "reviewUnsure": "Weiß nicht",
+  "reviewThanks": "Danke fürs Prüfen.",
+  "reviewKind": "{kind, select, event{Termin} roadwork{Sperrung} verein{Verein} hofladen{Hofladen} correction{Änderung} other{Meldung}}",
+  "@reviewKind": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "infoPrivacy": "Melden und Prüfen: Die App schickt eine zufällige Gerätenummer mit; gespeichert werden nur ein Hash davon, die Meldung und die Antworten. Die IP-Adresse wird nur als täglich wechselnder Hash gespeichert. Bestätigte Meldungen sind für alle sichtbar. Löschen auf Wunsch über hi@kalkar-it.de. Feedback: Ihr Text, Ihre Bilder und Angaben zum Gerät gehen nur an uns, ohne Namen und Adresse; jede Meldung lässt sich in der App wieder löschen.",
+  "reportFarmMissing": "Ein Hofladen fehlt?",
+  "reportFarmAction": "Hofladen eintragen",
+  "fieldFarmName": "Name des Hofes oder Ladens",
+  "fieldProducts": "Angebot, z. B. Eier, Kartoffeln, Spargel",
+  "fieldHours": "Öffnungszeiten (optional)",
+  "fieldAddress": "Adresse (optional)",
+  "farmKind": "{kind, select, hofladen{Hofladen} automat{Automat} selbstbedienung{Selbstbedienung} saisonstand{Saisonstand} hofcafe{Hofcafé} supermarkt{Supermarkt} baeckerei{Bäckerei} metzgerei{Metzgerei} drogerie{Drogerie} getraenkemarkt{Getränkemarkt} dorfladen{Dorfladen} restaurant{Restaurant} cafe{Café} imbiss{Imbiss} kneipe{Kneipe} eiscafe{Eiscafé} biergarten{Biergarten} other{Hofladen}}",
+  "@farmKind": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "farmShopsTitle": "Hofläden",
+  "farmShopsNearby": "In der Nähe",
+  "farmAlways": "rund um die Uhr",
+  "farmSource": "Angaben der Höfe, OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) und Meldungen von Nutzern; ohne Gewähr. Zeiten können sich mit der Saison ändern.",
+  "farmEmpty": "Für {ortsteil} kennen wir noch keinen Hofladen.",
+  "@farmEmpty": {
+    "placeholders": {
+      "ortsteil": {
+        "type": "String"
+      }
+    }
+  },
+  "shoppingTitle": "Einkaufen",
+  "shoppingMarkets": "Märkte",
+  "shoppingShops": "Geschäfte",
+  "foodTitle": "Essen & Trinken",
+  "foodSource": "OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) und die Seiten der Lokale; ohne Gewähr. Zeiten nur, wo das Lokal sie selbst nennt.",
+  "foodEmpty": "Für {ortsteil} kennen wir noch kein Lokal.",
+  "@foodEmpty": {
+    "placeholders": {
+      "ortsteil": {
+        "type": "String"
+      }
+    }
+  },
+  "homeFood": "{count, plural, =0{Keine Lokale} =1{1 Lokal} other{{count} Lokale}}",
+  "@homeFood": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shopsSource": "OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) und die Seiten der Geschäfte; ohne Gewähr. Feiertags meist geschlossen.",
+  "shopWebsite": "Webseite",
+  "entryActions": "Weitere Aktionen",
+  "flagAction": "Melden oder ausblenden",
+  "flagQuestion": "Was stört Sie?",
+  "flagInfo": "Sie sehen den Eintrag danach nicht mehr. Melden ihn mehrere, verschwindet er für alle, bis wir ihn geprüft haben.",
+  "flagReason": "{reason, select, offensive{Beleidigend oder anstößig} spam{Werbung oder Spam} personal{Nennt private Angaben} other{Anderer Grund}}",
+  "@flagReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "flagSend": "Melden",
+  "flagHideOnly": "Nur ausblenden",
+  "flagThanks": "Danke. Der Eintrag ist gemeldet und ausgeblendet.",
+  "flagHidden": "Ausgeblendet. Unter „Mitmachen“ lässt sich das zurücknehmen.",
+  "flagShowAgain": "Ausgeblendetes wieder zeigen",
+  "correctionAction": "Änderung melden",
+  "correctionGone": "{type, select, event{Fällt aus} roadwork{Ist aufgehoben} verein{Gibt es nicht mehr} hofladen{Geschlossen oder gibt es nicht mehr} other{Gibt es nicht mehr}}",
+  "@correctionGone": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionOpen": "Gemeldet: {what} · Stimmt das?",
+  "@correctionOpen": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "correctionChanged": "Angaben stimmen nicht",
+  "correctionNote": "Was stimmt nicht? z. B. neue Öffnungszeiten",
+  "correctionInfo": "Andere prüfen die Meldung. Nach drei Bestätigungen verschwindet der Eintrag oder bekommt einen Hinweis.",
+  "correctionUserNote": "Hinweis von Nutzern: {note}",
+  "@correctionUserNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "eventsRunning": "Läuft gerade",
+  "homeFarmShops": "{count, plural, =0{Noch kein Hofladen bekannt} =1{1 Hofladen} other{{count} Hofläden und Automaten}}",
+  "@homeFarmShops": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeFarmShopsOpen": "{count, plural, =0{gerade alle geschlossen} =1{1 jetzt geöffnet} other{{count} jetzt geöffnet}}",
+  "@homeFarmShopsOpen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mapTitle": "Karte",
+  "mapKind": "{kind, select, farm{Hofläden} shop{Geschäfte} food{Essen & Trinken} sport{Sport} kids{Kinder & Schule} health{Gesundheit} everyday{Alltag} leisure{Freizeit} stay{Übernachten} market{Märkte} event{Termine} sight{Sehenswertes} museum{Museen} church{Kirchen} stop{Haltestellen} closure{Sperrungen} other{Orte}}",
+  "@mapKind": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "mapAttribution": "© OpenStreetMap-Mitwirkende",
+  "mapCluster": "{count} Orte, antippen zum Vergrößern",
+  "@mapCluster": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mapOpen": "Auf der Karte",
+  "departuresMoved": "{stop} wird bis {until} nicht angefahren (Baustelle); die Busse halten an der Ersatzhaltestelle {replacement}.",
+  "@departuresMoved": {
+    "placeholders": {
+      "stop": {
+        "type": "String"
+      },
+      "until": {
+        "type": "String"
+      },
+      "replacement": {
+        "type": "String"
+      }
+    }
+  },
+  "mapStopClosed": "zurzeit nicht angefahren",
+  "forecastHours": "Nächste Stunden",
+  "forecastDays": "Nächste Tage",
+  "forecastRain": "Regen {chance}",
+  "@forecastRain": {
+    "placeholders": {
+      "chance": {
+        "type": "String"
+      }
+    }
+  },
+  "forecastSource": "Vorhersage DWD (MOSMIX) für Kalkar · Bright Sky",
+  "homeClosures": "{count, plural, =1{Aktuell 1 Straßensperrung in {place}} other{Aktuell {count} Straßensperrungen in {place}}}",
+  "@homeClosures": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "niederrheinTitle": "Wetter am Niederrhein",
+  "niederrheinText": "Die Vorhersage in Worten von Hubert Reyers, zweimal am Tag neu.",
+  "niederrheinUpdated": "aktualisiert {when}",
+  "@niederrheinUpdated": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "niederrheinNext": "nächste {when}",
+  "@niederrheinNext": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "navHome": "Start",
+  "navMore": "Mehr",
+  "navAreas": "Bereiche",
+  "settingsTitle": "Einstellungen",
+  "reportTitle": "Mitmachen",
+  "reportIntro": "Fehlt etwas? Eine Meldung braucht keine Anmeldung. Andere bestätigen sie, dann erscheint sie für alle.",
+  "likeDevice": "System",
+  "appearanceTitle": "Darstellung",
+  "appearanceLight": "Hell",
+  "appearanceDark": "Dunkel",
+  "detailsTitle": "Einzelheiten",
+  "weatherPlace": "Kalkar und der Rhein",
+  "homeNotOfficial": "Kein Angebot der Stadt Kalkar. Quellen stehen bei jedem Bereich und unter Einstellungen.",
+  "sourcesTitle": "Quellen",
+  "sourcesBrief": "Was woher kommt und wie andere es nutzen können",
+  "sourcesIntro": "Kalkar Kompakt sammelt, was andere veröffentlichen. Vieles davon darf jeder nutzen, auch für eigene Projekte.",
+  "sourcesAll": "Alle",
+  "sourcesFree": "Frei nutzbar",
+  "sourcesAsk": "Vorher fragen",
+  "sourcesLive": "live",
+  "sourcesReuse": "Selbst nutzen",
+  "sourcesOpenSource": "Zur Quelle",
+  "sourcesOpenData": "Daten und Schnittstelle",
+  "sourcesOpenLicence": "Lizenz lesen",
+  "sourcesChecked": "Lizenzen geprüft am {date}. Maßgeblich sind die Angaben der Anbieter.",
+  "@sourcesChecked": {"placeholders": {"date": {"type": "String"}}},
+  "supportTitle": "Unterstützen",
+  "supportHeadline": "Frei und quelloffen",
+  "supportText": "Alles in Kalkar Kompakt gibt es für alle, ohne Abo und ohne Werbung.",
+  "supportTips": "Trinkgeld",
+  "supportSmall": "Kleines Trinkgeld",
+  "supportMedium": "Mittleres Trinkgeld",
+  "supportLarge": "Großes Trinkgeld",
+  "supportOnce": "Einmalig und freiwillig, es schaltet nichts frei.",
+  "supportPending": "Der Kauf wartet auf Bestätigung.",
+  "supportFailed": "Das hat nicht geklappt. Bitte später noch einmal versuchen.",
+  "supportThanks": "Vielen Dank für Ihre Unterstützung.",
+  "supportCoffee": "Einen Kaffee ausgeben",
+  "supportCode": "Quelltext auf GitHub",
+  "supportHelp": "Mithelfen",
+  "supportFeedback": "Feedback geben",
+  "supportReport": "Fehlendes eintragen",
+  "supportStore": "Trinkgelder laufen über den Store. Kalkar Kompakt erhebt dabei keine Daten.",
+  "privacyTitle": "Datenschutz in Kürze",
+  "privacyBrief": "Keine Nutzungsanalyse",
+  "projectOf": "Kalkar Kompakt im Web",
+  "imprintTitle": "Impressum",
+  "privacyPolicyTitle": "Datenschutzerklärung",
+  "rulesTitle": "Nutzungsregeln",
+  "licencesTitle": "Lizenzen",
+  "wasteSetup": "Straße und Bezirk",
+  "wasteCalendarTitle": "Kalender und Quelle",
+  "wasteCalendarFile": "In den eigenen Kalender übernehmen",
+  "wasteCalendarFileDetail": "Alle kommenden Termine als Kalenderdatei",
+  "wasteReminderNeedsDistrict": "Möglich, sobald ein Bezirk gewählt ist.",
+  "eventToCalendar": "In den eigenen Kalender übernehmen",
+  "eventsSource": "Stadt Kalkar, Ratsinformationssystem, Vereine und Veranstalter; ohne Gewähr.",
+  "shareAction": "Teilen",
+  "callAction": "Anrufen",
+  "roadsHere": "In Kalkar",
+  "roadsAround": "Im Umkreis",
+  "roadsNews": "Meldungen der Stadt",
+  "departuresHead": "Nächste Busse",
+  "mapTopics": "Auf der Karte zeigen",
+  "mapTopicOverviewDetail": "Hofläden, Märkte, Museen und Sperrungen",
+  "showMore": "{count, plural, =1{1 weiteren Eintrag anzeigen} other{{count} weitere anzeigen}}",
+  "@showMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wasteCalendarUntil": "bis {date}",
+  "@wasteCalendarUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "mapTopic": "{topic, select, overview{Übersicht} shopping{Einkaufen} food{Essen} bus{Bus} trips{Ausflüge} events{Termine} roads{Sperrungen} family{Familie und Sport} health{Gesundheit} everyday{Alltag} stay{Übernachten} other{}}",
+  "@mapTopic": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "foodElsewhere": "Im übrigen Kalkar"
+}

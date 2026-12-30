@@ -1,0 +1,38 @@
+Kalkar Kompakt bündelt, was man in Kalkar am Niederrhein im Alltag braucht: übersichtlich, ohne Konto und ohne Werbung. Zuerst steht das Wichtigste, Einzelheiten öffnen sich beim Antippen.
+
+AUF EINEN BLICK
+Wetter, Rheinpegel, amtliche Warnungen, die nächste Abfuhr und der nächste Termin stehen auf der Startseite.
+
+ABFALL
+Straße eingeben, fertig. Die App nennt die nächsten Abfuhren und erinnert auf Wunsch am Vorabend, direkt vom Gerät.
+
+TERMINE
+Veranstaltungen, Vereine und Ratssitzungen nach Tagen sortiert. Merken, teilen oder in den eigenen Kalender übernehmen.
+
+KARTE
+Immer ein Thema: Einkaufen, Essen, Bus, Ausflüge, Gesundheit, Familie und Sport und mehr.
+
+EINKAUFEN, ESSEN, VEREINE
+Geschäfte, Hofläden, Märkte und Lokale mit Öffnungszeiten und dem Hinweis, was gerade geöffnet hat. Dazu die Vereine der Stadt.
+
+INFO
+Notrufnummern, Apotheken im Notdienst, Rathaus, Bücherei, Wertstoffhof, Fähren, Parken und das Amtsblatt.
+
+FÜR ALLE 13 ORTSTEILE
+Wer seinen Ortsteil wählt, sieht zuerst, was in der Nähe ist.
+
+MITMACHEN
+Fehlt ein Termin oder stimmt eine Angabe nicht? Melden geht ohne Anmeldung. Andere bestätigen, dann erscheint es für alle.
+
+PRIVAT
+Kein Konto, keine Nutzungsanalyse, keine Werbenetzwerke. Ortsteil, Straße und gemerkte Termine bleiben auf dem Gerät.
+
+KEIN ANGEBOT DER STADT KALKAR
+Kalkar Kompakt ist ein privates Projekt von Kalkar IT Solutions. Die App steht in keiner Verbindung zur Stadt Kalkar oder einer anderen Behörde und vertritt sie nicht. Alle Angaben ohne Gewähr, maßgeblich sind die Quellen:
+• Stadt Kalkar, Amtsblatt und Rathaus: https://www.kalkar.de
+• Warnungen, BBK (NINA): https://warnung.bund.de
+• Wetter und Pollen, Deutscher Wetterdienst: https://www.dwd.de
+• Rheinpegel, WSV: https://www.pegelonline.wsv.de
+• Baustellen: https://www.autobahn.de und https://www.strassen.nrw.de
+• Karte, OpenStreetMap: https://www.openstreetmap.org/copyright
+Alle weiteren Quellen stehen in der App.

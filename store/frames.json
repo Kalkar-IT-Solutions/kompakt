@@ -1,0 +1,351 @@
+{
+  "background": [
+    "#f7c98b",
+    "#fbeedb"
+  ],
+  "headline": "#3A241B",
+  "line": "#6B4330",
+  "trim": 3,
+  "width": {
+    "iphone": 0.68,
+    "android-phone": 0.56
+  },
+  "size": {
+    "iphone": [
+      [
+        1320,
+        2868
+      ]
+    ],
+    "ipad": [
+      [
+        2064,
+        2752
+      ]
+    ],
+    "android-phone": [
+      [
+        1080,
+        1920
+      ]
+    ],
+    "android-tablet": [
+      [
+        1200,
+        1920
+      ],
+      [
+        1600,
+        2560
+      ]
+    ]
+  },
+  "feature": {
+    "de": [
+      "Kalkar Kompakt",
+      "Abfuhr, Termine, Wetter, Karte und mehr"
+    ],
+    "en": [
+      "Kalkar Kompakt",
+      "Waste, events, weather, map and more"
+    ]
+  },
+  "devices": {
+    "iphone": [
+      {
+        "raw": "start.png",
+        "name": "start",
+        "de": [
+          "Kalkar auf einen Blick",
+          "Abfuhr, Termine, Wetter und mehr"
+        ],
+        "en": [
+          "Kalkar at a glance",
+          "Collections, events, weather and more"
+        ]
+      },
+      {
+        "raw": "abfall.png",
+        "name": "abfall",
+        "de": [
+          "Die nächste Abfuhr",
+          "Mit Erinnerung, damit die Tonne draußen steht"
+        ],
+        "en": [
+          "The next collection",
+          "With a reminder to put the bin out"
+        ]
+      },
+      {
+        "raw": "karte.png",
+        "name": "karte",
+        "de": [
+          "Die Karte",
+          "Thema für Thema"
+        ],
+        "en": [
+          "The map",
+          "Topic by topic"
+        ]
+      },
+      {
+        "raw": "termine.png",
+        "name": "termine",
+        "de": [
+          "Was in Kalkar los ist",
+          "Alle Termine an einem Ort"
+        ],
+        "en": [
+          "What is on in Kalkar",
+          "All events in one place"
+        ]
+      },
+      {
+        "raw": "wetter.png",
+        "name": "wetter",
+        "de": [
+          "Wetter und Rhein",
+          "Vorhersage, Warnungen und Pegel"
+        ],
+        "en": [
+          "Weather and the Rhine",
+          "Forecast, warnings and water level"
+        ]
+      },
+      {
+        "raw": "essen.png",
+        "name": "essen",
+        "de": [
+          "Was gerade geöffnet hat",
+          "Essen und Trinken im Ort"
+        ],
+        "en": [
+          "What is open right now",
+          "Food and drink in town"
+        ]
+      }
+    ],
+    "ipad": [
+      {
+        "raw": "start.png",
+        "name": "start",
+        "de": [
+          "Kalkar auf einen Blick",
+          "Abfuhr, Termine, Wetter und mehr"
+        ],
+        "en": [
+          "Kalkar at a glance",
+          "Collections, events, weather and more"
+        ]
+      },
+      {
+        "raw": "abfall.png",
+        "name": "abfall",
+        "de": [
+          "Die nächste Abfuhr",
+          "Mit Erinnerung, damit die Tonne draußen steht"
+        ],
+        "en": [
+          "The next collection",
+          "With a reminder to put the bin out"
+        ]
+      },
+      {
+        "raw": "karte.png",
+        "name": "karte",
+        "de": [
+          "Die Karte",
+          "Thema für Thema"
+        ],
+        "en": [
+          "The map",
+          "Topic by topic"
+        ]
+      },
+      {
+        "raw": "termine.png",
+        "name": "termine",
+        "de": [
+          "Was in Kalkar los ist",
+          "Alle Termine an einem Ort"
+        ],
+        "en": [
+          "What is on in Kalkar",
+          "All events in one place"
+        ]
+      },
+      {
+        "raw": "wetter.png",
+        "name": "wetter",
+        "de": [
+          "Wetter und Rhein",
+          "Vorhersage, Warnungen und Pegel"
+        ],
+        "en": [
+          "Weather and the Rhine",
+          "Forecast, warnings and water level"
+        ]
+      },
+      {
+        "raw": "essen.png",
+        "name": "essen",
+        "de": [
+          "Was gerade geöffnet hat",
+          "Essen und Trinken im Ort"
+        ],
+        "en": [
+          "What is open right now",
+          "Food and drink in town"
+        ]
+      }
+    ],
+    "android-phone": [
+      {
+        "raw": "start.png",
+        "name": "start",
+        "de": [
+          "Kalkar auf einen Blick",
+          "Abfuhr, Termine, Wetter und mehr"
+        ],
+        "en": [
+          "Kalkar at a glance",
+          "Collections, events, weather and more"
+        ]
+      },
+      {
+        "raw": "abfall.png",
+        "name": "abfall",
+        "de": [
+          "Die nächste Abfuhr",
+          "Mit Erinnerung, damit die Tonne draußen steht"
+        ],
+        "en": [
+          "The next collection",
+          "With a reminder to put the bin out"
+        ]
+      },
+      {
+        "raw": "karte.png",
+        "name": "karte",
+        "de": [
+          "Die Karte",
+          "Thema für Thema"
+        ],
+        "en": [
+          "The map",
+          "Topic by topic"
+        ]
+      },
+      {
+        "raw": "termine.png",
+        "name": "termine",
+        "de": [
+          "Was in Kalkar los ist",
+          "Alle Termine an einem Ort"
+        ],
+        "en": [
+          "What is on in Kalkar",
+          "All events in one place"
+        ]
+      },
+      {
+        "raw": "wetter.png",
+        "name": "wetter",
+        "de": [
+          "Wetter und Rhein",
+          "Vorhersage, Warnungen und Pegel"
+        ],
+        "en": [
+          "Weather and the Rhine",
+          "Forecast, warnings and water level"
+        ]
+      },
+      {
+        "raw": "essen.png",
+        "name": "essen",
+        "de": [
+          "Was gerade geöffnet hat",
+          "Essen und Trinken im Ort"
+        ],
+        "en": [
+          "What is open right now",
+          "Food and drink in town"
+        ]
+      }
+    ],
+    "android-tablet": [
+      {
+        "raw": "start.png",
+        "name": "start",
+        "de": [
+          "Kalkar auf einen Blick",
+          "Abfuhr, Termine, Wetter und mehr"
+        ],
+        "en": [
+          "Kalkar at a glance",
+          "Collections, events, weather and more"
+        ]
+      },
+      {
+        "raw": "abfall.png",
+        "name": "abfall",
+        "de": [
+          "Die nächste Abfuhr",
+          "Mit Erinnerung, damit die Tonne draußen steht"
+        ],
+        "en": [
+          "The next collection",
+          "With a reminder to put the bin out"
+        ]
+      },
+      {
+        "raw": "karte.png",
+        "name": "karte",
+        "de": [
+          "Die Karte",
+          "Thema für Thema"
+        ],
+        "en": [
+          "The map",
+          "Topic by topic"
+        ]
+      },
+      {
+        "raw": "termine.png",
+        "name": "termine",
+        "de": [
+          "Was in Kalkar los ist",
+          "Alle Termine an einem Ort"
+        ],
+        "en": [
+          "What is on in Kalkar",
+          "All events in one place"
+        ]
+      },
+      {
+        "raw": "wetter.png",
+        "name": "wetter",
+        "de": [
+          "Wetter und Rhein",
+          "Vorhersage, Warnungen und Pegel"
+        ],
+        "en": [
+          "Weather and the Rhine",
+          "Forecast, warnings and water level"
+        ]
+      },
+      {
+        "raw": "essen.png",
+        "name": "essen",
+        "de": [
+          "Was gerade geöffnet hat",
+          "Essen und Trinken im Ort"
+        ],
+        "en": [
+          "What is open right now",
+          "Food and drink in town"
+        ]
+      }
+    ]
+  }
+}

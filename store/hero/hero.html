@@ -1,0 +1,41 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Kopf- und Suchbild</title>
+<link rel="stylesheet" href="../../tool/werkbank/lib/hero.css">
+<script>document.documentElement.dataset.surface = new URLSearchParams(location.search).get('surface') || 'header';</script>
+<style>
+  /* Marktplatz am Abend: das Rathaus aus dem App-Symbol, davor die App */
+  .stage { background: linear-gradient(#f7c98b, #f9dfb8 46%, #fbeedb 70%); }
+  .stage > svg { position: absolute; left: 0; bottom: 0; width: 1920px; height: 1280px; }
+  .phone { width: 350px; left: 1330px; top: 66px; transform: rotate(4deg); }
+  .phone.b { left: 240px; transform: rotate(-4deg); }
+  [data-surface="search"] .phone { top: 400px; }
+</style>
+<div class="stage">
+  <svg viewBox="0 0 1920 1280">
+    <circle cx="1160" cy="600" r="130" fill="#fff4dc" opacity=".8"/>
+    <g fill="#d9a57a" opacity=".55"><path d="M0 1090V930l70-60 70 60v-40l60-50 60 50v30l80-70 80 70v170z"/><path d="M1400 1090V950l70-60 70 60v-60l90-80 90 80v40l60-50 60 50v-20l80-60v260z"/></g>
+    <g id="houses"></g>
+    <g transform="translate(960 1132) scale(9.6)"><path fill="#4E5058" d="M-25 -32L-10 -51.7L10 -51.7L25 -32Z"/><path fill="#62646C" d="M-10 -51.7L0 -51.7L0 -32L-25 -32Z"/><path fill="#BF5E43" d="M-29 -0L-29 -32L-26.6 -32L-26.6 -34.6L-23.6 -34.6L-23.6 -32L-20.4 -32L-20.4 -34.6L-17.4 -34.6L-17.4 -32L-14.2 -32L-14.2 -34.6L-11.2 -34.6L-11.2 -32L-8 -32L-8 -34.6L-5 -34.6L-5 -32L-1.8 -32L-1.8 -34.6L1.2 -34.6L1.2 -32L4.4 -32L4.4 -34.6L7.4 -34.6L7.4 -32L10.6 -32L10.6 -34.6L13.6 -34.6L13.6 -32L16.8 -32L16.8 -34.6L19.8 -34.6L19.8 -32L23 -32L23 -34.6L29 -34.6L29 -0Z"/><path fill="#A7523C" d="M-31 -0L-31 -36.7L-29.2 -36.7L-29.2 -39.1L-27 -39.1L-27 -36.7L-25.4 -36.7L-25.4 -39.1L-23.2 -39.1L-23.2 -36.7L-21.4 -36.7L-21.4 -0ZM22.4 -0L22.4 -36.7L24.2 -36.7L24.2 -39.1L26.4 -39.1L26.4 -36.7L28 -36.7L28 -39.1L30.2 -39.1L30.2 -36.7L32 -36.7L32 -0Z"/><path fill="#CC6B4E" d="M-5.4 -0L-5.4 -42.7L5.4 -42.7L5.4 -0Z"/><path fill="#A7523C" d="M-6.6 -42.1L-6.6 -45.5L6.6 -45.5L6.6 -42.1Z"/><path fill="#4E5058" d="M-5.6 -45.5L0 -63.1L5.6 -45.5Z"/><path fill="#E08A68" d="M-4.6 -41.9L-1.4 -41.9L-1.4 -0.8L-4.6 -0.8Z"/><path fill="#6E707A" d="M-4.6 -45.7L0 -60.5L0 -45.7Z"/><path fill="#2E2A28" d="M-20.8 -27.7L-18.2 -27.7L-18.2 -21.7L-20.8 -21.7ZM-15.4 -27.7L-12.8 -27.7L-12.8 -21.7L-15.4 -21.7ZM-10 -27.7L-7.4 -27.7L-7.4 -21.7L-10 -21.7ZM7.4 -27.7L10 -27.7L10 -21.7L7.4 -21.7ZM12.8 -27.7L15.4 -27.7L15.4 -21.7L12.8 -21.7ZM18.2 -27.7L20.8 -27.7L20.8 -21.7L18.2 -21.7ZM-20.8 -18.2L-18.2 -18.2L-18.2 -12.2L-20.8 -12.2ZM-15.4 -18.2L-12.8 -18.2L-12.8 -12.2L-15.4 -12.2ZM-10 -18.2L-7.4 -18.2L-7.4 -12.2L-10 -12.2ZM7.4 -18.2L10 -18.2L10 -12.2L7.4 -12.2ZM12.8 -18.2L15.4 -18.2L15.4 -12.2L12.8 -12.2ZM18.2 -18.2L20.8 -18.2L20.8 -12.2L18.2 -12.2ZM-20.8 -7.7L-18.2 -7.7L-18.2 -4.1L-20.8 -4.1ZM-15.4 -7.7L-12.8 -7.7L-12.8 -4.1L-15.4 -4.1ZM-10 -7.7L-7.4 -7.7L-7.4 -4.1L-10 -4.1ZM7.4 -7.7L10 -7.7L10 -4.1L7.4 -4.1ZM12.8 -7.7L15.4 -7.7L15.4 -4.1L12.8 -4.1ZM18.2 -7.7L20.8 -7.7L20.8 -4.1L18.2 -4.1ZM-2 -0L-2 -4.6L-1.73 -5.6L-1 -6.33L0 -6.6L1 -6.33L1.73 -5.6L2 -4.6L2 -0Z"/><path fill="#F1EFE6" d="M1.8 -37.7L1.56 -36.8L0.9 -36.14L0 -35.9L-0.9 -36.14L-1.56 -36.8L-1.8 -37.7L-1.56 -38.6L-0.9 -39.26L0 -39.5L0.9 -39.26L1.56 -38.6Z"/><path fill="#D9473A" d="M-1.7 -26.2L1.7 -26.2L1.7 -23.4L1.4 -22.1L0 -20.8L-1.4 -22.1L-1.7 -23.4Z"/></g>
+    <g fill="#7f9a63"><circle cx="70" cy="1066" r="74"/><circle cx="150" cy="1086" r="52"/><circle cx="-10" cy="1086" r="60"/><circle cx="1850" cy="1066" r="76"/><circle cx="1765" cy="1086" r="52"/><circle cx="1925" cy="1086" r="60"/></g>
+    <path fill="#c9b79b" d="M0 1120h1920v160H0z"/>
+    <g stroke="#b7a385" stroke-width="3" opacity=".7"><path d="M0 1150h1920M0 1190h1920M0 1240h1920"/><path d="M200 1120l-90 160M520 1120l-50 160M840 1120l-16 160M1160 1120l24 160M1480 1120l60 160M1780 1120l96 160"/></g>
+  </svg>
+  <div class="device phone b"><img data-shot="karte" alt=""></div>
+  <div class="device phone"><img data-shot="start" alt=""></div>
+</div>
+<script>
+  // Die Treppengiebel aus den Store-Bildern (strip.html), links und rechts vom Rathaus
+  const colors = [['#c98a5e', '#8f5a3a'], ['#d8b182', '#9a6f48'], ['#b9654a', '#7d3f2e'], ['#e3cfa8', '#a58a62'], ['#a9b39a', '#6f7d63']];
+  const house = (x, w, h, [c, line], lit) => { const n = 4, sx = w / 9, sy = w * .13; let d = `M${x} 1132V${1132 - h}`;
+    for (let i = 0; i < n; i++) d += `h${sx}v${-sy}`; d += `h${sx}`; for (let i = 0; i < n; i++) d += `v${sy}h${sx}`;
+    let o = `<path d="${d}V1132z" fill="${c}" stroke="${line}" stroke-width="5" stroke-linejoin="round"/>`;
+    for (let r = 0; r < Math.floor(h / 104); r++) for (let i = 0; i < 3; i++) o += `<rect x="${x + w * (.14 + i * .27)}" y="${1132 - h + 28 + r * 104}" width="${w * .18}" height="58" rx="4" fill="${(r * 5 + i * 3 + lit) % 7 < 3 ? '#ffe0a0' : '#4c4a50'}" stroke="#f6ead4" stroke-width="5"/>`;
+    return o; };
+  document.getElementById('houses').innerHTML = [[-60, 215, 380], [157, 200, 330], [359, 220, 420], [581, 130, 340], [1210, 130, 360], [1342, 215, 400], [1559, 205, 340], [1766, 220, 410]]
+    .map(([x, w, h], i) => house(x, w, h, colors[(i * 2 + 1) % 5], i)).join('');
+</script>
+<script>
+  const shotLang = new URLSearchParams(location.search).get("lang") || "de";
+  for (const i of document.querySelectorAll("[data-shot]")) i.src = `../raw/iphone/${shotLang}/${i.dataset.shot}.png`;
+</script>

@@ -1,0 +1,10 @@
+Kalkar Kompakt gathers information about Kalkar: waste collection, events, weather and the Rhine, a map, opening hours and emergency services. Not an offer by the town of Kalkar.
+
+What to test:
+• Choose your street under “Waste” and switch on the reminder
+• Switch between the topics on the map
+• Choose your district and see what changes
+
+Good to know: no account is needed. The waste calendar runs until 31 December 2027.
+
+Feedback is welcome as a screenshot from TestFlight or to hi@kalkar-it.de.

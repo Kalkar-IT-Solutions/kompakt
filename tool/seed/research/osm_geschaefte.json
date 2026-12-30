@@ -1,0 +1,278 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-27T08:34:44Z",
+    "timestamp_areas_base": "2026-10-27T02:42:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 276688372,
+  "lat": 51.7319275,
+  "lon": 6.2953240,
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:country": "DE",
+    "addr:housenumber": "3",
+    "addr:postcode": "47546",
+    "addr:street": "Talstraße",
+    "contact:phone": "+49 2824 2886",
+    "contact:website": "http://www.schinken-arntz.de",
+    "lastcheck": "2016-05-25",
+    "name": "Schinken Arntz",
+    "opening_hours": "Mo-Th 08:00-13:00,14:30-18:30; Fr 07:30-18:30; Sa 07:30-13:00",
+    "shop": "butcher",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 603559236,
+  "lat": 51.7382911,
+  "lon": 6.2922191,
+  "tags": {
+    "check_date:opening_hours": "2026-04-20",
+    "drink:coffee": "yes",
+    "indoor_seating": "yes",
+    "name": "Bäckerei Reffeling",
+    "opening_hours": "Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:00-17:00",
+    "operator": "Josef Reffeling GmbH",
+    "outdoor_seating": "yes",
+    "shop": "bakery",
+    "website": "https://www.reffeling.de/",
+    "wheelchair": "no",
+    "wheelchair:description": "Zu hohe Eingangsstufe"
+  }
+},
+{
+  "type": "node",
+  "id": 802164414,
+  "lat": 51.7375458,
+  "lon": 6.2869839,
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:country": "DE",
+    "addr:housenumber": "6",
+    "addr:postcode": "47546",
+    "addr:street": "Bahnhofstraße",
+    "amenity": "fuel",
+    "brand": "SB Tank",
+    "brand:wikidata": "Q96758296",
+    "fuel:diesel": "yes",
+    "fuel:e10": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "SB Tank",
+    "operator": "Manfred Janssen",
+    "payment:uta": "no",
+    "phone": "+49 2824 940 33",
+    "shop": "kiosk",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2905676102,
+  "lat": 51.7441198,
+  "lon": 6.3884306,
+  "tags": {
+    "name": "Ingendaa",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 5008075472,
+  "lat": 51.7609484,
+  "lon": 6.2854578,
+  "tags": {
+    "name": "Backshop",
+    "shop": "convenience",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5867238085,
+  "lat": 51.7366964,
+  "lon": 6.2875539,
+  "tags": {
+    "brand": "dm",
+    "brand:wikidata": "Q266572",
+    "brand:wikipedia": "en:Dm-drogerie markt",
+    "name": "dm",
+    "shop": "chemist",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5867269999,
+  "lat": 51.7360519,
+  "lon": 6.2872312,
+  "tags": {
+    "brand": "REWE",
+    "brand:wikidata": "Q16968817",
+    "brand:wikipedia": "en:REWE",
+    "name": "Rewe",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5867307085,
+  "lat": 51.7358027,
+  "lon": 6.2882942,
+  "tags": {
+    "brand": "REWE Getränkemarkt",
+    "brand:wikidata": "Q57519344",
+    "name": "REWE Getränkemarkt",
+    "shop": "beverages",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5867339686,
+  "lat": 51.7319323,
+  "lon": 6.2953269,
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:housenumber": "3",
+    "addr:postcode": "47546",
+    "addr:street": "Talstraße",
+    "name": "Schinken Arntz GmbH",
+    "shop": "butcher"
+  }
+},
+{
+  "type": "node",
+  "id": 6735537765,
+  "lat": 51.7364233,
+  "lon": 6.2887660,
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:housenumber": "11",
+    "addr:postcode": "47546",
+    "addr:street": "Bahnhofstraße",
+    "drink:coffee": "yes",
+    "name": "Bäckerei Heicks und Teutenberg",
+    "operator": "heicks & teutenberg GmbH",
+    "payment:cash": "yes",
+    "phone": "+49 2824 9615166",
+    "shop": "bakery",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12990102286,
+  "lat": 51.7387572,
+  "lon": 6.2916067,
+  "tags": {
+    "check_date": "2025-07-09",
+    "name": "Brödje",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "shop": "bakery",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14089457757,
+  "lat": 51.7736883,
+  "lon": 6.2903489,
+  "tags": {
+    "addr:housenumber": "64",
+    "addr:street": "Dorfstraße",
+    "name": "Dorfladen",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 184220510,
+  "center": {
+    "lat": 51.7336177,
+    "lon": 6.2975505
+  },
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:country": "DE",
+    "addr:housenumber": "15",
+    "addr:postcode": "47546",
+    "addr:street": "Xantener Straße",
+    "brand": "ALDI Süd",
+    "brand:wikidata": "Q41171672",
+    "brand:wikipedia": "en:Aldi",
+    "building": "retail",
+    "check_date": "2025-11-20",
+    "contact:website": "https://filialen.aldi-sued.de/nordrhein-westfalen/kalkar/xantener-strasse-15",
+    "name": "ALDI Süd",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "operator": "ALDI",
+    "shop": "supermarket",
+    "source:outline": "ALKIS NRW",
+    "wheelchair": "limited",
+    "wheelchair:description": "Nur Behindertentoilette fehlt"
+  }
+},
+{
+  "type": "way",
+  "id": 254691011,
+  "center": {
+    "lat": 51.7346628,
+    "lon": 6.2896003
+  },
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:country": "DE",
+    "addr:housenumber": "46",
+    "addr:postcode": "47546",
+    "addr:street": "Bahnhofstraße",
+    "brand": "Netto Marken-Discount",
+    "brand:wikidata": "Q879858",
+    "brand:wikipedia": "de:Netto Marken-Discount",
+    "building": "retail",
+    "check_date": "2025-11-20",
+    "contact:website": "https://www.netto-online.de/filialen/Kalkar/Bahnhofstr-46/6437",
+    "name": "Netto Marken-Discount",
+    "opening_hours": "Mo-Sa 07:00-22:00; PH off",
+    "shop": "supermarket",
+    "source:outline": "ALKIS NRW",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 386828021,
+  "center": {
+    "lat": 51.7351928,
+    "lon": 6.2892821
+  },
+  "tags": {
+    "addr:city": "Kalkar",
+    "addr:housenumber": "44",
+    "addr:postcode": "47546",
+    "addr:street": "Bahnhofstraße",
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "brand:wikipedia": "en:Lidl",
+    "building": "yes",
+    "name": "Lidl",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

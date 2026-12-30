@@ -1,0 +1,24 @@
+ladestation_id;betreiber_anzeigename;strasse;hausnummer;plz;ort;gemeinde;laengengrad;breitengrad;betriebsstatus;ladestation_nennleistung;anzahl_ladepunkte;ladestation_art
+1024909;;Im Schwanenhorst;1;47546;Kalkar;Stadt Kalkar;6.2892780000000004;51.737954000000002;In Betrieb;44;2;Normalladeeinrichtung
+1096630;;Oyweg;18;47546;Kalkar;Stadt Kalkar;6.2993629999999996;51.730640999999999;In Betrieb;33;2;Normalladeeinrichtung
+1013109;Westenergie Metering GmbH;Grabenstraße;78;47546;Kalkar;Stadt Kalkar;6.2932779999999999;51.739103;In Betrieb;44;2;Normalladeeinrichtung
+1038012;;Römerstrasse;1;47546;Kalkar;Stadt Kalkar;6.3208260000000003;51.706772000000001;In Betrieb;22;2;Normalladeeinrichtung
+1077660;Westenergie Metering GmbH;Kirchhofstr.;16z;47546;Kalkar;Stadt Kalkar;6.3140450000000001;51.787221000000002;In Betrieb;44;2;Normalladeeinrichtung
+1024910;;Dorfstraße;21;47546;Kalkar;Stadt Kalkar;6.2889749999999998;51.773107000000003;In Betrieb;44;2;Normalladeeinrichtung
+1151522;Wirelane GmbH;Tiller Str. ggü.;31;47546;Kalkar;Stadt Kalkar;6.283722;51.743110999999999;In Betrieb;44;2;Normalladeeinrichtung
+1151520;Wirelane GmbH;Gasthausstege ggü.;3;47546;Kalkar;Stadt Kalkar;6.2945000000000002;51.739221999999998;In Betrieb;44;2;Normalladeeinrichtung
+1038013;;Römerstrasse;1;47546;Kalkar;Stadt Kalkar;6.3203250000000004;51.706995999999997;In Betrieb;22;2;Normalladeeinrichtung
+1151523;Wirelane GmbH;Birkenallee ggü.;15;47546;Kalkar;Stadt Kalkar;6.2869440000000001;51.733111000000001;In Betrieb;44;2;Normalladeeinrichtung
+1093583;;Rotes Häuschen;15;47546;Kalkar;Stadt Kalkar;6.3528900000000004;51.748530000000002;In Betrieb;22;1;Normalladeeinrichtung
+1038014;;Römerstrasse Kalkar;1;47546;Kalkar;Stadt Kalkar;6.3207690000000003;51.706785000000004;In Betrieb;22;2;Normalladeeinrichtung
+1087610;;Birkenallee ;10;47546;Kalkar;Stadt Kalkar;6.2858409999999996;51.733874999999998;In Betrieb;11;1;Normalladeeinrichtung
+1070333;Kuster Charging;industriepark 4;4;47546;Kalkar;Stadt Kalkar;6.3351199999999999;51.701501999999998;In Betrieb;22;2;Normalladeeinrichtung
+1070330;Kuster Charging;Griether Str.;110 - 120;47546;Kalkar;Stadt Kalkar;6.3251200000000001;51.762189999999997;In Betrieb;11;2;Normalladeeinrichtung
+1087171;;Heinrich-Eger-Straße ;12;47546;Kalkar;Stadt Kalkar;6.3487260000000001;51.725208000000002;In Betrieb;11;1;Normalladeeinrichtung
+1127981;;Bahnhofstr.;26;47546;Kalkar;Stadt Kalkar;6.2873000000000001;51.735999999999997;In Betrieb;200;2;Schnellladeeinrichtung
+1024908;;Schuldamm;12;47546;Kalkar;Stadt Kalkar;6.3156980000000003;51.786059000000002;In Betrieb;44;2;Normalladeeinrichtung
+1038011;;Römerstrasse;1;47546;Kalkar;Stadt Kalkar;6.3203250000000004;51.706995999999997;In Betrieb;22;2;Normalladeeinrichtung
+1127978;;Bahnhofstr.;26;47546;Kalkar;Stadt Kalkar;6.2873000000000001;51.735999999999997;In Betrieb;200;2;Schnellladeeinrichtung
+1077661;Westenergie Metering GmbH;Jan-Joest-Str.;36z;47546;Kalkar;Stadt Kalkar;6.2928899999999999;51.73639;In Betrieb;44;2;Normalladeeinrichtung
+1077643;Westenergie Metering GmbH;Heinrich-Eger-Str.;10z;47546;Kalkar;Stadt Kalkar;6.3495509999999999;51.725670000000001;In Betrieb;44;2;Normalladeeinrichtung
+1152056;Wirelane GmbH;Uhlandstraße;47;47546;Kalkar;Stadt Kalkar;6.2810560000000004;51.743417000000001;In Betrieb;44;2;Normalladeeinrichtung

@@ -1,0 +1,49 @@
+{
+  "uuid": "2f025389-fac8-4557-94d3-7d0428878c86",
+  "number": "2790010",
+  "shortname": "REES",
+  "longname": "REES",
+  "km": 837.4,
+  "agency": "STANDORT DUISBURG",
+  "remark": "Abflussermittlung unter W = 20cm aktuell nicht möglich",
+  "longitude": 6.395692,
+  "latitude": 51.756953,
+  "voiceServiceNumber": "+49 228 286527 571",
+  "water": {
+    "shortname": "RHEIN",
+    "longname": "RHEIN"
+  },
+  "timeseries": [
+    {
+      "shortname": "Q",
+      "longname": "ABFLUSS_ROHDATEN",
+      "unit": "m³/s",
+      "equidistance": 15,
+      "currentMeasurement": {
+        "timestamp": "2026-10-26T18:30:00+01:00",
+        "value": 911.0
+      },
+      "comment": {
+        "shortDescription": "Abflussermittlung unter W = 20cm aktuell nicht möglich",
+        "longDescription": "Abflussermittlung unter W = 20cm aktuell nicht möglich"
+      }
+    },
+    {
+      "shortname": "W",
+      "longname": "WASSERSTAND ROHDATEN",
+      "unit": "cm",
+      "equidistance": 15,
+      "currentMeasurement": {
+        "timestamp": "2026-10-26T18:45:00+01:00",
+        "value": 90.0,
+        "stateMnwMhw": "low",
+        "stateNswHsw": "unknown"
+      },
+      "gaugeZero": {
+        "unit": "m. ü. NHN",
+        "value": 8.743,
+        "validFrom": "2019-11-01"
+      }
+    }
+  ]
+}

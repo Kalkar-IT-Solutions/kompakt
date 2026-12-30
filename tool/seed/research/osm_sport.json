@@ -1,0 +1,1739 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-27T09:19:21Z",
+    "timestamp_areas_base": "2026-10-27T02:42:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 663870556,
+      "lat": 51.7605,
+      "lon": 6.2963333,
+      "tags": {
+        "fixme": "Name sollte nicht \"Wisseler See\" sein. Die URL ist nicht abrufbar. Wenn es ein Dienstleister ist sollte ggf. Das Büro oder ein ähnlicher Startpunkt zum tauchen markiert sein.",
+        "name": "Wisseler See",
+        "scuba_diving:divespot": "yes",
+        "source": "www.dive-links.com",
+        "sport": "scuba_diving",
+        "verified": "no, please check and del this tag",
+        "website": "http://www.dive-links.com/tauchplatz.php?id=1088"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1446067398,
+      "lat": 51.7498438,
+      "lon": 6.3931617,
+      "tags": {
+        "leisure": "marina",
+        "name": "WSV Wassersportverein Xanten",
+        "phone": "+49 151 61023790",
+        "seamark:harbour:category": "marina",
+        "seamark:name": "WSV Wassersportverein Xanten",
+        "seamark:type": "harbour",
+        "website": "https://www.wsv-xanten.de/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1911782046,
+      "lat": 51.7566412,
+      "lon": 6.3032279,
+      "tags": {
+        "leisure": "horse_riding",
+        "name": "Reitzentrum Kalkar Wissel",
+        "sport": "equestrian"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2361528105,
+      "lat": 51.7372362,
+      "lon": 6.2914353,
+      "tags": {
+        "club": "sport",
+        "name": "BSV Kalkar 1953 e.V.",
+        "sport": "shooting"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2384350447,
+      "lat": 51.7585321,
+      "lon": 6.3370367,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2384353996,
+      "lat": 51.7620299,
+      "lon": 6.3313946,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2385138866,
+      "lat": 51.8208546,
+      "lon": 6.2630485,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2385138889,
+      "lat": 51.8211216,
+      "lon": 6.2624104,
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3618381103,
+      "lat": 51.7636001,
+      "lon": 6.3256844,
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5008075470,
+      "lat": 51.760872,
+      "lon": 6.2858252,
+      "tags": {
+        "sport": "10pin"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5008075473,
+      "lat": 51.7610911,
+      "lon": 6.2861404,
+      "tags": {
+        "leisure": "pitch",
+        "sport": "multi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8063532025,
+      "lat": 51.7563764,
+      "lon": 6.2936484,
+      "tags": {
+        "access": "customers",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8071641878,
+      "lat": 51.7604896,
+      "lon": 6.2827851,
+      "tags": {
+        "access": "customers",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12353813709,
+      "lat": 51.7406321,
+      "lon": 6.2987492,
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:postcode": "47546",
+        "addr:street": "Hanselaerstraße",
+        "leisure": "sports_centre",
+        "name": "Sportplatz Kalkar"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12357515757,
+      "lat": 51.7339812,
+      "lon": 6.2977077,
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53265307,
+      "center": {
+        "lat": 51.7406927,
+        "lon": 6.2896285
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53265718,
+      "center": {
+        "lat": 51.7368637,
+        "lon": 6.2909445
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Stadtpark"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53767894,
+      "center": {
+        "lat": 51.7380527,
+        "lon": 6.2962274
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53773409,
+      "center": {
+        "lat": 51.7369115,
+        "lon": 6.2885311
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53876304,
+      "center": {
+        "lat": 51.7885054,
+        "lon": 6.3141974
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Ehrenmal"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53880396,
+      "center": {
+        "lat": 51.787994,
+        "lon": 6.3099681
+      },
+      "tags": {
+        "leisure": "pitch",
+        "name": "Aschenplatz",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53880397,
+      "center": {
+        "lat": 51.7886574,
+        "lon": 6.308965
+      },
+      "tags": {
+        "leisure": "pitch",
+        "name": "Rasenplatz",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 53880399,
+      "center": {
+        "lat": 51.7883246,
+        "lon": 6.3089162
+      },
+      "tags": {
+        "barrier": "fence",
+        "leisure": "sports_centre",
+        "name": "SV 1949 GRIETH",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 54412280,
+      "center": {
+        "lat": 51.76845,
+        "lon": 6.2908982
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 59373983,
+      "center": {
+        "lat": 51.7103465,
+        "lon": 6.2900743
+      },
+      "tags": {
+        "leisure": "playground",
+        "source": "extrapolation"
+      }
+    },
+    {
+      "type": "way",
+      "id": 65519489,
+      "center": {
+        "lat": 51.7645005,
+        "lon": 6.2929857
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "30",
+        "addr:postcode": "47546",
+        "addr:street": "Mühlenstraße",
+        "addr:suburb": "Wissel",
+        "building": "yes",
+        "check_date": "2024-06-09",
+        "club": "sport",
+        "contact:website": "http://www.sgws-wisseler-see.de/",
+        "name": "Seglergemeinschaft Wisseler See",
+        "source": "NRW Geobasis ALK",
+        "sport": "sailing"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102526988,
+      "center": {
+        "lat": 51.7657179,
+        "lon": 6.3270796
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102526991,
+      "center": {
+        "lat": 51.7653499,
+        "lon": 6.3261978
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102526996,
+      "center": {
+        "lat": 51.7655298,
+        "lon": 6.3266365
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102526998,
+      "center": {
+        "lat": 51.7655926,
+        "lon": 6.3272027
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102527002,
+      "center": {
+        "lat": 51.7652254,
+        "lon": 6.3263202
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 184211778,
+      "center": {
+        "lat": 51.7407516,
+        "lon": 6.2995091
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 184220520,
+      "center": {
+        "lat": 51.7417549,
+        "lon": 6.2963839
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 184220522,
+      "center": {
+        "lat": 51.741093,
+        "lon": 6.2963461
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 184220523,
+      "center": {
+        "lat": 51.7414265,
+        "lon": 6.2963625
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 205273640,
+      "center": {
+        "lat": 51.7695218,
+        "lon": 6.2833374
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "10",
+        "addr:postcode": "47546",
+        "addr:street": "Anton-Heuken-Straße",
+        "addr:suburb": "Wissel",
+        "leisure": "sports_centre",
+        "name": "BV \"Sturm\" Wissel e.V.",
+        "phone": "+49 2824 9615741",
+        "sport": "soccer",
+        "website": "https://www.bvsturm-wissel.de/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 205276975,
+      "center": {
+        "lat": 51.7649325,
+        "lon": 6.2938131
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Wisseler Park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 231127932,
+      "center": {
+        "lat": 51.7659431,
+        "lon": 6.3275441
+      },
+      "tags": {
+        "highway": "raceway",
+        "oneway": "yes",
+        "sport": "karting",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 231127940,
+      "center": {
+        "lat": 51.7653087,
+        "lon": 6.3281716
+      },
+      "tags": {
+        "leisure": "track"
+      }
+    },
+    {
+      "type": "way",
+      "id": 231127942,
+      "center": {
+        "lat": 51.7658211,
+        "lon": 6.3277271
+      },
+      "tags": {
+        "highway": "raceway",
+        "oneway": "yes",
+        "sport": "karting",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 232932513,
+      "center": {
+        "lat": 51.7654716,
+        "lon": 6.3268552
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 232932514,
+      "center": {
+        "lat": 51.7653815,
+        "lon": 6.3266262
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Bing",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 235863133,
+      "center": {
+        "lat": 51.7566547,
+        "lon": 6.2935991
+      },
+      "tags": {
+        "access": "customers",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714016,
+      "center": {
+        "lat": 51.7356484,
+        "lon": 6.2999827
+      },
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "leisure": "sports_hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 254714896,
+      "center": {
+        "lat": 51.735228,
+        "lon": 6.2998667
+      },
+      "tags": {
+        "building": "yes",
+        "leisure": "sports_hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 262777354,
+      "center": {
+        "lat": 51.7260138,
+        "lon": 6.3490546
+      },
+      "tags": {
+        "building": "sports_hall",
+        "leisure": "sports_hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 262921979,
+      "center": {
+        "lat": 51.7732616,
+        "lon": 6.2883189
+      },
+      "tags": {
+        "building": "public",
+        "leisure": "sports_hall",
+        "name": "Turnhalle",
+        "sport": "gymnastics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 333870490,
+      "center": {
+        "lat": 51.7050398,
+        "lon": 6.339911
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:country": "DE",
+        "addr:housenumber": "11",
+        "addr:postcode": "47546",
+        "addr:street": "Wöhrmannstraße",
+        "addr:suburb": "Kehrum",
+        "building": "sports_centre",
+        "club": "sport",
+        "leisure": "sports_centre",
+        "mobile": "+49 1525 9433007",
+        "name": "Keiko-Dojo Niederrhein e.V.",
+        "phone": "+49 2824 999025",
+        "sport": "kampfsport",
+        "website": "https://www.keiko-dojo.de/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361018701,
+      "center": {
+        "lat": 51.7649356,
+        "lon": 6.3285265
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361020518,
+      "center": {
+        "lat": 51.7643752,
+        "lon": 6.3281006
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Fire Chief"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361106818,
+      "center": {
+        "lat": 51.7651511,
+        "lon": 6.3279317
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Demolitions Derby"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361112109,
+      "center": {
+        "lat": 51.7638097,
+        "lon": 6.3281633
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Flying Elephant"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361112110,
+      "center": {
+        "lat": 51.7640172,
+        "lon": 6.3274601
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Mini Scooter"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361264817,
+      "center": {
+        "lat": 51.76299,
+        "lon": 6.3278074
+      },
+      "tags": {
+        "access": "customers",
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 383531891,
+      "center": {
+        "lat": 51.7353399,
+        "lon": 6.2921927
+      },
+      "tags": {
+        "leisure": "playground",
+        "name": "Spielplatz am Stadtpark",
+        "source": "local_knowledge"
+      }
+    },
+    {
+      "type": "way",
+      "id": 383588487,
+      "center": {
+        "lat": 51.7633955,
+        "lon": 6.2915439
+      },
+      "tags": {
+        "landuse": "recreation_ground",
+        "leisure": "water_park",
+        "name": "Freibad Wisseler See"
+      }
+    },
+    {
+      "type": "way",
+      "id": 383588495,
+      "center": {
+        "lat": 51.7394102,
+        "lon": 6.2893573
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 434912186,
+      "center": {
+        "lat": 51.787912,
+        "lon": 6.3127892
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 440592050,
+      "center": {
+        "lat": 51.7466405,
+        "lon": 6.3571285
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 440592051,
+      "center": {
+        "lat": 51.7465969,
+        "lon": 6.3582051
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 452139749,
+      "center": {
+        "lat": 51.7585515,
+        "lon": 6.2778433
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 476059217,
+      "center": {
+        "lat": 51.7268442,
+        "lon": 6.347777
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "clay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 476059218,
+      "center": {
+        "lat": 51.7257906,
+        "lon": 6.3468437
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 512598893,
+      "center": {
+        "lat": 51.7593751,
+        "lon": 6.2900576
+      },
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "way",
+      "id": 512598896,
+      "center": {
+        "lat": 51.7643058,
+        "lon": 6.293878
+      },
+      "tags": {
+        "leisure": "slipway"
+      }
+    },
+    {
+      "type": "way",
+      "id": 545618883,
+      "center": {
+        "lat": 51.7405317,
+        "lon": 6.2980221
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "clay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 706942223,
+      "center": {
+        "lat": 51.7702516,
+        "lon": 6.2830866
+      },
+      "tags": {
+        "leisure": "track",
+        "sport": "athletics",
+        "surface": "clay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 706942224,
+      "center": {
+        "lat": 51.7693914,
+        "lon": 6.2828842
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 706942225,
+      "center": {
+        "lat": 51.7698307,
+        "lon": 6.2836887
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830302396,
+      "center": {
+        "lat": 51.7216501,
+        "lon": 6.273281
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Modell Flug Gemeinschaft Niederrhein",
+        "sport": "model_aerodrome",
+        "surface": "grass",
+        "website": "https://www.mfg-niederrhein.de"
+      }
+    },
+    {
+      "type": "way",
+      "id": 832298181,
+      "center": {
+        "lat": 51.7029081,
+        "lon": 6.2976589
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 832692360,
+      "center": {
+        "lat": 51.7122701,
+        "lon": 6.3054447
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 847788322,
+      "center": {
+        "lat": 51.6964839,
+        "lon": 6.3257985
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 848406442,
+      "center": {
+        "lat": 51.7073295,
+        "lon": 6.3334012
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 848504226,
+      "center": {
+        "lat": 51.7009671,
+        "lon": 6.3259365
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 849905256,
+      "center": {
+        "lat": 51.7575531,
+        "lon": 6.3033554
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "name": "Reitplatz",
+        "sport": "equestrian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 849905258,
+      "center": {
+        "lat": 51.7571834,
+        "lon": 6.3044817
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 849905260,
+      "center": {
+        "lat": 51.7568612,
+        "lon": 6.3053862
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 863864972,
+      "center": {
+        "lat": 51.7336164,
+        "lon": 6.3364081
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "sport": "multi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 865331929,
+      "center": {
+        "lat": 51.7448276,
+        "lon": 6.2834786
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 865331930,
+      "center": {
+        "lat": 51.7410548,
+        "lon": 6.2863384
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 865389745,
+      "center": {
+        "lat": 51.7473787,
+        "lon": 6.2778067
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 870854144,
+      "center": {
+        "lat": 51.731534,
+        "lon": 6.375115
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 871659736,
+      "center": {
+        "lat": 51.7194425,
+        "lon": 6.365932
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 873005650,
+      "center": {
+        "lat": 51.715496,
+        "lon": 6.3494884
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "St. Lambertus - Schützenbruderschaft e.V. Appeldorn 1455",
+        "sport": "shooting"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875747815,
+      "center": {
+        "lat": 51.7281641,
+        "lon": 6.3481364
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875764988,
+      "center": {
+        "lat": 51.7262154,
+        "lon": 6.3474288
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "DJK Appeldorn",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875835641,
+      "center": {
+        "lat": 51.7241511,
+        "lon": 6.3497131
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 875846329,
+      "center": {
+        "lat": 51.7208782,
+        "lon": 6.3493646
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 876462203,
+      "center": {
+        "lat": 51.7481709,
+        "lon": 6.3526632
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 876544495,
+      "center": {
+        "lat": 51.7465889,
+        "lon": 6.3577281
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "SV Hö-Nie e.V",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 876567446,
+      "center": {
+        "lat": 51.7487989,
+        "lon": 6.3610478
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906611185,
+      "center": {
+        "lat": 51.7313284,
+        "lon": 6.2785597
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Bürgerschützenverein Altkalkar e.V.",
+        "sport": "shooting"
+      }
+    },
+    {
+      "type": "way",
+      "id": 907776544,
+      "center": {
+        "lat": 51.7378271,
+        "lon": 6.2592384
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "AKLIS_Niederrhein",
+        "sport": "tennis",
+        "surface": "clay"
+      }
+    },
+    {
+      "type": "way",
+      "id": 907840252,
+      "center": {
+        "lat": 51.7405612,
+        "lon": 6.2711166
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 907840254,
+      "center": {
+        "lat": 51.74064,
+        "lon": 6.2709038
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 963873496,
+      "center": {
+        "lat": 51.7347598,
+        "lon": 6.2649019
+      },
+      "tags": {
+        "access": "military",
+        "building": "yes",
+        "leisure": "sports_hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 963873497,
+      "center": {
+        "lat": 51.7350305,
+        "lon": 6.2674617
+      },
+      "tags": {
+        "access": "no",
+        "leisure": "pitch"
+      }
+    },
+    {
+      "type": "way",
+      "id": 963873499,
+      "center": {
+        "lat": 51.7343106,
+        "lon": 6.2675411
+      },
+      "tags": {
+        "leisure": "pitch"
+      }
+    },
+    {
+      "type": "way",
+      "id": 976141993,
+      "center": {
+        "lat": 51.7707539,
+        "lon": 6.2899019
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1093803633,
+      "center": {
+        "lat": 51.7427496,
+        "lon": 6.3112854
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1093814055,
+      "center": {
+        "lat": 51.7435264,
+        "lon": 6.2798835
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1093816543,
+      "center": {
+        "lat": 51.7373307,
+        "lon": 6.2606825
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1093816544,
+      "center": {
+        "lat": 51.7386061,
+        "lon": 6.2782326
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1093823176,
+      "center": {
+        "lat": 51.736002,
+        "lon": 6.2564716
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1107179685,
+      "center": {
+        "lat": 51.7496792,
+        "lon": 6.3769057
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "source": "Nordrhein-Westfalen ALKIS",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1107799121,
+      "center": {
+        "lat": 51.7534115,
+        "lon": 6.3300662
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "source": "Nordrhein-Westfalen ALKIS",
+        "sport": "equestrian",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1107799128,
+      "center": {
+        "lat": 51.752442,
+        "lon": 6.3307728
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "source": "Nordrhein-Westfalen ALKIS",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1108305936,
+      "center": {
+        "lat": 51.7482524,
+        "lon": 6.3349821
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "source": "Nordrhein-Westfalen ALKIS",
+        "sport": "equestrian",
+        "surface": "ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1108305937,
+      "center": {
+        "lat": 51.7487493,
+        "lon": 6.3375962
+      },
+      "tags": {
+        "leisure": "horse_riding",
+        "source": "Nordrhein-Westfalen ALKIS",
+        "sport": "equestrian",
+        "surface": "ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1108305938,
+      "center": {
+        "lat": 51.7487455,
+        "lon": 6.338306
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "source": "Nordrhein-Westfalen ALKIS",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1108305942,
+      "center": {
+        "lat": 51.7507515,
+        "lon": 6.3359678
+      },
+      "tags": {
+        "leisure": "playground",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1148280905,
+      "center": {
+        "lat": 51.7689063,
+        "lon": 6.2849093
+      },
+      "tags": {
+        "leisure": "park",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1148280906,
+      "center": {
+        "lat": 51.7687251,
+        "lon": 6.2861237
+      },
+      "tags": {
+        "leisure": "park",
+        "source": "Nordrhein-Westfalen ALKIS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1161734059,
+      "center": {
+        "lat": 51.7421267,
+        "lon": 6.4094403
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1235206422,
+      "center": {
+        "lat": 51.733074,
+        "lon": 6.2708458
+      },
+      "tags": {
+        "access": "military",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1235206428,
+      "center": {
+        "lat": 51.7340349,
+        "lon": 6.2694831
+      },
+      "tags": {
+        "leisure": "outdoor_seating"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1333411602,
+      "center": {
+        "lat": 51.7872468,
+        "lon": 6.3183225
+      },
+      "tags": {
+        "leisure": "pitch",
+        "name": "Rheinwiese",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887641,
+      "center": {
+        "lat": 51.735448,
+        "lon": 6.3330366
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887642,
+      "center": {
+        "lat": 51.7447602,
+        "lon": 6.3736662
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887643,
+      "center": {
+        "lat": 51.7443901,
+        "lon": 6.3805601
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887644,
+      "center": {
+        "lat": 51.7440199,
+        "lon": 6.380379
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887645,
+      "center": {
+        "lat": 51.7904726,
+        "lon": 6.313427
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887646,
+      "center": {
+        "lat": 51.7740646,
+        "lon": 6.2891085
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887647,
+      "center": {
+        "lat": 51.7401589,
+        "lon": 6.2922977
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887648,
+      "center": {
+        "lat": 51.7256699,
+        "lon": 6.3488757
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1335887649,
+      "center": {
+        "lat": 51.7453661,
+        "lon": 6.3861916
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1382648045,
+      "center": {
+        "lat": 51.7416915,
+        "lon": 6.2941246
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "swimming_pool"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1510425209,
+      "center": {
+        "lat": 51.7627113,
+        "lon": 6.3269851
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1510425211,
+      "center": {
+        "lat": 51.7652707,
+        "lon": 6.3276984
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1510425216,
+      "center": {
+        "lat": 51.7652673,
+        "lon": 6.3272619
+      },
+      "tags": {
+        "leisure": "playground",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1562178103,
+      "center": {
+        "lat": 51.7636345,
+        "lon": 6.2921302
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1562178104,
+      "center": {
+        "lat": 51.7627918,
+        "lon": 6.2906287
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "beachvolleyball",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569514010,
+      "center": {
+        "lat": 51.7508033,
+        "lon": 6.3359272
+      },
+      "tags": {
+        "access": "yes",
+        "leisure": "playground",
+        "name": "Spielplatz am Ritter-Elbert-Zentrum",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1569514011,
+      "center": {
+        "lat": 51.7507159,
+        "lon": 6.3360806
+      },
+      "tags": {
+        "access": "yes",
+        "leisure": "pitch",
+        "lit": "no",
+        "name": "Bolzplatz am Ritter-Elbert-Zentrum",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 7794098,
+      "center": {
+        "lat": 51.7405324,
+        "lon": 6.2979788
+      },
+      "tags": {
+        "leisure": "track",
+        "sport": "athletics",
+        "surface": "clay",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17755309,
+      "center": {
+        "lat": 51.7438987,
+        "lon": 6.3659109
+      },
+      "tags": {
+        "addr:city": "Kalkar",
+        "addr:housenumber": "29",
+        "addr:postcode": "47546",
+        "addr:street": "Greilack",
+        "addr:suburb": "Niedermörmter",
+        "leisure": "golf_course",
+        "name": "Mühlenhof Golf & Country Club e.V.",
+        "type": "multipolygon",
+        "website": "https://muehlenhof.net"
+      }
+    }
+  ]
+}

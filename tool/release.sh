@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# The one entry for checks and releases of Kalkar Kompakt: shared steps
+# from tool/werkbank (STANDARD.md), the web app through tool/deploy.
+#
+#   tool/release.sh verify [--quick]   checks of the pull request CI – run before pushing
+#   tool/release.sh push [args]        verify unless done, git push, mark HEAD verified on GitHub (the CI skips its checks)
+#   tool/release.sh layout             folder structure only (tool/werkbank/STANDARD.md)
+#   tool/release.sh android            signed AAB → build/release/
+#   tool/release.sh ios [--upload]     IPA → build/release/, optionally to App Store Connect
+#   tool/release.sh web [<dir>]        build the web app and publish it to kalkar-it.de/kompakt/app/
+#   tool/release.sh release [--dry-run] [--upload]   the release: preflight, build, upload, tag, GitHub, sites
+#   tool/release.sh site <name|all> [--live]          landing page: preview, or deploy
+#   tool/release.sh changelog [--draft]               changelog section of this version, in every language
+#   tool/release.sh notes [--draft]    release texts of this build (TestFlight, Play) complete?
+#   tool/release.sh upload-apple <xcarchive> | upload-play [aab] [track]
+#   tool/release.sh devicetest         integration tests on every connected device
+set -euo pipefail
+# shellcheck source-path=SCRIPTDIR
+# shellcheck source=werkbank/lib/common.sh
+. "$(dirname "$0")/werkbank/lib/common.sh"
+wb_enter_repo
+wb_load_conf
+
+case "${1:-}" in
+  verify) wb_verify "${2:-}" ;;
+  push) shift; wb_push "$@" ;;
+  layout) wb_layout ;;
+  android) shift; wb_android "$@" ;;
+  ios) shift; wb_ios "$@" ;;
+  web) shift; exec tool/deploy/publish_web.sh "$@" ;;
+  release) shift; wb_release "$@" ;;
+  site) shift; wb_site_deploy "$@" ;;
+  changelog) shift; wb_changelog "$@" ;;
+  notes) shift; wb_store_notes "$@" ;;
+  upload-apple) shift; wb_upload_apple "$@" ;;
+  upload-play) shift; wb_upload_play "$@" ;;
+  devicetest) shift; wb_devicetest "$@" ;;
+  *) sed -n '2,16p' "$0" | sed 's/^# \{0,1\}//'; exit 2 ;;
+esac

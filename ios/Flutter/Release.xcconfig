@@ -1,0 +1,3 @@
+#include "Generated.xcconfig"
+// MapLibre Native has no Intel build for the simulator.
+EXCLUDED_ARCHS[sdk=iphonesimulator*]=i386 x86_64

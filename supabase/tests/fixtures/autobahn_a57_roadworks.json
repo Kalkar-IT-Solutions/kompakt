@@ -1,0 +1,217 @@
+{
+ "roadworks": [
+  {
+   "identifier": "2023-004520--vi-bs.2026-11-09_00-00-00-000.devi-zus.2026-11-09_00-00-00-000_001.de7",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "51.547528675059596,6.55859118007304,51.55418075474982,6.540657540206537",
+   "point": "51.547528675059596,6.55859118007304",
+   "startLcPosition": "33",
+   "impact": {
+    "lower": "Leucht",
+    "upper": "Rheinberg",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Krefeld -> Nimwegen",
+   "title": "A57 | Rheinberg - Leucht",
+   "startTimestamp": "2026-11-09T00:00:00+01:00",
+   "coordinate": {
+    "lat": 51.547528675059596,
+    "long": 6.55859118007304
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 09.11.26 um 00:00 Uhr",
+    "Ende: 23.11.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 08.03.30)",
+    "",
+    "A57: Krefeld -> Nimwegen, zwischen 2.3 km hinter AS Rheinberg und 0.9 km vor Leucht",
+    "",
+    "Länge: 1.45 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.75 m",
+    "",
+    "A57 Grundhafte Sanierung AK Kamp-Lintfort bis AS Alpen"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2023-004520--vi-bs.2026-11-09_00-00-00-000.devi-zus.2026-11-09_00-00-00-000_001.de9",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "51.55665464726123,6.532149387500769,51.551233472050754,6.549555088923052",
+   "point": "51.55665464726123,6.532149387500769",
+   "startLcPosition": "34",
+   "impact": {
+    "lower": "Rheinberg",
+    "upper": "Leucht",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Nimwegen -> Krefeld",
+   "title": "A57 | Leucht - Rheinberg",
+   "startTimestamp": "2026-11-09T00:00:00+01:00",
+   "coordinate": {
+    "lat": 51.55665464726123,
+    "long": 6.532149387500769
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 09.11.26 um 00:00 Uhr",
+    "Ende: 23.11.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 08.03.30)",
+    "",
+    "A57: Nimwegen -> Krefeld, zwischen 0.3 km hinter Leucht und 3.0 km vor AS Rheinberg",
+    "",
+    "Länge: 1.35 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.75 m",
+    "",
+    "A57 Grundhafte Sanierung AK Kamp-Lintfort bis AS Alpen"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2023-004520--vi-bs.2026-11-09_00-00-00-000.devi-zus.2026-11-09_00-00-00-000_001.de1",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "51.562402484305586,6.507941172677025,51.56490230181928,6.487423050014213",
+   "point": "51.562402484305586,6.507941172677025",
+   "startLcPosition": "34",
+   "impact": {
+    "lower": "Bönninghardt",
+    "upper": "Leucht",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Krefeld -> Nimwegen",
+   "title": "A57 | Leucht - Bönninghardt",
+   "startTimestamp": "2026-11-09T00:00:00+01:00",
+   "coordinate": {
+    "lat": 51.562402484305586,
+    "long": 6.507941172677025
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 09.11.26 um 00:00 Uhr",
+    "Ende: 23.11.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 08.03.30)",
+    "",
+    "A57: Krefeld -> Nimwegen, zwischen 1.5 km hinter Leucht und 2.7 km vor Bönninghardt",
+    "",
+    "Länge: 1.45 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.75 m",
+    "",
+    "A57 Grundhafte Sanierung AK Kamp-Lintfort bis AS Alpen"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2023-004520--vi-bs.2026-11-09_00-00-00-000.devi-zus.2026-11-09_00-00-00-000_001.de3",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": true,
+   "extent": "51.56569208741726,6.475228233006696,51.56382090458468,6.497369503664483",
+   "point": "51.56569208741726,6.475228233006696",
+   "startLcPosition": "36",
+   "impact": {
+    "lower": "Leucht",
+    "upper": "Bönninghardt",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "ARROW_UP",
+     "BORDER_RIGHT",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Nimwegen -> Krefeld",
+   "title": "A57 | Bönninghardt - Leucht",
+   "startTimestamp": "2026-11-09T00:00:00+01:00",
+   "coordinate": {
+    "lat": 51.56569208741726,
+    "long": 6.475228233006696
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 09.11.26 um 00:00 Uhr",
+    "Ende: 23.11.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 08.03.30)",
+    "",
+    "A57: Nimwegen -> Krefeld, zwischen 1.9 km hinter Bönninghardt und 2.3 km vor Leucht",
+    "",
+    "Länge: 1.55 km | Max. 80 km/h | Maximale Durchfahrtsbreite: 6.75 m",
+    "",
+    "A57 Grundhafte Sanierung AK Kamp-Lintfort bis AS Alpen"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  },
+  {
+   "identifier": "2026-051281--vi-bs.2026-10-26_12-00-00-000.devi-zus.2026-10-12_00-00-00-000_005.de3",
+   "icon": "123",
+   "isBlocked": "false",
+   "future": false,
+   "extent": "51.19026617110396,6.715112636565983,51.1921166883229,6.715775090437885",
+   "point": "51.19026617110396,6.715112636565983",
+   "startLcPosition": "0",
+   "impact": {
+    "lower": "Neuss-Hafen/Willy-Brandt-Ring",
+    "upper": "Neuss-Hafen",
+    "symbols": [
+     "SEPARATE",
+     "CLOSED",
+     "ARROW_UP"
+    ]
+   },
+   "display_type": "ROADWORKS",
+   "subtitle": " Neuss-Hafen -> Düsseldorf",
+   "title": "A57 | Neuss-Hafen - Neuss-Hafen/Willy-Brandt-Ring",
+   "startTimestamp": "2026-10-26T12:00:00+01:00",
+   "coordinate": {
+    "lat": 51.19026617110396,
+    "long": 6.715112636565983
+   },
+   "description": [
+    "Zeitraum dieser Bauphase:",
+    "Beginn: 26.10.26 um 12:00 Uhr",
+    "Ende: 08.11.26 um 00:00 Uhr",
+    "(Ende der Gesamtmaßnahme: 08.11.26)",
+    "",
+    "A57/B1: Neuss-Hafen -> Düsseldorf, zwischen 1.5 km hinter AS Neuss-Hafen und 0.8 km vor Neuss-Hafen/Willy-Brandt-Ring",
+    "",
+    "Länge: 0.21 km | Maximale Durchfahrtsbreite: 3.25 m",
+    "",
+    "B1 - Sanierungsarbeiten an den Übergangskonstruktionen"
+   ],
+   "routeRecommendation": [],
+   "footer": [],
+   "lorryParkingFeatureIcons": []
+  }
+ ]
+}

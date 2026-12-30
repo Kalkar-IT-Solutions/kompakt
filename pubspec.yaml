@@ -1,0 +1,50 @@
+name: kalkar_kompakt
+description: "Öffentliche Infos zu Kalkar, übersichtlich gebündelt."
+publish_to: 'none'
+version: 0.3.0
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  cupertino_ui: ^1.1.7
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.2.0
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.4.3
+  flutter_timezone: ^5.1.1
+  go_router: ^18.1.1
+  horizont:
+    git:
+      url: https://github.com/regetskcob/horizont.git
+      ref: v0.28.0
+      path: flutter
+  http: ^1.6.0
+  # Pictures and videos for the feedback in the settings.
+  image_picker: ^1.2.4
+  in_app_purchase: ^3.3.1
+  intl: ^0.20.3
+  # 0.5 draws with a new engine, days old; wait until it has settled.
+  maplibre: '>=0.4.1 <0.5.0'
+  material_ui: ^1.11.1
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  timezone: ^0.11.2
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  shared_preferences_platform_interface: ^2.4.2
+  very_good_analysis: ^11.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  config:
+    enable-swift-package-manager: true
+  assets:
+    - assets/seed/
+    - assets/brand/

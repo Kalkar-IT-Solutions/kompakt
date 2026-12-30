@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Horizont color.neutral bg, the page ground. -->
+    <color name="ground">#121311</color>
+</resources>

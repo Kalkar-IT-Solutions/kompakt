@@ -1,0 +1,41 @@
+[
+  {
+    "id": "dwdmap.2.49.0.0.276.0.DWD.PVW.1761500000000.minor",
+    "payload": {
+      "version": 1,
+      "type": "ALERT",
+      "id": "dwdmap.2.49.0.0.276.0.DWD.PVW.1761500000000.minor",
+      "hash": "a1",
+      "data": {
+        "headline": "Amtliche WARNUNG vor WINDBÖEN",
+        "provider": "DWD",
+        "severity": "Minor",
+        "msgType": "Alert",
+        "transKeys": { "event": "BBK-EVC-040" },
+        "area": { "type": "ZONE", "data": "" }
+      }
+    },
+    "i18nTitle": { "de": "Amtliche WARNUNG vor WINDBÖEN" },
+    "sent": "2026-10-26T16:12:00+01:00"
+  },
+  {
+    "id": "mow.DE-NW-KLE-W001-20261026-000",
+    "payload": {
+      "version": 1,
+      "type": "ALERT",
+      "id": "mow.DE-NW-KLE-W001-20261026-000",
+      "hash": "b2",
+      "data": {
+        "headline": "Hochwasser am Rhein",
+        "provider": "MOWAS",
+        "severity": "Severe",
+        "msgType": "Alert",
+        "transKeys": { "event": "BBK-EVC-021" },
+        "area": { "type": "ZONE", "data": "" }
+      }
+    },
+    "i18nTitle": { "de": "Hochwasser am Rhein" },
+    "sent": "2026-10-26T15:00:00+01:00"
+  },
+  { "id": "broken", "payload": {} }
+]

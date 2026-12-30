@@ -1,0 +1,21 @@
+New in this build:
+• Send feedback: in the settings you can send us bugs, wishes and questions, with pictures and videos. You read our answer there and see which version has the change.
+• Report or hide entries of other users, at the entry itself
+• Waste calendar 2027 with the dates moved around public holidays
+• The hazardous waste collection now says where it stops: Wissel, Kalkar or Appeldorn
+• 60-litre bins emptied every four weeks, under “More residual waste dates”
+• A calmer look: cards with a soft shadow, every sheet closes with the same round button
+
+Please try:
+• Send us a report with a picture and black out a spot in it. Does our answer reach the app?
+• Only hide an entry on the page for taking part, then show it again
+• Choose your street under “Waste”: do the dates from January match the town's calendar?
+• Switch on the reminder: does it arrive at 7 pm the evening before?
+• Open and close the sheets on the map
+• Large text and dark mode
+
+Good to know: everything works without an account. No guarantee for the information; you can report mistakes in the app.
+
+Feedback is best sent in the app under Settings › Send feedback.
+
+Have fun testing – Daniel

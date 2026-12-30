@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wp-events-plugin.com//7.4.5//EN
+TZID:Europe/Berlin
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:0-121@grieth.eu
+DTSTART;TZID=Europe/Berlin;VALUE=DATE:20261107
+DTEND;TZID=Europe/Berlin;VALUE=DATE:20261108
+DTSTAMP:20260802T122145Z
+URL:https://grieth.eu/kalender/griether-karnevalsgesellschaft-start-karten
+ vorverkauf/
+SUMMARY:Griether Karnevalsgesellschaft "Start Kartenvorverkauf"
+DESCRIPTION:
+CATEGORIES:Griether Karnevalsgesellschaft,Öffentliche Veranstaltung
+LOCATION:Grieth am Rhein\, Grieth am Rhein\, Grieth am Rhein\, Deutschland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Grieth am Rhein\, Grieth am
+  Rhein\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Grieth am Rhein:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:0-122@grieth.eu
+DTSTART;TZID=Europe/Berlin;VALUE=DATE:20261114
+DTEND;TZID=Europe/Berlin;VALUE=DATE:20261115
+DTSTAMP:20260802T135849Z
+URL:https://grieth.eu/kalender/griether-karnevalsgesellschaft-hoppeditzerw
+ achen-im-pz-kalkar/
+SUMMARY:Griether Karnevalsgesellschaft "Hoppeditzerwachen im PZ Kalkar"
+DESCRIPTION:
+CATEGORIES:Griether Karnevalsgesellschaft,Öffentliche Veranstaltung
+LOCATION:PZ Kalkar\, Am Bollwerk\, Kalkar\, Deutschland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Am Bollwerk\, Kalkar\, Deut
+ schland;X-APPLE-RADIUS=100;X-TITLE=PZ Kalkar:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:0-114@grieth.eu
+DTSTART;TZID=Europe/Berlin:20261206T170000
+DTEND;TZID=Europe/Berlin:20261206T170000
+DTSTAMP:20260524T073602Z
+URL:https://grieth.eu/kalender/adventskonzert-des-shantychores/
+SUMMARY:Adventskonzert des Shantychores
+DESCRIPTION:
+CATEGORIES:Kirche St. Peter und Paul,Öffentliche
+ Veranstaltung,Shanty-Chor "Die Hanseaten Grieth"
+LOCATION:Grieth am Rhein\, Grieth am Rhein\, Grieth am Rhein\, Deutschland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Grieth am Rhein\, Grieth am
+  Rhein\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Grieth am Rhein:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:0-123@grieth.eu
+DTSTART;TZID=Europe/Berlin:20270123T191100
+DTEND;TZID=Europe/Berlin:20270123T191100
+DTSTAMP:20261014T180500Z
+URL:https://grieth.eu/kalender/griether-karnevalsgesellschaft-1-sitzung/
+SUMMARY:Griether Karnevalsgesellschaft "1. Sitzung"
+DESCRIPTION:
+CATEGORIES:Griether Karnevalsgesellschaft,Öffentliche Veranstaltung
+LOCATION:Narrenburg (Bürgerhalle)\, Bürgerhalle\, Grieth am Rhein\, Deuts
+ chland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Bürgerhalle\, Grieth am Rh
+ ein\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Narrenburg (Bürgerhalle):geo
+ :0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:0-124@grieth.eu
+DTSTART;TZID=Europe/Berlin:20270130T191100
+DTEND;TZID=Europe/Berlin:20270130T191100
+DTSTAMP:20261014T180544Z
+URL:https://grieth.eu/kalender/griether-karnevalsgesellschaft-2-sitzung/
+SUMMARY:Griether Karnevalsgesellschaft "2. Sitzung"
+DESCRIPTION:
+CATEGORIES:Griether Karnevalsgesellschaft,Öffentliche Veranstaltung
+LOCATION:Narrenburg (Bürgerhalle)\, Bürgerhalle\, Grieth am Rhein\, Deuts
+ chland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Bürgerhalle\, Grieth am Rh
+ ein\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Narrenburg (Bürgerhalle):geo
+ :0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:0-125@grieth.eu
+DTSTART;TZID=Europe/Berlin:20270207T151100
+DTEND;TZID=Europe/Berlin:20270207T151100
+DTSTAMP:20261014T180626Z
+URL:https://grieth.eu/kalender/griether-karnevalsgesellschaft-kinderkarnev
+ al/
+SUMMARY:Griether Karnevalsgesellschaft "Kinderkarneval"
+DESCRIPTION:
+CATEGORIES:Griether Karnevalsgesellschaft,Öffentliche Veranstaltung
+LOCATION:Narrenburg (Bürgerhalle)\, Bürgerhalle\, Grieth am Rhein\, Deuts
+ chland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Bürgerhalle\, Grieth am Rh
+ ein\, Deutschland;X-APPLE-RADIUS=100;X-TITLE=Narrenburg (Bürgerhalle):geo
+ :0,0
+END:VEVENT
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:STANDARD
+DTSTART:20261025T020000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR
