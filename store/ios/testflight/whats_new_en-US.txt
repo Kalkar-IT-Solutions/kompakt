@@ -1,21 +1,22 @@
+MOST IMPORTANT: please test the tip!
+You find it under More › Settings › Support. It costs you nothing, TestFlight does not charge. Tell me briefly whether it worked.
+
 New in this build:
-• Send feedback: in the settings you can send us bugs, wishes and questions, with pictures and videos. You read our answer there and see which version has the change.
-• Report or hide entries of other users, at the entry itself
-• Waste calendar 2027 with the dates moved around public holidays
-• The hazardous waste collection now says where it stops: Wissel, Kalkar or Appeldorn
-• 60-litre bins emptied every four weeks, under “More residual waste dates”
-• A calmer look: cards with a soft shadow, every sheet closes with the same round button
+• New layout: every page shows the essentials first, details open with a tap.
+• The map always shows one topic. Shopping, food, buses and trips are right on the map, all others in the topic sheet.
+• New page “Sources”: where each piece of information comes from, under which licence, and how to use the data yourself.
+• New page “Support” with a voluntary tip. It unlocks nothing, everything in the app stays there for everyone.
+• The source code is open now, the link is in the settings.
 
 Please try:
-• Send us a report with a picture and black out a spot in it. Does our answer reach the app?
-• Only hide an entry on the page for taking part, then show it again
+• Give a tip, and cancel the purchase once: does everything carry on as usual?
 • Choose your street under “Waste”: do the dates from January match the town's calendar?
-• Switch on the reminder: does it arrive at 7 pm the evening before?
-• Open and close the sheets on the map
+• Switch between the topics on the map
+• Open an entry under “Sources”: is it clear where the information comes from?
 • Large text and dark mode
 
-Good to know: everything works without an account. No guarantee for the information; you can report mistakes in the app.
+Good to know: everything works without an account. Not a service of the town of Kalkar. No guarantee for the information; you can report mistakes in the app.
 
-Feedback is best sent in the app under Settings › Send feedback.
+Please send feedback in the app under Settings › Send feedback.
 
 Have fun testing – Daniel
