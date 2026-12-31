@@ -12,6 +12,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'feedback.dart';
 import 'feedback_diagnosis.dart';
 import 'feedback_redact.dart';
+import 'feedback_screenshot.dart';
 import 'feedback_setup.dart';
 
 /// [sie] is the German text of an app that says "Sie" to people.
@@ -19,17 +20,15 @@ String feedbackText(String de, String en, [String? sie]) =>
     !feedbackSetup.german() ? en : (feedbackSetup.formal ? sie : null) ?? de;
 String _t(String de, String en, [String? sie]) => feedbackText(de, en, sie);
 
-/// Opens the feedback: the form, or the own reports if there are any.
-Future<void> showFeedback(BuildContext context) =>
-    Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => const FeedbackPage()));
+/// Opens the feedback: the form, or the own reports if there are any. With a [picture] it is always the form.
+Future<void> showFeedback(BuildContext context, {FeedbackFile? picture}) =>
+    Navigator.of(context)
+        .push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => FeedbackPage(picture: picture)));
 
 /// The row for the settings of an app, with a dot when there is an answer.
 class FeedbackTile extends StatefulWidget {
-  const FeedbackTile({super.key, this.icon = Icons.forum_outlined, this.before});
+  const FeedbackTile({super.key, this.icon = Icons.forum_outlined});
   final IconData icon;
-
-  /// Asked before it opens, for a parental gate.
-  final Future<bool> Function()? before;
 
   @override
   State<FeedbackTile> createState() => _FeedbackTileState();
@@ -61,7 +60,7 @@ class _FeedbackTileState extends State<FeedbackTile> {
         ),
         trailing: news ? Icon(Icons.circle, size: 10, color: feedbackSetup.style(context).highlight) : null,
         onTap: () async {
-          if (widget.before != null && !await widget.before!()) return;
+          if (feedbackSetup.gate case final gate? when !await gate(context)) return;
           if (context.mounted) await showFeedback(context);
         },
       );
@@ -137,7 +136,8 @@ class FeedbackScaffold extends StatelessWidget {
 const _team = 'Kalkar IT Solutions';
 
 class FeedbackPage extends StatefulWidget {
-  const FeedbackPage({super.key});
+  const FeedbackPage({super.key, this.picture});
+  final FeedbackFile? picture;
 
   @override
   State<FeedbackPage> createState() => _FeedbackPageState();
@@ -154,6 +154,11 @@ class _FeedbackPageState extends State<FeedbackPage> {
   @override
   void initState() {
     super.initState();
+    FeedbackScreenshot.open++;
+    if (widget.picture case final picture?) {
+      _files.files = [picture];
+      _writing = true;
+    }
     unawaited(FeedbackReports.instance.refresh());
     unawaited(_draft());
     _text.addListener(() {
@@ -170,6 +175,7 @@ class _FeedbackPageState extends State<FeedbackPage> {
 
   @override
   void dispose() {
+    FeedbackScreenshot.open--;
     _text.dispose();
     _files.dispose();
     super.dispose();
@@ -300,6 +306,16 @@ class _FeedbackPageState extends State<FeedbackPage> {
         '${_t('Schreib bitte keine Namen, Adressen oder Telefonnummern hinein.', 'Please leave out names, addresses and phone numbers.', 'Schreiben Sie bitte keine Namen, Adressen oder Telefonnummern hinein.')}',
         style: small,
       ),
+      if (FeedbackScreenshot.supported.value)
+        ValueListenableBuilder(
+          valueListenable: FeedbackScreenshot.on,
+          builder: (context, on, _) => SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: Text(_t('Nach einem Bildschirmfoto Feedback anbieten', 'Offer feedback after a screenshot')),
+            value: on,
+            onChanged: FeedbackScreenshot.set,
+          ),
+        ),
       if (others)
         OutlinedButton.icon(
           onPressed: _sending ? null : () => setState(() => _writing = false),

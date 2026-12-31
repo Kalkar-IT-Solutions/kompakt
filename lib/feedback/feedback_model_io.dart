@@ -106,6 +106,49 @@ T? _metrics<T>(T Function(Pointer<Void> manager, _ObjC objc) ask) {
   }
 }
 
+typedef _Notice = Void Function(Pointer<Void>, Pointer<Void>, Pointer<Void>, Pointer<Void>, Pointer<Void>);
+typedef _AddC = Void Function(
+  Pointer<Void>,
+  Pointer<Void>,
+  Pointer<NativeFunction<_Notice>>,
+  Pointer<Void>,
+  Pointer<Void>,
+  Long,
+);
+typedef _Add = void Function(
+  Pointer<Void>,
+  Pointer<Void>,
+  Pointer<NativeFunction<_Notice>>,
+  Pointer<Void>,
+  Pointer<Void>,
+  int,
+);
+NativeCallable<_Notice>? _shots;
+
+/// iPhone and iPad call [taken] after a screenshot, straight from the system, without a plugin. False if they do not.
+bool watchScreenshots(void Function() taken) {
+  if (!Platform.isIOS) return false;
+  if (_shots != null) return true;
+  try {
+    final lib = DynamicLibrary.process();
+    final name = lib.lookup<Pointer<Void>>('UIApplicationUserDidTakeScreenshotNotification').value;
+    final center = lib.lookupFunction<Pointer<Void> Function(), Pointer<Void> Function()>(
+      'CFNotificationCenterGetLocalCenter',
+    )();
+    final add = lib.lookupFunction<_AddC, _Add>('CFNotificationCenterAddObserver');
+    // Kept for as long as the app runs; the notice comes back on the thread of Dart.
+    final shots = NativeCallable<_Notice>.listener(
+      (Pointer<Void> _, Pointer<Void> _, Pointer<Void> _, Pointer<Void> _, Pointer<Void> _) => taken(),
+    )..keepIsolateAlive = false;
+    const immediately = 4;
+    add(center, shots.nativeFunction.cast(), shots.nativeFunction, name, nullptr, immediately);
+    _shots = shots;
+    return true;
+  } on Object {
+    return false;
+  }
+}
+
 /// Just enough of the Objective-C runtime to ask an object for something. A message to nil gives nil, as there.
 class _ObjC {
   _ObjC(this._lib);

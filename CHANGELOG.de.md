@@ -6,6 +6,12 @@ zuerst. Die Web-App unter <https://kalkar-it.de/kompakt/app/> folgt immer
 englische Fassung ist [`CHANGELOG.md`](CHANGELOG.md); beide Punkt für Punkt
 gleich halten.
 
+## 1.1.0 – 2026-12-31
+
+### Neu
+
+- Nach einem Bildschirmfoto bietet die App 15 Sekunden lang an, es als Feedback zu schicken. Das lässt sich im Formular ausschalten; Android braucht dafür Version 14.
+
 ## 1.0.1 – 2026-12-30
 
 ### Neu

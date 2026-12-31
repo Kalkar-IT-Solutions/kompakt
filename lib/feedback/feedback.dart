@@ -340,10 +340,10 @@ class FeedbackReports extends ChangeNotifier {
       }
       if (files.isNotEmpty) await _call('POST', '${job.path}/ready', const {});
     } on FeedbackException catch (e) {
-      // Its addresses are no longer good: the next try starts afresh, and the half report goes.
+      // Its addresses are no longer good: the next try starts afresh, and what arrived by half goes.
       if (e.isFinal) {
         _unfinished = null;
-        if (collection == 'reports') await _call('DELETE', job.path).then((_) {}, onError: (_) {});
+        await _call('DELETE', job.path).then((_) {}, onError: (_) {});
       }
       rethrow;
     }

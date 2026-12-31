@@ -1,6 +1,7 @@
 // From the `feedback` repo (dart/android/). The same in every Flutter app, only edited there.
 package de.kalkarit.feedback
 
+import android.app.Application
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
@@ -10,13 +11,21 @@ import java.io.File
 import java.io.IOException
 import kotlin.concurrent.thread
 
-/** Hands the reports of the system to feedback_crashes.dart. Call [start] in `configureFlutterEngine`. */
+/**
+ * Hands the reports of the system to feedback_crashes.dart, and word of a screenshot to feedback_screenshot.dart.
+ * Call [start] in `configureFlutterEngine`.
+ */
 object FeedbackCrashes {
     private var watching = false
+    private var shots: MethodChannel? = null
 
     fun start(context: Context, messenger: BinaryMessenger) {
         val app = context.applicationContext
         watch(app)
+        shots = MethodChannel(messenger, "feedback/screenshots").apply {
+            setMethodCallHandler { _, result -> result.success(FeedbackShots.isSupported(app)) }
+        }
+        (app as? Application)?.let { FeedbackShots.watch(it) { shots?.invokeMethod("taken", null) } }
         MethodChannel(messenger, "feedback/crashes").setMethodCallHandler { _, result ->
             // The report about a hang can be large: not on the main thread.
             thread {

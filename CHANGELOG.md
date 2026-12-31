@@ -5,6 +5,12 @@ web app at <https://kalkar-it.de/kompakt/app/> always follows `main`; a
 version marks a release (`tool/release.sh release`). The German version is
 [`CHANGELOG.de.md`](CHANGELOG.de.md); keep both in step, point for point.
 
+## 1.1.0 – 2026-12-31
+
+### New
+
+- After a screenshot the app offers for 15 seconds to send it as feedback. This can be switched off in the feedback form; on Android it needs version 14.
+
 ## 1.0.1 – 2026-12-30
 
 ### New

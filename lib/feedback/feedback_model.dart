@@ -8,3 +8,6 @@
 /// Nor are there reports about crashes.
 void watchCrashes() {}
 List<Object?>? readCrashes() => null;
+
+/// Nor does it tell about screenshots.
+bool watchScreenshots(void Function() taken) => false;

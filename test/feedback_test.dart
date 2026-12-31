@@ -22,6 +22,7 @@ import 'package:kalkar_kompakt/feedback/feedback_diagnosis.dart';
 import 'package:kalkar_kompakt/feedback/feedback_log.dart';
 import 'package:kalkar_kompakt/feedback/feedback_model_io.dart';
 import 'package:kalkar_kompakt/feedback/feedback_redact.dart';
+import 'package:kalkar_kompakt/feedback/feedback_screenshot.dart';
 import 'package:kalkar_kompakt/feedback/feedback_setup.dart';
 import 'package:kalkar_kompakt/feedback/feedback_style.dart';
 import 'package:kalkar_kompakt/feedback/feedback_view.dart';
@@ -168,6 +169,7 @@ void main() {
     final f = FeedbackReports.instance, file = FeedbackFile(Uint8List(3), 'image/png');
     server.upload = http.Response('{"statusCode":"409","error":"Duplicate"}', 400);
     expect(await f.send(FeedbackKind.bug, 'x', [file]), 'a');
+    final report = f.reports.first;
 
     server.calls.clear();
     server.upload = http.Response('{"statusCode":"400","error":"InvalidJWT"}', 400);
@@ -176,6 +178,11 @@ void main() {
     server.upload = null;
     await f.send(FeedbackKind.bug, 'y', [file]);
     expect(server.calls.where((c) => c == 'POST reports'), hasLength(2));
+
+    server.upload = http.Response('{"statusCode":"400","error":"InvalidJWT"}', 400);
+    await expectLater(f.reply(report, 'z', [file]), throwsException);
+    expect(server.calls, contains('DELETE reports/a/messages/a'));
+    server.upload = null;
   });
 
   test('on Linux and Windows it shares the store of the app', () async {
@@ -361,6 +368,47 @@ void main() {
     expect(state['device'], isNotEmpty);
     expect(state['system'], matches(r'^\S+ \d'));
     expect(FeedbackDevice.facts(state), isNotEmpty);
+  });
+
+  testWidgets('a screenshot offers a report with the picture, for 15 seconds and only if wanted', (t) async {
+    const label = ['Feedback dazu geben?', 'Send feedback on this?'];
+    final hint = find.byWidgetPredicate((w) => w is Text && label.contains(w.data));
+    await t.pumpWidget(
+      MaterialApp(
+        theme: appTheme(Brightness.light),
+        home: const Scaffold(body: Text('App')),
+      ),
+    );
+    Future<void> offer() async {
+      await t.runAsync(FeedbackScreenshot.offer);
+      await t.pump();
+    }
+
+    await offer();
+    expect(hint, findsOneWidget);
+    await t.pump(const Duration(seconds: 14));
+    expect(hint, findsOneWidget);
+    await t.pump(const Duration(seconds: 2));
+    expect(hint, findsNothing);
+
+    FeedbackScreenshot.on.value = false;
+    await offer();
+    expect(hint, findsNothing);
+    FeedbackScreenshot.on.value = true;
+
+    await offer();
+    final gate = feedbackSetup.gate;
+    if (gate != null) return FeedbackScreenshot.close();
+    await t.runAsync(() async {
+      await t.tap(hint);
+      await Future<void>.delayed(const Duration(milliseconds: 500));
+    });
+    await t.pumpAndSettle();
+    expect(hint, findsNothing);
+    expect(t.widget<FeedbackPage>(find.byType(FeedbackPage)).picture?.isPicture, isTrue);
+    // The form is open: another one would be in the way.
+    await offer();
+    expect(hint, findsNothing);
   });
 
   testWidgets('dragging draws a box, undo takes it away', (t) async {
