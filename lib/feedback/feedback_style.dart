@@ -17,6 +17,7 @@ class FeedbackSetup {
     this.store,
     this.supported = true,
     this.formal = false,
+    this.gate,
     this.parts = _none,
   });
 
@@ -40,6 +41,9 @@ class FeedbackSetup {
 
   /// Whether German texts say "Sie".
   final bool formal;
+
+  /// Asked before the feedback opens from outside its page, for a parental gate.
+  final Future<bool> Function(BuildContext)? gate;
 
   /// What the diagnosis offers right now; without any the button is not there.
   final List<FeedbackPart> Function() parts;

@@ -10,6 +10,7 @@ import 'package:material_ui/material_ui.dart';
 import 'feedback.dart';
 import 'feedback_crashes.dart';
 import 'feedback_device.dart';
+import 'feedback_screenshot.dart';
 import 'feedback_setup.dart';
 import 'feedback_style.dart';
 import 'feedback_view.dart';
@@ -63,6 +64,7 @@ abstract final class FeedbackLog {
     }
     FeedbackDevice.start();
     FeedbackCrashes.start();
+    unawaited(FeedbackScreenshot.start());
     note('start', FeedbackReports.meta['version']);
   }
 

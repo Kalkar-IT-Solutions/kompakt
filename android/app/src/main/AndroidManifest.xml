@@ -4,6 +4,7 @@
          the evening reminder may come a few minutes late. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
     <application
         android:label="Kalkar Kompakt"
         android:name="${applicationName}"

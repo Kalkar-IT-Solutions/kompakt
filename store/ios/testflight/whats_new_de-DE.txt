@@ -2,6 +2,7 @@ DAS WICHTIGSTE: Bitte testet das Trinkgeld!
 Ihr findet es unter Mehr › Einstellungen › Unterstützen. Es kostet euch nichts, TestFlight bucht nichts ab. Schreibt mir kurz, ob es geklappt hat.
 
 Neu in diesem Build:
+• Nach einem Bildschirmfoto bietet die App zehn Sekunden lang an, es als Feedback zu schicken. In den Einstellungen lässt sich das abschalten.
 • Feedback: Mit der Diagnose könnt ihr jetzt auch Berichte des Systems über Abstürze und Hänger mitschicken.
 • Neu aufgeteilt: Jede Seite zeigt zuerst das Wichtigste, Einzelheiten öffnen sich beim Antippen.
 • Die Karte zeigt immer ein Thema. Einkaufen, Essen, Bus und Ausflüge liegen direkt auf der Karte, alle weiteren im Themenblatt.
