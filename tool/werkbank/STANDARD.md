@@ -132,8 +132,10 @@ Watch-App, Seiten-Deploy), steht als eigener Befehl daneben.
   (`WB_SAME_VERSION=1` erzwingt ihn). Mehrere Plattformen vom selben Commit teilen die Version.
 - **Wer etwas gemeldet hat, erfährt die Version:** Commits nennen die Meldung (`feedback#12`,
   Repo in `WB_FEEDBACK_REPO`). Beim Hochladen nach TestFlight schreibt werkbank dort
-  `/testflight <version>`, `werkbank live [version]` nach der Freigabe im Store `/store <version>`;
-  die App zeigt beides im Verlauf der Meldung.
+  `/testflight <version>`, `werkbank live [version]` nach der Freigabe im Store `/store <version>`
+  und schließt sie als erledigt. Bis dahin bleibt sie offen, und die App zeigt „In TestFlight“ als
+  Stand. Deshalb die Meldung nur in dem Commit nennen, der sie ganz erledigt; geht sie wieder auf,
+  nennt sie der nächste.
 - **Flutter-Version:** Es gilt die, die der Workflow festhält (`flutter-version`). Liegt sie unter
   `~/flutter/<version>`, nehmen alle werkbank-Befehle sie von selbst; sonst sagt `verify`, wie man
   sie holt. Eine andere Version formatiert und prüft anders, und die CI scheitert an etwas, das
@@ -413,7 +415,9 @@ geändert hat, nicht zu jedem Release:
    Kopfbilds auf. Kopfbild, Suchbild und Store-Bilder gehören so zusammen; das gilt für alle Apps.
    Die Seite bindet `lib/strip.js` ein (Maße, Nummer, Sprache, fester Zufall), `.back` liegt hinter
    dem Gerät, `.front` davor. Wer selbst rahmt, nimmt `Strip` aus `lib/store_strip.py`. Dieselbe
-   Szene trägt mit `"feature"` in `frames.json` auch das Banner für Google Play.
+   Szene trägt mit `"feature"` in `frames.json` auch das Banner für Google Play. Dabei entsteht
+   auch die Linkvorschau der Produktseite, `store/graphics/link-<lang>.jpg` (1200 × 630), mit Namen
+   und Zeile der App. Die Seite bindet sie als `og:image` ein.
 3. **Kopfbilder:** `werkbank hero` nimmt `store/hero/hero.html` in den beiden Apple-Größen auf
    (3840 × 1646 und 3840 × 2560). `--guides` zeigt den Bereich, den Apple nie verdeckt.
 4. **Ansehen**, jedes Bild in beiden Sprachen: abgeschnittener Text, leere Ansichten, alte Begriffe.

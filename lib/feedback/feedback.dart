@@ -92,6 +92,16 @@ class FeedbackReport {
     final since = history.sublist(history.lastIndexWhere((e) => e.kind == 'reopened') + 1);
     return since.where((e) => e.kind == 'store').lastOrNull ?? since.where((e) => e.kind == 'testflight').lastOrNull;
   }
+
+  /// The version as the state, for an open report as well: it is done only with the store. Once work went on after
+  /// that version, the state counts again.
+  FeedbackEntry? get current {
+    final s = shipped;
+    if (s == null || status.ended && status != FeedbackStatus.done) return null;
+    final states = FeedbackStatus.values.asNameMap();
+    final since = history.sublist(history.indexOf(s) + 1);
+    return status == FeedbackStatus.done || !since.any((e) => states.containsKey(e.kind)) ? s : null;
+  }
 }
 
 /// A picture or video ready to go: small, and without the place it was taken.
@@ -116,14 +126,19 @@ class FeedbackFile {
       return FeedbackFile(stripVideo(data), brand == 'qt  ' ? 'video/quicktime' : 'video/mp4');
     }
     final buffer = await ui.ImmutableBuffer.fromUint8List(data);
-    final ui.ImageDescriptor source;
+    final ui.Codec codec;
     try {
-      source = await ui.ImageDescriptor.encoded(buffer);
+      // Not ImageDescriptor: in a browser it does not know the size.
+      codec = await ui.instantiateImageCodecWithSize(
+        buffer,
+        getTargetSize: (width, height) {
+          final scale = min(1.0, 1800 / max(width, height));
+          return ui.TargetImageSize(width: max(1, (width * scale).round()), height: max(1, (height * scale).round()));
+        },
+      );
     } on Object {
       throw const FormatException('no picture');
     }
-    final scale = min(1.0, 1800 / max(source.width, source.height));
-    final codec = await source.instantiateCodec(targetWidth: max(1, (source.width * scale).round()));
     final image = (await codec.getNextFrame()).image;
     final png = await image.toByteData(format: ui.ImageByteFormat.png);
     image.dispose();
@@ -240,8 +255,8 @@ class FeedbackReports extends ChangeNotifier {
   final http.Client _http;
   final _store = FeedbackStore();
 
-  /// Pictures come from the photo library: not in a browser, on a television or a watch.
-  static bool get supported => !kIsWeb && feedbackSetup.supported;
+  /// Pictures come from the photo library: not on a television or a watch, and in a browser only where the app says so.
+  static bool get supported => feedbackSetup.supported && (!kIsWeb || feedbackSetup.web);
 
   List<FeedbackReport> reports = [];
   Map<String, int> _seen = {};
@@ -358,7 +373,7 @@ class FeedbackReports extends ChangeNotifier {
   /// What goes along; the form says the same.
   static Map<String, String> get meta => {
     'version': feedbackSetup.version,
-    'device': FeedbackDevice.model,
+    'device': feedbackSetup.device?.call() ?? FeedbackDevice.model,
     'system': FeedbackDevice.system,
     'language': feedbackSetup.german() ? 'de' : 'en',
   };

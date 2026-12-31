@@ -11,7 +11,6 @@ import 'feedback.dart';
 import 'feedback_crashes.dart';
 import 'feedback_device.dart';
 import 'feedback_screenshot.dart';
-import 'feedback_setup.dart';
 import 'feedback_style.dart';
 import 'feedback_view.dart';
 
@@ -43,7 +42,7 @@ abstract final class FeedbackLog {
 
   /// Call once in main(): keeps the steps over a restart, and notes errors of the app and when it comes and goes.
   static Future<void> start() async {
-    if (_life != null || !feedbackSetup.supported) return;
+    if (_life != null || !FeedbackReports.supported) return;
     _life = AppLifecycleListener(onResume: () => note('front'), onHide: () => note('back'));
     final flutter = FlutterError.onError;
     FlutterError.onError = (d) {
