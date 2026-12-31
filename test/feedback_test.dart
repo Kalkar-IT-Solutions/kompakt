@@ -370,7 +370,7 @@ void main() {
     expect(FeedbackDevice.facts(state), isNotEmpty);
   });
 
-  testWidgets('a screenshot offers a report with the picture, for 15 seconds and only if wanted', (t) async {
+  testWidgets('a screenshot offers a report with the picture, for 10 seconds and only if wanted', (t) async {
     const label = ['Feedback dazu geben?', 'Send feedback on this?'];
     final hint = find.byWidgetPredicate((w) => w is Text && label.contains(w.data));
     await t.pumpWidget(
@@ -386,7 +386,7 @@ void main() {
 
     await offer();
     expect(hint, findsOneWidget);
-    await t.pump(const Duration(seconds: 14));
+    await t.pump(const Duration(seconds: 9));
     expect(hint, findsOneWidget);
     await t.pump(const Duration(seconds: 2));
     expect(hint, findsNothing);
@@ -409,6 +409,26 @@ void main() {
     // The form is open: another one would be in the way.
     await offer();
     expect(hint, findsNothing);
+  });
+
+  testWidgets('the settings switch the offer after a screenshot, where there is one', (t) async {
+    addTearDown(() {
+      FeedbackScreenshot.supported.value = false;
+      FeedbackScreenshot.on.value = true;
+    });
+    await t.pumpWidget(
+      MaterialApp(
+        theme: appTheme(Brightness.light),
+        home: Material(child: Builder(builder: (_) => const FeedbackTile())),
+      ),
+    );
+    expect(find.byType(SwitchListTile), findsNothing);
+    FeedbackScreenshot.supported.value = true;
+    await t.pump();
+    await t.tap(find.byType(SwitchListTile));
+    await t.pump();
+    expect(FeedbackScreenshot.on.value, isFalse);
+    expect(t.widget<SwitchListTile>(find.byType(SwitchListTile)).value, isFalse);
   });
 
   testWidgets('dragging draws a box, undo takes it away', (t) async {

@@ -10,7 +10,7 @@ gleich halten.
 
 ### Neu
 
-- Nach einem Bildschirmfoto bietet die App 15 Sekunden lang an, es als Feedback zu schicken. Das lässt sich im Formular ausschalten; Android braucht dafür Version 14.
+- Nach einem Bildschirmfoto bietet die App 10 Sekunden lang an, es als Feedback zu schicken. Das lässt sich in den Einstellungen ausschalten; Android braucht dafür Version 14.
 
 ## 1.0.1 – 2026-12-30
 

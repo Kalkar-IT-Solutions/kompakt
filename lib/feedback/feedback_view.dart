@@ -25,7 +25,8 @@ Future<void> showFeedback(BuildContext context, {FeedbackFile? picture}) =>
     Navigator.of(context)
         .push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => FeedbackPage(picture: picture)));
 
-/// The row for the settings of an app, with a dot when there is an answer.
+/// The rows for the settings of an app: the feedback, with a dot when there is an answer, and below it whether to
+/// offer it after a screenshot.
 class FeedbackTile extends StatefulWidget {
   const FeedbackTile({super.key, this.icon = Icons.forum_outlined});
   final IconData icon;
@@ -43,10 +44,10 @@ class _FeedbackTileState extends State<FeedbackTile> {
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-    listenable: FeedbackReports.instance,
+    listenable: Listenable.merge([FeedbackReports.instance, FeedbackScreenshot.changes]),
     builder: (context, _) {
       final news = FeedbackReports.instance.hasNews;
-      return ListTile(
+      final row = ListTile(
         leading: Icon(widget.icon),
         title: Text(_t('Feedback geben', 'Send feedback')),
         subtitle: Text(
@@ -63,6 +64,19 @@ class _FeedbackTileState extends State<FeedbackTile> {
           if (feedbackSetup.gate case final gate? when !await gate(context)) return;
           if (context.mounted) await showFeedback(context);
         },
+      );
+      if (!FeedbackScreenshot.supported.value) return row;
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          row,
+          SwitchListTile.adaptive(
+            secondary: const Icon(Icons.screenshot_outlined),
+            title: Text(FeedbackScreenshot.label),
+            value: FeedbackScreenshot.on.value,
+            onChanged: FeedbackScreenshot.set,
+          ),
+        ],
       );
     },
   );
@@ -306,16 +320,6 @@ class _FeedbackPageState extends State<FeedbackPage> {
         '${_t('Schreib bitte keine Namen, Adressen oder Telefonnummern hinein.', 'Please leave out names, addresses and phone numbers.', 'Schreiben Sie bitte keine Namen, Adressen oder Telefonnummern hinein.')}',
         style: small,
       ),
-      if (FeedbackScreenshot.supported.value)
-        ValueListenableBuilder(
-          valueListenable: FeedbackScreenshot.on,
-          builder: (context, on, _) => SwitchListTile(
-            contentPadding: EdgeInsets.zero,
-            title: Text(_t('Nach einem Bildschirmfoto Feedback anbieten', 'Offer feedback after a screenshot')),
-            value: on,
-            onChanged: FeedbackScreenshot.set,
-          ),
-        ),
       if (others)
         OutlinedButton.icon(
           onPressed: _sending ? null : () => setState(() => _writing = false),

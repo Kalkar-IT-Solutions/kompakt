@@ -9,7 +9,7 @@ version marks a release (`tool/release.sh release`). The German version is
 
 ### New
 
-- After a screenshot the app offers for 15 seconds to send it as feedback. This can be switched off in the feedback form; on Android it needs version 14.
+- After a screenshot the app offers for 10 seconds to send it as feedback. This can be switched off in the settings; on Android it needs version 14.
 
 ## 1.0.1 – 2026-12-30
 

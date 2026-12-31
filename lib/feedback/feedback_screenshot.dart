@@ -25,6 +25,11 @@ abstract final class FeedbackScreenshot {
   static final supported = ValueNotifier(false);
   static final on = ValueNotifier(true);
 
+  /// For the switch in the settings: FeedbackTile has it, an app with rows of its own puts it below its row.
+  static final changes = Listenable.merge([supported, on]);
+  static String get label =>
+      feedbackText('Nach einem Bildschirmfoto Feedback anbieten', 'Offer feedback after a screenshot');
+
   /// How many pages of the feedback are open: then the screenshot is probably meant for that one.
   static var open = 0;
   static OverlayEntry? _hint;
@@ -133,7 +138,7 @@ class _Hint extends StatefulWidget {
 }
 
 class _HintState extends State<_Hint> {
-  final _hide = Timer(const Duration(seconds: 15), FeedbackScreenshot.close);
+  final _hide = Timer(const Duration(seconds: 10), FeedbackScreenshot.close);
 
   @override
   void dispose() {

@@ -2,8 +2,10 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:horizont/horizont.dart';
+import 'package:kalkar_kompakt/features/waste/reminder_switch.dart';
 import 'package:kalkar_kompakt/feedback/feedback.dart';
 import 'package:kalkar_kompakt/feedback/feedback_log.dart';
+import 'package:kalkar_kompakt/feedback/feedback_screenshot.dart';
 import 'package:kalkar_kompakt/feedback/feedback_setup.dart';
 import 'package:kalkar_kompakt/feedback/feedback_view.dart';
 import 'package:kalkar_kompakt/shell/app_router.dart';
@@ -45,7 +47,10 @@ class FeedbackSection extends StatelessWidget {
     // in the old language when it is switched on the same page.
     Localizations.localeOf(context);
     return ListenableBuilder(
-      listenable: FeedbackReports.instance,
+      listenable: Listenable.merge([
+        FeedbackReports.instance,
+        FeedbackScreenshot.changes,
+      ]),
       builder: (context, _) => PageSection(
         title: 'Feedback',
         children: [
@@ -71,6 +76,23 @@ class FeedbackSection extends StatelessWidget {
                   Navigator.of(context, rootNavigator: true).context,
                 ),
               ),
+              if (FeedbackScreenshot.supported.value)
+                RowInset(
+                  child: SwitchRow(
+                    title: feedbackText(
+                      'Nach einem Bildschirmfoto anbieten',
+                      'Offer after a screenshot',
+                    ),
+                    detail: feedbackText(
+                      'Erscheint kurz oben und öffnet das Formular mit dem '
+                          'Bild.',
+                      'Shows briefly at the top and opens the form with the '
+                          'picture.',
+                    ),
+                    value: FeedbackScreenshot.on.value,
+                    onChanged: FeedbackScreenshot.set,
+                  ),
+                ),
             ],
           ),
         ],
