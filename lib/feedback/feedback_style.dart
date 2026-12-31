@@ -16,6 +16,8 @@ class FeedbackSetup {
     this.beta,
     this.store,
     this.supported = true,
+    this.web = false,
+    this.device,
     this.formal = false,
     this.gate,
     this.parts = _none,
@@ -38,6 +40,12 @@ class FeedbackSetup {
   final Uri? beta;
   final Uri? store;
   final bool supported;
+
+  /// Whether it is there in a browser too.
+  final bool web;
+
+  /// What the app runs on, where that says more than the model.
+  final String? Function()? device;
 
   /// Whether German texts say "Sie".
   final bool formal;
@@ -112,7 +120,7 @@ class FeedbackStyle {
   /// Main colour for text and icons on the page.
   final Color text;
 
-  /// Sparingly: what is new or open again.
+  /// Sparingly: the dot at what is new.
   final Color highlight;
 
   /// The line between the steps of a report: its width, and dashes if given.

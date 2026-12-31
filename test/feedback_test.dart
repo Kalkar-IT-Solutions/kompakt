@@ -16,6 +16,7 @@ import 'package:shared_preferences_platform_interface/in_memory_shared_preferenc
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
 
 import 'package:kalkar_kompakt/feedback/feedback.dart';
+import 'package:kalkar_kompakt/feedback/feedback_agent.dart';
 import 'package:kalkar_kompakt/feedback/feedback_crashes.dart';
 import 'package:kalkar_kompakt/feedback/feedback_device.dart';
 import 'package:kalkar_kompakt/feedback/feedback_diagnosis.dart';
@@ -106,6 +107,32 @@ void main() {
     SharedPreferencesAsyncPlatform.instance = InMemorySharedPreferencesAsync.empty();
     server = _Server();
     FeedbackReports.instance = FeedbackReports(client: server.client);
+  });
+
+  test('a browser is known by name, not more', () {
+    const tail = 'AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+    expect(readAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) $tail Edg/131.0.0.0'), ('Edge 131', 'Windows'));
+    expect(readAgent('Mozilla/5.0 (X11; Linux x86_64) $tail'), ('Chrome 131', 'Linux'));
+    expect(readAgent('Mozilla/5.0 (X11; Linux x86_64; rv:133.0) Gecko/20100101 Firefox/133.0'), (
+      'Firefox 133',
+      'Linux',
+    ));
+    expect(
+      readAgent('Mozilla/5.0 (iPhone; CPU iPhone OS 18_2 like Mac OS X) Version/18.2 Mobile/15E148 Safari/604.1'),
+      ('Safari 18', 'iOS'),
+    );
+    expect(readAgent(''), ('Browser', 'Web'));
+  });
+
+  test('without a connection it is not the server that failed', () async {
+    final reports = FeedbackReports(client: MockClient((_) async => throw http.ClientException('offline')));
+    await expectLater(reports.send(FeedbackKind.bug, 'text', []), throwsA(isA<http.ClientException>()));
+  });
+
+  test('a picture gets small enough and keeps its shape', () async {
+    final file = await FeedbackFile.prepare(await _picture(3600, 900));
+    final image = (await (await ui.instantiateImageCodec(file.bytes)).getNextFrame()).image;
+    expect((image.width, image.height), (1800, 450));
   });
 
   test('a video keeps its picture and loses where it was taken', () {
@@ -206,6 +233,25 @@ void main() {
     expect(FeedbackReports.isMissing('$own (1)'), isFalse);
     final build = RegExp(r'\((\d+)\)').firstMatch(feedbackSetup.version)?[1];
     if (build != null) expect(FeedbackReports.isMissing('$own (${int.parse(build) + 1})'), isTrue);
+  });
+
+  test('a version is the state of an open report until work goes on', () {
+    FeedbackEntry? current(String status, List<(String, String?)> events) => FeedbackReport({
+      'id': 'a',
+      'kind': 'bug',
+      'text': 'It is stuck',
+      'status': status,
+      'created': '2026-12-30T06:00:00+00:00',
+      'events': [
+        for (final (i, (kind, detail)) in events.indexed)
+          {'id': '$i', 'team': true, 'kind': kind, 'detail': detail, 'created': '2026-12-30T1$i:00:00+00:00'},
+      ],
+    }).current;
+    const shipped = [('progress', null), ('testflight', '2.0.1')];
+    expect(current('progress', shipped)?.detail, '2.0.1');
+    expect(current('done', shipped)?.detail, '2.0.1');
+    expect(current('declined', shipped), isNull);
+    expect(current('planned', [...shipped, ('planned', null)]), isNull);
   });
 
   testWidgets('from the form to the version with the change, open again, and gone', (t) async {

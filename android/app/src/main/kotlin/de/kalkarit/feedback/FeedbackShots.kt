@@ -20,7 +20,7 @@ internal object FeedbackShots {
     fun isSupported(context: Context) =
         Build.VERSION.SDK_INT >= 34 && context.checkSelfPermission(Manifest.permission.DETECT_SCREEN_CAPTURE) == PackageManager.PERMISSION_GRANTED
 
-    /** Call before the first activity starts. Only the first call counts. */
+    /** Call at the latest while the first activity starts. Only the first call counts. */
     fun watch(app: Application, taken: (Activity) -> Unit) {
         if (isWatching || Build.VERSION.SDK_INT < 34 || !isSupported(app)) return
         isWatching = true
@@ -31,7 +31,8 @@ internal object FeedbackShots {
     private class Watcher(private val taken: (Activity) -> Unit) : Application.ActivityLifecycleCallbacks {
         private val calls = mutableMapOf<Activity, Activity.ScreenCaptureCallback>()
 
-        override fun onActivityStarted(a: Activity) {
+        /** Not onActivityStarted: in a FlutterFragmentActivity the engine, and with it [watch], only comes after that. */
+        override fun onActivityPostStarted(a: Activity) {
             val call = Activity.ScreenCaptureCallback { taken(a) }
             calls[a] = call
             a.registerScreenCaptureCallback(a.mainExecutor, call)
@@ -39,6 +40,7 @@ internal object FeedbackShots {
 
         override fun onActivityStopped(a: Activity) { calls.remove(a)?.let(a::unregisterScreenCaptureCallback) }
         override fun onActivityCreated(a: Activity, state: Bundle?) = Unit
+        override fun onActivityStarted(a: Activity) = Unit
         override fun onActivityResumed(a: Activity) = Unit
         override fun onActivityPaused(a: Activity) = Unit
         override fun onActivitySaveInstanceState(a: Activity, state: Bundle) = Unit

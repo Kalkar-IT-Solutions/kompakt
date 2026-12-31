@@ -6,6 +6,7 @@ import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:http/http.dart' as http;
 import 'package:image_picker/image_picker.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -217,14 +218,20 @@ class _FeedbackPageState extends State<FeedbackPage> {
         _writing = false;
       });
       if (there) _open(id);
-    } on Object {
+    } on Object catch (e) {
       if (mounted) {
         setState(
-          () => _problem = _t(
-            'Das hat nicht geklappt. Dein Text bleibt hier, versuch es gleich noch einmal.',
-            'That did not work. Your text stays here, please try again in a moment.',
-            'Das hat nicht geklappt. Ihr Text bleibt hier, versuchen Sie es gleich noch einmal.',
-          ),
+          () => _problem = _offline(e)
+              ? _t(
+                  'Keine Verbindung. Hat dieses Gerät Internet? Dein Text bleibt hier.',
+                  'No connection. Is this device online? Your text stays here.',
+                  'Keine Verbindung. Hat dieses Gerät Internet? Ihr Text bleibt hier.',
+                )
+              : _t(
+                  'Das hat nicht geklappt. Dein Text bleibt hier, versuch es gleich noch einmal.',
+                  'That did not work. Your text stays here, please try again in a moment.',
+                  'Das hat nicht geklappt. Ihr Text bleibt hier, versuchen Sie es gleich noch einmal.',
+                ),
         );
       }
     } finally {
@@ -394,7 +401,13 @@ class _Row extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           spacing: 12,
           children: [
-            _Node(state.icon, fresh ? _Tone.highlight : state.tone),
+            // The dot says it is new, the colour says the state.
+            Badge(
+              isLabelVisible: fresh,
+              smallSize: 10,
+              backgroundColor: style.highlight,
+              child: _Node(state.icon, state.tone),
+            ),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -415,7 +428,7 @@ class _Row extends StatelessWidget {
                     ),
                   Text(
                     '${state.title} · ${_when(context, report.changed)}',
-                    style: text.bodySmall?.copyWith(color: fresh ? style.highlight : style.text),
+                    style: text.bodySmall?.copyWith(color: state.tone.on(Theme.of(context).brightness) ?? style.text),
                   ),
                 ],
               ),
@@ -427,6 +440,9 @@ class _Row extends StatelessWidget {
     );
   }
 }
+
+/// The server was never reached; otherwise it answered with an error.
+bool _offline(Object e) => e is http.ClientException || e is TimeoutException;
 
 String _when(BuildContext context, DateTime d) {
   final l = MaterialLocalizations.of(context), t = d.toLocal();
@@ -487,14 +503,16 @@ class _FeedbackThreadState extends State<FeedbackThread> {
     });
     try {
       await job();
-    } on Object {
+    } on Object catch (e) {
       if (mounted) {
         setState(
-          () => _problem = _t(
-            'Das hat nicht geklappt. Versuch es gleich noch einmal.',
-            'That did not work. Please try again in a moment.',
-            'Das hat nicht geklappt. Versuchen Sie es gleich noch einmal.',
-          ),
+          () => _problem = _offline(e)
+              ? _t('Keine Verbindung. Hat dieses Gerät Internet?', 'No connection. Is this device online?')
+              : _t(
+                  'Das hat nicht geklappt. Versuch es gleich noch einmal.',
+                  'That did not work. Please try again in a moment.',
+                  'Das hat nicht geklappt. Versuchen Sie es gleich noch einmal.',
+                ),
         );
       }
     } finally {
@@ -590,7 +608,8 @@ class _FeedbackThreadState extends State<FeedbackThread> {
             tone: r.kind.event(e).tone,
             title: r.kind.event(e).title,
             time: e.created,
-            child: e == r.shipped && r.status == FeedbackStatus.done ? _version(e) : null,
+            // A browser shows the app of a server, and that one counts its versions in another way than the stores.
+            child: !kIsWeb && e == r.current ? _version(e) : null,
           ),
       for (final s in ahead) _Step(icon: s.icon, tone: _Tone.ahead, title: s.title),
     ];
@@ -787,7 +806,23 @@ class _Said extends StatelessWidget {
   );
 }
 
-enum _Tone { reached, highlight, quiet, ahead }
+/// One colour for each state, the same in every app; only [reached] has the colour of the app. [ahead] is still to come.
+/// The light colour is the ground below a white icon and text on light, the dark one is text on dark.
+enum _Tone {
+  reached(null, null),
+  planned(Color(0xFF7B4FC9), Color(0xFFB79BF0)),
+  working(Color(0xFFB35900), Color(0xFFF2A65A)),
+  beta(Color(0xFF1F6FD6), Color(0xFF7DB4F7)),
+  done(Color(0xFF23803F), Color(0xFF6CCB86)),
+  again(Color(0xFFC2334D), Color(0xFFF28B9C)),
+  quiet(Color(0xFF6B6B70), Color(0xFFA1A1A8)),
+  ahead(null, null);
+
+  const _Tone(this.light, this.dark);
+  final Color? light;
+  final Color? dark;
+  Color? on(Brightness b) => b == Brightness.dark ? dark : light;
+}
 
 class _Step {
   const _Step({required this.icon, required this.title, this.tone = _Tone.reached, this.time, this.child});
@@ -807,10 +842,8 @@ class _Node extends StatelessWidget {
   Widget build(BuildContext context) {
     final style = feedbackSetup.style(context), faint = Theme.of(context).colorScheme.onSurface.withValues(alpha: .45);
     final fill = switch (tone) {
-      _Tone.reached => style.fill,
-      _Tone.highlight => style.highlight,
-      _Tone.quiet => Colors.grey.shade600,
       _Tone.ahead => null,
+      _ => tone.light ?? style.fill,
     };
     return ExcludeSemantics(
       child: Container(
@@ -821,7 +854,7 @@ class _Node extends StatelessWidget {
           color: fill,
           border: fill == null ? Border.all(color: faint, width: 2) : null,
         ),
-        child: Icon(icon, size: 16, color: fill == null ? faint : style.onFill),
+        child: Icon(icon, size: 16, color: fill == null ? faint : (tone.light == null ? style.onFill : Colors.white)),
       ),
     );
   }
@@ -1068,7 +1101,9 @@ class _Strip extends StatelessWidget {
 
 typedef _State = ({String title, IconData icon, _Tone tone});
 
-bool get _apple => defaultTargetPlatform == TargetPlatform.iOS || defaultTargetPlatform == TargetPlatform.macOS;
+/// Not in a browser: what it shows is not from a store.
+bool get _apple =>
+    !kIsWeb && (defaultTargetPlatform == TargetPlatform.iOS || defaultTargetPlatform == TargetPlatform.macOS);
 
 extension FeedbackKindText on FeedbackKind {
   String get title => switch (this) {
@@ -1101,18 +1136,14 @@ extension FeedbackKindText on FeedbackKind {
 extension on FeedbackKind {
   _State status(FeedbackStatus s) => switch (s) {
     FeedbackStatus.open => (title: _t('Gemeldet', 'Reported'), icon: Icons.send_rounded, tone: _Tone.reached),
-    FeedbackStatus.reopened => (
-      title: _t('Wiedereröffnet', 'Reopened'),
-      icon: Icons.undo_rounded,
-      tone: _Tone.highlight,
-    ),
-    FeedbackStatus.planned => (title: _t('Geplant', 'Planned'), icon: Icons.event_rounded, tone: _Tone.reached),
+    FeedbackStatus.reopened => (title: _t('Wiedereröffnet', 'Reopened'), icon: Icons.undo_rounded, tone: _Tone.again),
+    FeedbackStatus.planned => (title: _t('Geplant', 'Planned'), icon: Icons.event_rounded, tone: _Tone.planned),
     FeedbackStatus.progress => (
       title: _t('In Bearbeitung', 'In progress'),
       icon: Icons.construction_rounded,
-      tone: _Tone.reached,
+      tone: _Tone.working,
     ),
-    FeedbackStatus.done => (title: _done, icon: Icons.check_rounded, tone: _Tone.reached),
+    FeedbackStatus.done => (title: _done, icon: Icons.check_rounded, tone: _Tone.done),
     FeedbackStatus.declined => (
       title: _t('Nicht geplant', 'Not planned'),
       icon: Icons.remove_rounded,
@@ -1131,9 +1162,9 @@ extension on FeedbackKind {
       title:
           '${_apple ? _t('In TestFlight', 'In TestFlight') : _t('Als Testversion', 'As a test version')} ${e.detail ?? ''}',
       icon: Icons.flight_takeoff_rounded,
-      tone: _Tone.reached,
+      tone: _Tone.beta,
     ),
-    'store' => (title: '$_store ${e.detail ?? ''}', icon: Icons.redeem_rounded, tone: _Tone.reached),
+    'store' => (title: '$_store ${e.detail ?? ''}', icon: Icons.redeem_rounded, tone: _Tone.done),
     _ => status(FeedbackStatus.values.asNameMap()[e.kind] ?? FeedbackStatus.open),
   };
 }
@@ -1141,16 +1172,15 @@ extension on FeedbackKind {
 String get _store => _apple ? _t('Im App Store', 'In the App Store') : _t('Veröffentlicht', 'Released');
 
 extension on FeedbackReport {
-  /// In the list the version says more than "Fixed", as long as the report is not open again.
-  _State get state => status == FeedbackStatus.done && shipped != null ? kind.event(shipped!) : kind.status(status);
+  _State get state => current == null ? kind.status(status) : kind.event(current!);
 
   List<_State> get ahead {
     final done = status == FeedbackStatus.done;
     if (status.ended && !done) return const [];
     return [
-      if (!done && status != FeedbackStatus.progress) kind.status(FeedbackStatus.progress),
-      if (!done) kind.status(FeedbackStatus.done),
-      if (kind != FeedbackKind.question && !(done && shipped?.kind == 'store'))
+      if (!done && current == null && status != FeedbackStatus.progress) kind.status(FeedbackStatus.progress),
+      if (!done && current == null) kind.status(FeedbackStatus.done),
+      if (kind != FeedbackKind.question && current?.kind != 'store')
         (title: _store, icon: Icons.redeem_rounded, tone: _Tone.ahead),
     ];
   }
